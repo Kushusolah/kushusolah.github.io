@@ -1,0 +1,108 @@
+{
+  "number": 103,
+  "slug": "al-asr",
+  "verification_status": "pending",
+  "name": {
+    "ms": "Al-Asr",
+    "en": "Al-Asr"
+  },
+  "name_ar": "العصر",
+  "meaning": {
+    "ms": "Masa",
+    "en": "Time"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "وَالْعَصْرِ",
+      "words": [
+        {
+          "ar": "وَالْعَصْرِ",
+          "ms": "Demi masa",
+          "en": "By time"
+        }
+      ],
+      "translation": {
+        "ms": "Demi masa!",
+        "en": "By time,"
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+      "words": [
+        {
+          "ar": "إِنَّ",
+          "ms": "sesungguhnya",
+          "en": "indeed"
+        },
+        {
+          "ar": "الْإِنْسَانَ",
+          "ms": "manusia itu",
+          "en": "mankind"
+        },
+        {
+          "ar": "لَفِي خُسْرٍ",
+          "ms": "benar-benar dalam kerugian",
+          "en": "is in loss"
+        }
+      ],
+      "translation": {
+        "ms": "Sesungguhnya manusia itu dalam kerugian.",
+        "en": "Indeed, mankind is in loss,"
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+      "words": [
+        {
+          "ar": "إِلَّا الَّذِينَ آمَنُوا",
+          "ms": "kecuali orang-orang yang beriman",
+          "en": "except for those who have believed"
+        },
+        {
+          "ar": "وَعَمِلُوا الصَّالِحَاتِ",
+          "ms": "dan beramal soleh",
+          "en": "and done righteous deeds"
+        },
+        {
+          "ar": "وَتَوَاصَوْا بِالْحَقِّ",
+          "ms": "dan saling berpesan dengan kebenaran",
+          "en": "and advised each other to truth"
+        },
+        {
+          "ar": "وَتَوَاصَوْا بِالصَّبْرِ",
+          "ms": "dan saling berpesan dengan kesabaran",
+          "en": "and advised each other to patience"
+        }
+      ],
+      "translation": {
+        "ms": "Kecuali orang-orang yang beriman dan beramal soleh, dan mereka pula berpesan-pesan dengan kebenaran serta berpesan-pesan dengan sabar.",
+        "en": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Dalam tiga ayat sahaja, Surah Al-Asr menggariskan jalan keluar daripada kerugian hidup manusia: iman yang benar, amal soleh, saling menasihati dengan kebenaran, dan saling menasihati dengan kesabaran. Imam Asy-Syafi'i pernah berkata bahawa seandainya manusia merenungi surah ini sahaja, nescaya ia sudah mencukupi sebagai pedoman.",
+    "en": "In just three verses, Surah Al-Asr outlines the way out of human loss: true faith, righteous deeds, encouraging one another toward truth, and encouraging one another toward patience. Imam Ash-Shafi'i remarked that if people were to reflect deeply on this Surah alone, it would suffice them as guidance."
+  },
+  "themes": {
+    "ms": [
+      "Nilai masa yang terus berlalu dan tidak kembali.",
+      "Empat sifat penyelamat daripada kerugian: iman, amal soleh, berpesan kepada kebenaran dan kesabaran."
+    ],
+    "en": [
+      "The value of passing time that never returns.",
+      "Four qualities that save us from loss: faith, righteous action, mutual counsel in truth, and patience."
+    ]
+  },
+  "reflection": {
+    "ms": "Setiap hari umur kita berkurang. Tanyakan pada diri ketika membaca surah ini: apakah masa hari ini diisi dengan iman, amal soleh, kebenaran dan kesabaran?",
+    "en": "Every day our time in this world grows shorter. Ask yourself as you recite this Surah: how am I spending today in faith, good deeds, truth and patience?"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "sujud",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Dari keadaan berdiri iktidal, bertakbirlah \"Allahu akbar\" (tanpa mengangkat tangan menurut mazhab Syafi'i) lalu turun untuk sujud. Sujud dilakukan di atas tujuh anggota: dahi (termasuk hidung), dua tapak tangan, dua lutut dan hujung jari kedua-dua kaki. Berhenti sejenak dengan tenang (tuma'ninah).\n\nSujud dengan tuma'ninah ialah rukun solat.",
+    "en": "From standing in Iktidal, say \"Allahu akbar\" and go down into prostration (Sujud). Prostration is performed on seven body parts: the forehead (along with the nose), both palms, both knees, and the toes of both feet. Settle in stillness (tuma'ninah).\n\nProstrating with stillness is a pillar of Solat."
+  },
+  "recitations": [
+    {
+      "id": "sujud-takbir",
+      "label": {
+        "ms": "Takbir perpindahan ke sujud",
+        "en": "Transitional takbir into Sujud"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "words": [
+        {
+          "ar": "اللَّهُ",
+          "ms": "Allah",
+          "en": "Allah"
+        },
+        {
+          "ar": "أَكْبَرُ",
+          "ms": "Maha Besar",
+          "en": "is the Greatest"
+        }
+      ],
+      "translation": {
+        "ms": "Allah Maha Besar.",
+        "en": "Allah is the Greatest."
+      },
+      "explanation": {
+        "ms": "Meletakkan dahi — bahagian tubuh yang paling mulia — ke atas tanah adalah kemuncak ketundukan seorang hamba kepada Allah.",
+        "en": "Placing the forehead — the most honoured part of the body — upon the ground is the height of a servant's humility before Allah."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "812",
+          "summary": {
+            "ms": "\"Aku diperintahkan untuk sujud di atas tujuh tulang: dahi — sambil baginda menunjuk ke hidungnya — dua tangan, dua lutut, dan hujung-hujung kedua kaki.\"",
+            "en": "\"I have been commanded to prostrate on seven bones: the forehead — and he pointed to his nose — the two hands, the two knees, and the ends of the two feet.\""
+          },
+          "narrator": {
+            "ms": "Ibn Abbas رضي الله عنهما",
+            "en": "Ibn 'Abbas (may Allah be pleased with them)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh Muslim (no. 490).",
+            "en": "Also narrated by Muslim (no. 490)."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Ini ialah kedudukan kerendahan hati dan penyerahan diri yang paling mendalam. Nabi ﷺ mengajarkan bahawa keadaan seorang hamba yang paling dekat dengan Tuhannya adalah ketika dia sedang sujud.",
+    "en": "This is a position of profound humility and submission. The Prophet ﷺ taught that a servant is closest to his Lord while prostrating."
+  },
+  "reflection_references": [
+    {
+      "kind": "hadith",
+      "source": {
+        "ms": "Sahih Muslim",
+        "en": "Sahih Muslim"
+      },
+      "number": "482",
+      "text_ar": "أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ، فَأَكْثِرُوا الدُّعَاءَ",
+      "summary": {
+        "ms": "\"Keadaan paling dekat seorang hamba dengan Tuhannya ialah ketika dia sedang sujud, maka perbanyakkanlah doa.\"",
+        "en": "\"The closest a servant is to his Lord is while he is prostrating, so increase your supplication.\""
+      },
+      "narrator": {
+        "ms": "Abu Hurairah رضي الله عنه",
+        "en": "Abu Hurairah (may Allah be pleased with him)"
+      },
+      "grading": {
+        "ms": "Sahih",
+        "en": "Sahih"
+      },
+      "status": "pending"
+    }
+  ]
+}

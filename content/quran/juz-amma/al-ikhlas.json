@@ -1,0 +1,163 @@
+{
+  "number": 112,
+  "slug": "al-ikhlas",
+  "verification_status": "pending",
+  "name": {
+    "ms": "Al-Ikhlas",
+    "en": "Al-Ikhlas"
+  },
+  "name_ar": "الإخلاص",
+  "meaning": {
+    "ms": "Keikhlasan / Kemurnian Tauhid",
+    "en": "Sincerity / Pure Monotheism"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+      "words": [
+        {
+          "ar": "قُلْ",
+          "ms": "Katakanlah",
+          "en": "Say"
+        },
+        {
+          "ar": "هُوَ",
+          "ms": "Dia",
+          "en": "He is"
+        },
+        {
+          "ar": "اللَّهُ",
+          "ms": "Allah",
+          "en": "Allah"
+        },
+        {
+          "ar": "أَحَدٌ",
+          "ms": "Yang Maha Esa",
+          "en": "the One"
+        }
+      ],
+      "translation": {
+        "ms": "Katakanlah (wahai Muhammad): Dialah Allah Yang Maha Esa.",
+        "en": "Say: He is Allah, the One."
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "اللَّهُ الصَّمَدُ",
+      "words": [
+        {
+          "ar": "اللَّهُ",
+          "ms": "Allah",
+          "en": "Allah"
+        },
+        {
+          "ar": "الصَّمَدُ",
+          "ms": "tempat bergantung segala sesuatu",
+          "en": "the Eternal Refuge (Self-Sufficient)"
+        }
+      ],
+      "translation": {
+        "ms": "Allah yang menjadi tumpuan sekalian makhluk untuk memohon sebarang hajat.",
+        "en": "Allah, the Eternal Refuge."
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "words": [
+        {
+          "ar": "لَمْ يَلِدْ",
+          "ms": "Dia tidak beranak",
+          "en": "He neither begets"
+        },
+        {
+          "ar": "وَلَمْ يُولَدْ",
+          "ms": "dan Dia tidak pula diperanakkan",
+          "en": "nor is He born"
+        }
+      ],
+      "translation": {
+        "ms": "Dia tiada beranak, dan Dia pula tidak diperanakkan.",
+        "en": "He neither begets nor is born."
+      }
+    },
+    {
+      "n": 4,
+      "arabic": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+      "words": [
+        {
+          "ar": "وَلَمْ يَكُنْ",
+          "ms": "dan tidak ada",
+          "en": "and there is not"
+        },
+        {
+          "ar": "لَهُ",
+          "ms": "bagi-Nya",
+          "en": "to Him"
+        },
+        {
+          "ar": "كُفُوًا",
+          "ms": "yang setara",
+          "en": "equivalent"
+        },
+        {
+          "ar": "أَحَدٌ",
+          "ms": "sesiapa pun",
+          "en": "anyone"
+        }
+      ],
+      "translation": {
+        "ms": "Dan tidak ada sesiapa pun yang setara dengan-Nya.",
+        "en": "Nor is there to Him any equivalent."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Surah Al-Ikhlas merangkumkan asas tauhid dalam empat ayat yang padat: Allah Maha Esa, segala makhluk bergantung kepada-Nya manakala Dia tidak berhajat kepada sesiapa pun, Dia tidak beranak dan tidak diperanakkan, dan tiada sesuatu pun yang menyerupai atau setara dengan-Nya.",
+    "en": "Surah Al-Ikhlas sums up the core of pure monotheism (Tawhid) in four concise verses: Allah is uniquely One; all creation depends on Him while He depends on no one; He neither begets nor was born; and nothing is comparable to Him."
+  },
+  "themes": {
+    "ms": [
+      "Keesaan Allah yang mutlak (Tawhid).",
+      "Allah sebagai As-Samad — tempat bergantung sekalian makhluk.",
+      "Penyucian Allah daripada sebarang sekutu, keturunan atau perbandingan."
+    ],
+    "en": [
+      "The absolute Oneness of Allah (Tawhid).",
+      "Allah as As-Samad — the Self-Sufficient One upon whom all creation depends.",
+      "Declaring Allah free of any partner, offspring or likeness."
+    ]
+  },
+  "hadith": [
+    {
+      "kind": "hadith",
+      "source": {
+        "ms": "Sahih Al-Bukhari",
+        "en": "Sahih Al-Bukhari"
+      },
+      "number": "5013",
+      "summary": {
+        "ms": "Nabi ﷺ bersabda bahawa Surah Al-Ikhlas menyamai sepertiga al-Quran (dari segi ganjaran / kandungannya yang memfokuskan tauhid).",
+        "en": "The Prophet ﷺ said that Surah Al-Ikhlas is equivalent to one-third of the Quran."
+      },
+      "narrator": {
+        "ms": "Abu Sa'id Al-Khudri رضي الله عنه",
+        "en": "Abu Sa'id Al-Khudri (may Allah be pleased with him)"
+      },
+      "grading": {
+        "ms": "Sahih",
+        "en": "Sahih"
+      },
+      "status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Ketika anda membaca Surah Al-Ikhlas dalam solat, ingatlah bahawa Allah Maha Esa tanpa sekutu, dan Dialah As-Samad — tempat anda menggantungkan segala harapan ketika seluruh dunia terasa sempit.",
+    "en": "When you recite Surah Al-Ikhlas in Solat, remember that Allah is One without partner, and He is As-Samad — the One upon whom you can place every hope when the world feels heavy."
+  }
+}

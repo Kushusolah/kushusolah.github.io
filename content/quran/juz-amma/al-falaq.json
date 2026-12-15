@@ -1,0 +1,186 @@
+{
+  "number": 113,
+  "slug": "al-falaq",
+  "verification_status": "pending",
+  "name": {
+    "ms": "Al-Falaq",
+    "en": "Al-Falaq"
+  },
+  "name_ar": "الفلق",
+  "meaning": {
+    "ms": "Waktu Subuh",
+    "en": "The Daybreak"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
+      "words": [
+        {
+          "ar": "قُلْ",
+          "ms": "Katakanlah",
+          "en": "Say"
+        },
+        {
+          "ar": "أَعُوذُ",
+          "ms": "aku berlindung",
+          "en": "I seek refuge"
+        },
+        {
+          "ar": "بِرَبِّ",
+          "ms": "dengan Tuhan",
+          "en": "in the Lord of"
+        },
+        {
+          "ar": "الْفَلَقِ",
+          "ms": "waktu subuh",
+          "en": "daybreak"
+        }
+      ],
+      "translation": {
+        "ms": "Katakanlah: Aku berlindung kepada Tuhan yang menciptakan cahaya subuh.",
+        "en": "Say: I seek refuge in the Lord of daybreak."
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "مِنْ شَرِّ مَا خَلَقَ",
+      "words": [
+        {
+          "ar": "مِنْ شَرِّ",
+          "ms": "daripada kejahatan",
+          "en": "from the evil of"
+        },
+        {
+          "ar": "مَا خَلَقَ",
+          "ms": "apa yang Dia ciptakan",
+          "en": "that which He created"
+        }
+      ],
+      "translation": {
+        "ms": "Daripada kejahatan makhluk-makhluk yang Dia ciptakan.",
+        "en": "From the evil of that which He created."
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "words": [
+        {
+          "ar": "وَمِنْ شَرِّ",
+          "ms": "dan daripada kejahatan",
+          "en": "and from the evil of"
+        },
+        {
+          "ar": "غَاسِقٍ",
+          "ms": "malam yang gelap",
+          "en": "darkness"
+        },
+        {
+          "ar": "إِذَا وَقَبَ",
+          "ms": "apabila ia telah menyelubungi",
+          "en": "when it settles"
+        }
+      ],
+      "translation": {
+        "ms": "Dan daripada kejahatan malam apabila ia gelap-gelita.",
+        "en": "And from the evil of darkness when it settles."
+      }
+    },
+    {
+      "n": 4,
+      "arabic": "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ",
+      "words": [
+        {
+          "ar": "وَمِنْ شَرِّ",
+          "ms": "dan daripada kejahatan",
+          "en": "and from the evil of"
+        },
+        {
+          "ar": "النَّفَّاثَاتِ",
+          "ms": "para tukang sihir yang menghembus",
+          "en": "the blowers"
+        },
+        {
+          "ar": "فِي الْعُقَدِ",
+          "ms": "pada simpulan-simpulan",
+          "en": "in knots"
+        }
+      ],
+      "translation": {
+        "ms": "Dan daripada kejahatan makhluk-makhluk yang menghembus-hembus pada simpulan (sihir).",
+        "en": "And from the evil of the blowers in knots."
+      }
+    },
+    {
+      "n": 5,
+      "arabic": "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "words": [
+        {
+          "ar": "وَمِنْ شَرِّ",
+          "ms": "dan daripada kejahatan",
+          "en": "and from the evil of"
+        },
+        {
+          "ar": "حَاسِدٍ",
+          "ms": "orang yang dengki",
+          "en": "an envier"
+        },
+        {
+          "ar": "إِذَا حَسَدَ",
+          "ms": "apabila dia melakukan dengkinya",
+          "en": "when he envies"
+        }
+      ],
+      "translation": {
+        "ms": "Dan daripada kejahatan orang yang dengki apabila dia melakukan dengkinya.",
+        "en": "And from the evil of an envier when he envies."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Surah Al-Falaq (bersama Surah An-Nas dikenali sebagai Al-Mu'awwidhatain) mengajarkan kita memohon perlindungan kepada Allah daripada segala kejahatan luaran: kejahatan makhluk secara umum, bahaya kegelapan malam, sihir dan hasad dengki.",
+    "en": "Surah Al-Falaq (together with Surah An-Nas known as Al-Mu'awwidhatain, the two Surahs of seeking refuge) teaches us to seek Allah's protection from external harms: the evil of created things, the dangers of the night, sorcery and envy."
+  },
+  "themes": {
+    "ms": [
+      "Hanya Allah tempat berlindung daripada segala mudarat.",
+      "Tuhan yang membelah kegelapan malam dengan cahaya subuh berkuasa menyingkap segala keburukan."
+    ],
+    "en": [
+      "Allah alone is the true refuge from all harm.",
+      "The Lord who splits the darkness of night with daybreak is able to dispel every harm."
+    ]
+  },
+  "hadith": [
+    {
+      "kind": "hadith",
+      "source": {
+        "ms": "Sahih Muslim",
+        "en": "Sahih Muslim"
+      },
+      "number": "814",
+      "summary": {
+        "ms": "Nabi ﷺ bersabda kepada Uqbah bin Amir رضي الله عنه bahawa ayat-ayat Surah Al-Falaq dan An-Nas tiada bandingannya untuk memohon perlindungan.",
+        "en": "The Prophet ﷺ told 'Uqbah ibn 'Amir (may Allah be pleased with him) that no verses like Surah Al-Falaq and Surah An-Nas have been revealed for seeking refuge."
+      },
+      "narrator": {
+        "ms": "Uqbah bin Amir رضي الله عنه",
+        "en": "'Uqbah ibn 'Amir (may Allah be pleased with him)"
+      },
+      "grading": {
+        "ms": "Sahih",
+        "en": "Sahih"
+      },
+      "status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Apabila anda merasa bimbang terhadap mudarat yang tidak terlihat, serahkanlah perlindungan diri anda kepada Tuhan yang menerbitkan cahaya subuh setiap pagi.",
+    "en": "Whenever you feel anxious about unseen harms, entrust your safety to the Lord who brings forth the light of dawn every morning."
+  }
+}

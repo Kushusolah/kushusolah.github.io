@@ -1,0 +1,67 @@
+{
+  "id": "rukuk",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Setelah selesai membaca surah, angkat kedua-dua tangan (sunat) sambil bertakbir \"Allahu akbar\", kemudian tunduk untuk rukuk. Letakkan kedua-dua tapak tangan di atas lutut dengan jari-jari direnggangkan, ratakan belakang dan berhenti sejenak dengan tenang (tuma'ninah).\n\nRukuk dengan tuma'ninah ialah rukun solat; takbir perpindahan dan mengangkat tangan ialah sunat hai'ah.",
+    "en": "After finishing the Surah, raise both hands (Sunnah) while saying \"Allahu akbar\", then bow for Ruku'. Place both palms on the knees with fingers spread, keep the back level, and settle briefly in stillness (tuma'ninah).\n\nBowing with stillness is a pillar of Solat; the transitional takbir and raising the hands are Sunnah Hai'ah."
+  },
+  "recitations": [
+    {
+      "id": "rukuk-takbir",
+      "label": {
+        "ms": "Takbir perpindahan ke rukuk",
+        "en": "Transitional takbir into Ruku'"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "words": [
+        {
+          "ar": "اللَّهُ",
+          "ms": "Allah",
+          "en": "Allah"
+        },
+        {
+          "ar": "أَكْبَرُ",
+          "ms": "Maha Besar",
+          "en": "is the Greatest"
+        }
+      ],
+      "translation": {
+        "ms": "Allah Maha Besar.",
+        "en": "Allah is the Greatest."
+      },
+      "explanation": {
+        "ms": "Setiap perpindahan antara rukun solat diiringi dengan takbir (kecuali bangun daripada rukuk). Ini mengingatkan hati bahawa seluruh pergerakan tubuh kita adalah untuk membesarkan Allah.",
+        "en": "Each transition between pillars of prayer is accompanied by the takbir (except rising from Ruku'). This reminds the heart that every movement of the body is to magnify Allah."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "735",
+          "summary": {
+            "ms": "Nabi ﷺ mengangkat kedua-dua tangannya apabila memulakan solat, apabila bertakbir untuk rukuk, dan apabila mengangkat kepala daripada rukuk.",
+            "en": "The Prophet ﷺ raised both hands when beginning prayer, when saying the takbir for Ruku', and when raising his head from Ruku'."
+          },
+          "narrator": {
+            "ms": "Abdullah bin Umar رضي الله عنهما",
+            "en": "'Abdullah ibn 'Umar (may Allah be pleased with them)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Anda menundukkan belakang di hadapan Allah sebagai tanda merendah diri dan mengakui kebesaran-Nya. Jangan tergesa-gesa; biarkan tubuh dan hati bertenang ketika rukuk.",
+    "en": "You bow your back before Allah in humility, acknowledging His greatness. Do not rush; let both body and heart settle calmly in Ruku'."
+  }
+}

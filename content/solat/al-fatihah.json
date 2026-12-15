@@ -1,0 +1,285 @@
+{
+  "id": "al-fatihah",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Berdiri tegak dan bacalah Surah Al-Fatihah dengan tenang, ayat demi ayat. Dalam mazhab Syafi'i, membaca Surah Al-Fatihah adalah rukun dalam setiap rakaat solat.\n\nDisunatkan berhenti sejenak pada penghujung setiap ayat dan mengucapkan \"Āmīn\" (آمين — \"Ya Allah, perkenankanlah\") setelah selesai membacanya.",
+    "en": "Stand upright and recite Surah Al-Fatihah calmly, verse by verse. In the Shafi'i school, reciting Surah Al-Fatihah is a pillar in every rak'ah of prayer.\n\nIt is Sunnah to pause briefly at the end of each verse and to say \"Āmīn\" (آمين — \"O Allah, answer\") upon completing it."
+  },
+  "ayahs_title": {
+    "ms": "Surah Al-Fatihah (1:1–7)",
+    "en": "Surah Al-Fatihah (1:1–7)"
+  },
+  "ayahs_source": {
+    "ms": "Teks Arab Uthmani dan terjemahan draf (rujukan: Tanzil / Quran.com). Teks penuh dan terjemahan perlu disahkan.",
+    "en": "Uthmani Arabic text and draft translation (reference: Tanzil / Quran.com). Full text and translations pending verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "words": [
+        {
+          "ar": "بِسْمِ",
+          "ms": "dengan nama",
+          "en": "in the name of"
+        },
+        {
+          "ar": "اللَّهِ",
+          "ms": "Allah",
+          "en": "Allah"
+        },
+        {
+          "ar": "الرَّحْمَٰنِ",
+          "ms": "Yang Maha Pemurah",
+          "en": "the Most Compassionate"
+        },
+        {
+          "ar": "الرَّحِيمِ",
+          "ms": "Yang Maha Penyayang",
+          "en": "the Most Merciful"
+        }
+      ],
+      "translation": {
+        "ms": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Penyayang.",
+        "en": "In the name of Allah, the Most Compassionate, the Most Merciful."
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "words": [
+        {
+          "ar": "الْحَمْدُ",
+          "ms": "segala puji",
+          "en": "all praise"
+        },
+        {
+          "ar": "لِلَّهِ",
+          "ms": "bagi Allah",
+          "en": "is for Allah"
+        },
+        {
+          "ar": "رَبِّ",
+          "ms": "Tuhan (Pemelihara)",
+          "en": "Lord (Sustainer)"
+        },
+        {
+          "ar": "الْعَالَمِينَ",
+          "ms": "sekalian alam",
+          "en": "of all the worlds"
+        }
+      ],
+      "translation": {
+        "ms": "Segala puji tertentu bagi Allah, Tuhan yang memelihara dan mentadbirkan sekalian alam.",
+        "en": "All praise is due to Allah, Lord of all the worlds."
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "الرَّحْمَٰنِ الرَّحِيمِ",
+      "words": [
+        {
+          "ar": "الرَّحْمَٰنِ",
+          "ms": "Yang Maha Pemurah",
+          "en": "the Most Compassionate"
+        },
+        {
+          "ar": "الرَّحِيمِ",
+          "ms": "Yang Maha Penyayang",
+          "en": "the Most Merciful"
+        }
+      ],
+      "translation": {
+        "ms": "Yang Maha Pemurah, lagi Maha Penyayang.",
+        "en": "The Most Compassionate, the Most Merciful."
+      }
+    },
+    {
+      "n": 4,
+      "arabic": "مَالِكِ يَوْمِ الدِّينِ",
+      "words": [
+        {
+          "ar": "مَالِكِ",
+          "ms": "Yang Menguasai / Pemilik",
+          "en": "Master / Sovereign"
+        },
+        {
+          "ar": "يَوْمِ",
+          "ms": "hari",
+          "en": "of the Day"
+        },
+        {
+          "ar": "الدِّينِ",
+          "ms": "pembalasan",
+          "en": "of Recompense (Judgment)"
+        }
+      ],
+      "translation": {
+        "ms": "Yang Menguasai pemerintahan hari Pembalasan (hari Akhirat).",
+        "en": "Master of the Day of Judgment."
+      }
+    },
+    {
+      "n": 5,
+      "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "words": [
+        {
+          "ar": "إِيَّاكَ",
+          "ms": "hanya kepada Engkau",
+          "en": "You alone"
+        },
+        {
+          "ar": "نَعْبُدُ",
+          "ms": "kami menyembah",
+          "en": "we worship"
+        },
+        {
+          "ar": "وَإِيَّاكَ",
+          "ms": "dan hanya kepada Engkau",
+          "en": "and You alone"
+        },
+        {
+          "ar": "نَسْتَعِينُ",
+          "ms": "kami memohon pertolongan",
+          "en": "we ask for help"
+        }
+      ],
+      "translation": {
+        "ms": "Engkaulah sahaja (Ya Allah) yang kami sembah, dan kepada Engkaulah sahaja kami memohon pertolongan.",
+        "en": "You alone we worship, and You alone we ask for help."
+      }
+    },
+    {
+      "n": 6,
+      "arabic": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+      "words": [
+        {
+          "ar": "اهْدِنَا",
+          "ms": "tunjukilah kami",
+          "en": "guide us"
+        },
+        {
+          "ar": "الصِّرَاطَ",
+          "ms": "jalan",
+          "en": "to the path"
+        },
+        {
+          "ar": "الْمُسْتَقِيمَ",
+          "ms": "yang lurus",
+          "en": "that is straight"
+        }
+      ],
+      "translation": {
+        "ms": "Tunjukilah kami jalan yang lurus.",
+        "en": "Guide us to the straight path."
+      }
+    },
+    {
+      "n": 7,
+      "arabic": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+      "words": [
+        {
+          "ar": "صِرَاطَ",
+          "ms": "iaitu jalan",
+          "en": "the path of"
+        },
+        {
+          "ar": "الَّذِينَ",
+          "ms": "orang-orang yang",
+          "en": "those whom"
+        },
+        {
+          "ar": "أَنْعَمْتَ",
+          "ms": "Engkau kurniakan nikmat",
+          "en": "You have blessed"
+        },
+        {
+          "ar": "عَلَيْهِمْ",
+          "ms": "ke atas mereka",
+          "en": "upon them"
+        },
+        {
+          "ar": "غَيْرِ",
+          "ms": "bukan (jalan)",
+          "en": "not (the path of)"
+        },
+        {
+          "ar": "الْمَغْضُوبِ عَلَيْهِمْ",
+          "ms": "orang yang dimurkai",
+          "en": "those who earned anger"
+        },
+        {
+          "ar": "وَلَا",
+          "ms": "dan bukan pula",
+          "en": "and not"
+        },
+        {
+          "ar": "الضَّالِّينَ",
+          "ms": "orang-orang yang sesat",
+          "en": "those who go astray"
+        }
+      ],
+      "translation": {
+        "ms": "Iaitu jalan orang-orang yang Engkau telah kurniakan nikmat kepada mereka, bukan (jalan) orang-orang yang Engkau telah murkai, dan bukan pula (jalan) orang-orang yang sesat.",
+        "en": "The path of those upon whom You have bestowed favour, not of those who have evoked anger or of those who are astray."
+      }
+    }
+  ],
+  "explanation": {
+    "ms": "Surah Al-Fatihah ialah dialog antara seorang hamba dengan Tuhannya. Bahagian awalnya memuji Allah sebagai Pemelihara sekalian alam, Maha Penyayang dan Pemilik Hari Pembalasan. Ayat kelima menjadi titik tengah: ikrar ibadah dan permohonan pertolongan yang hanya ditujukan kepada Allah. Dua ayat terakhir pula adalah doa paling agung yang kita ulang setiap hari: memohon hidayah ke jalan yang lurus.\n\nDalam hadis qudsi yang diriwayatkan oleh Sahih Muslim, Allah menjawab setiap bahagian bacaan hamba-Nya ketika dia membaca Al-Fatihah dalam solat.",
+    "en": "Surah Al-Fatihah is a dialogue between a servant and his Lord. Its opening verses praise Allah as Sustainer of all the worlds, Most Merciful, and Master of the Day of Judgment. The fifth verse is the turning point: a pledge of worship and a plea for help directed to Allah alone. The final two verses form the greatest supplication we repeat every day: asking for guidance to the straight path.\n\nIn a Hadith Qudsi narrated in Sahih Muslim, Allah responds to each part of the servant's recitation as he recites Al-Fatihah in prayer."
+  },
+  "references": [
+    {
+      "kind": "hadith",
+      "source": {
+        "ms": "Sahih Muslim",
+        "en": "Sahih Muslim"
+      },
+      "number": "395",
+      "summary": {
+        "ms": "Hadis qudsi: \"Aku telah membahagikan solat (Al-Fatihah) antara Aku dan hamba-Ku kepada dua bahagian, dan bagi hamba-Ku apa yang dia minta...\" Apabila hamba membaca \"Alhamdulillahi rabbil-'alamin\", Allah berfirman: \"Hamba-Ku telah memuji-Ku.\"",
+        "en": "Hadith Qudsi: \"I have divided the prayer (Al-Fatihah) between Myself and My servant into two halves, and My servant shall have what he asks for...\" When the servant says \"Al-hamdu lillahi rabbil-'alamin\", Allah says: \"My servant has praised Me.\""
+      },
+      "narrator": {
+        "ms": "Abu Hurairah رضي الله عنه",
+        "en": "Abu Hurairah (may Allah be pleased with him)"
+      },
+      "grading": {
+        "ms": "Sahih",
+        "en": "Sahih"
+      },
+      "status": "pending"
+    },
+    {
+      "kind": "hadith",
+      "source": {
+        "ms": "Sahih Al-Bukhari",
+        "en": "Sahih Al-Bukhari"
+      },
+      "number": "756",
+      "text_ar": "لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ",
+      "summary": {
+        "ms": "\"Tiada solat (tidak sah solat) bagi sesiapa yang tidak membaca Fatihatul Kitab (Surah Al-Fatihah).\"",
+        "en": "\"There is no prayer for the one who does not recite the Opening of the Book (Al-Fatihah).\""
+      },
+      "narrator": {
+        "ms": "Ubadah bin As-Samit رضي الله عنه",
+        "en": "'Ubadah ibn As-Samit (may Allah be pleased with him)"
+      },
+      "grading": {
+        "ms": "Sahih",
+        "en": "Sahih"
+      },
+      "note": {
+        "ms": "Juga diriwayatkan oleh Muslim (no. 394).",
+        "en": "Also narrated by Muslim (no. 394)."
+      },
+      "status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Jangan tergesa-gesa membaca Al-Fatihah. Berhentilah seketika selepas setiap ayat dan bayangkan bahawa Allah sedang mendengar dan menjawab bacaan anda. Apabila anda menyebut \"Iyyaka na'budu wa iyyaka nasta'in\", sedarilah bahawa anda sedang berbicara terus kepada Allah.",
+    "en": "Do not rush through Al-Fatihah. Pause briefly after each verse and remember that Allah is listening and responding to your recitation. When you say \"Iyyaka na'budu wa iyyaka nasta'in\", feel that you are speaking directly to Allah."
+  }
+}

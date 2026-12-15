@@ -1,0 +1,198 @@
+{
+  "number": 107,
+  "slug": "al-maun",
+  "verification_status": "pending",
+  "name": {
+    "ms": "Al-Ma'un",
+    "en": "Al-Ma'un"
+  },
+  "name_ar": "الماعون",
+  "meaning": {
+    "ms": "Barangan Berguna",
+    "en": "Small Kindnesses"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "أَرَأَيْتَ الَّذِي يُكَذِّبُ بِالدِّينِ",
+      "words": [
+        {
+          "ar": "أَرَأَيْتَ",
+          "ms": "tahukah engkau",
+          "en": "have you seen"
+        },
+        {
+          "ar": "الَّذِي يُكَذِّبُ",
+          "ms": "orang yang mendustakan",
+          "en": "the one who denies"
+        },
+        {
+          "ar": "بِالدِّينِ",
+          "ms": "hari pembalasan (agama)",
+          "en": "the Recompense (Judgment)"
+        }
+      ],
+      "translation": {
+        "ms": "Tahukah engkau akan orang yang mendustakan agama (meliputi hari pembalasan)?",
+        "en": "Have you seen the one who denies the Recompense?"
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ",
+      "words": [
+        {
+          "ar": "فَذَٰلِكَ",
+          "ms": "maka itulah",
+          "en": "for that is"
+        },
+        {
+          "ar": "الَّذِي يَدُعُّ",
+          "ms": "orang yang menindas / mengherdik",
+          "en": "the one who drives away"
+        },
+        {
+          "ar": "الْيَتِيمَ",
+          "ms": "anak yatim",
+          "en": "the orphan"
+        }
+      ],
+      "translation": {
+        "ms": "Orang itu ialah yang menindas serta berlaku zalim kepada anak yatim.",
+        "en": "For that is the one who drives away the orphan,"
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ الْمِسْكِينِ",
+      "words": [
+        {
+          "ar": "وَلَا يَحُضُّ",
+          "ms": "dan dia tidak menggalakkan",
+          "en": "and does not encourage"
+        },
+        {
+          "ar": "عَلَىٰ طَعَامِ",
+          "ms": "untuk memberi makan",
+          "en": "the feeding of"
+        },
+        {
+          "ar": "الْمِسْكِينِ",
+          "ms": "orang miskin",
+          "en": "the poor"
+        }
+      ],
+      "translation": {
+        "ms": "Dan ia tidak menggalakkan untuk memberi makanan yang berhak diterima oleh orang miskin.",
+        "en": "And does not encourage the feeding of the poor."
+      }
+    },
+    {
+      "n": 4,
+      "arabic": "فَوَيْلٌ لِلْمُصَلِّينَ",
+      "words": [
+        {
+          "ar": "فَوَيْلٌ",
+          "ms": "maka kecelakaan besar",
+          "en": "so woe"
+        },
+        {
+          "ar": "لِلْمُصَلِّينَ",
+          "ms": "bagi orang-orang yang solat",
+          "en": "to those who pray"
+        }
+      ],
+      "translation": {
+        "ms": "Maka kecelakaan besar bagi orang-orang yang ahli sembahyang —",
+        "en": "So woe to those who pray,"
+      }
+    },
+    {
+      "n": 5,
+      "arabic": "الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ",
+      "words": [
+        {
+          "ar": "الَّذِينَ هُمْ",
+          "ms": "iaitu mereka yang",
+          "en": "those who"
+        },
+        {
+          "ar": "عَنْ صَلَاتِهِمْ",
+          "ms": "terhadap solat mereka",
+          "en": "of their prayer"
+        },
+        {
+          "ar": "سَاهُونَ",
+          "ms": "lalai",
+          "en": "are heedless"
+        }
+      ],
+      "translation": {
+        "ms": "(Iaitu) mereka yang berkeadaan lalai daripada menyempurnakan sembahyangnya.",
+        "en": "[But] who are heedless of their prayer —"
+      }
+    },
+    {
+      "n": 6,
+      "arabic": "الَّذِينَ هُمْ يُرَاءُونَ",
+      "words": [
+        {
+          "ar": "الَّذِينَ هُمْ",
+          "ms": "mereka yang",
+          "en": "those who"
+        },
+        {
+          "ar": "يُرَاءُونَ",
+          "ms": "menunjuk-nunjuk (riak)",
+          "en": "make show [of their deeds]"
+        }
+      ],
+      "translation": {
+        "ms": "(Juga bagi) orang-orang yang berkeadaan riak (bangga diri dalam ibadat dan bawaannya).",
+        "en": "Those who make show [of their deeds]"
+      }
+    },
+    {
+      "n": 7,
+      "arabic": "وَيَمْنَعُونَ الْمَاعُونَ",
+      "words": [
+        {
+          "ar": "وَيَمْنَعُونَ",
+          "ms": "dan mereka enggan memberi",
+          "en": "and withhold"
+        },
+        {
+          "ar": "الْمَاعُونَ",
+          "ms": "bantuan / barangan berguna yang kecil",
+          "en": "small kindnesses / simple assistance"
+        }
+      ],
+      "translation": {
+        "ms": "Dan orang-orang yang tidak memberi sedikit pertolongan (kepada orang yang berhak mendapatnya).",
+        "en": "And withhold [simple] assistance."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Surah Al-Ma'un mengaitkan ibadah kepada Allah dengan ihsan kepada manusia. Ia memberi amaran keras kepada dua kelompok: orang yang keras hati terhadap anak yatim dan fakir miskin, serta orang yang bersolat secara lalai (melengah-lengahkan waktu atau tiada keikhlasan), riak, dan kedekut walaupun pada pertolongan yang kecil.",
+    "en": "Surah Al-Ma'un links devotion to Allah with compassion for people. It warns against hardness of heart toward orphans and the poor, as well as praying heedlessly (neglecting its times or sincerity), showing off, and withholding even small everyday kindnesses."
+  },
+  "themes": {
+    "ms": [
+      "Iman sejati melahirkan belas kasihan terhadap golongan lemah.",
+      "Solat memerlukan penjagaan waktu, keikhlasan dan kehadiran hati — bukan sekadar rupa luaran."
+    ],
+    "en": [
+      "True faith produces mercy toward the vulnerable.",
+      "Solat requires guarding its times, sincerity and presence of heart — not mere outward show."
+    ]
+  },
+  "reflection": {
+    "ms": "Perhatikan ayat ke-5: \"عَنْ صَلَاتِهِمْ سَاهُونَ\" — lalai terhadap solat mereka. Surah ini mengingatkan kita agar menjaga waktu solat, menyucikan niat daripada riak, dan membiarkan solat melembutkan hati kita terhadap orang lain.",
+    "en": "Pause at verse 5: \"عَنْ صَلَاتِهِمْ سَاهُونَ\" — heedless of their prayer. This Surah reminds us to guard our prayer times, purify our intention from showing off, and let Solat soften our hearts toward others."
+  }
+}

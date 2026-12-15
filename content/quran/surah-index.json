@@ -1,0 +1,29 @@
+{
+  "verification_status": "pending",
+  "surahs": [
+    { "number": 112, "slug": "al-ikhlas", "file": "al-ikhlas.json", "name": { "ms": "Al-Ikhlas", "en": "Al-Ikhlas" }, "name_ar": "الإخلاص", "meaning": { "ms": "Keikhlasan / Kemurnian Tauhid", "en": "Sincerity / Pure Monotheism" }, "ayah_count": 4 },
+    { "number": 113, "slug": "al-falaq", "file": "al-falaq.json", "name": { "ms": "Al-Falaq", "en": "Al-Falaq" }, "name_ar": "الفلق", "meaning": { "ms": "Waktu Subuh", "en": "The Daybreak" }, "ayah_count": 5 },
+    { "number": 114, "slug": "an-nas", "file": "an-nas.json", "name": { "ms": "An-Nas", "en": "An-Nas" }, "name_ar": "الناس", "meaning": { "ms": "Manusia", "en": "Mankind" }, "ayah_count": 6 },
+    { "number": 109, "slug": "al-kafirun", "file": "al-kafirun.json", "name": { "ms": "Al-Kafirun", "en": "Al-Kafirun" }, "name_ar": "الكافرون", "meaning": { "ms": "Orang-orang Kafir", "en": "The Disbelievers" }, "ayah_count": 6 },
+    { "number": 108, "slug": "al-kawthar", "file": "al-kawthar.json", "name": { "ms": "Al-Kawthar", "en": "Al-Kawthar" }, "name_ar": "الكوثر", "meaning": { "ms": "Nikmat yang Banyak", "en": "Abundance" }, "ayah_count": 3 },
+    { "number": 103, "slug": "al-asr", "file": "al-asr.json", "name": { "ms": "Al-Asr", "en": "Al-Asr" }, "name_ar": "العصر", "meaning": { "ms": "Masa", "en": "Time" }, "ayah_count": 3 },
+    { "number": 110, "slug": "an-nasr", "file": "an-nasr.json", "name": { "ms": "An-Nasr", "en": "An-Nasr" }, "name_ar": "النصر", "meaning": { "ms": "Pertolongan", "en": "The Help" }, "ayah_count": 3 },
+    { "number": 107, "slug": "al-maun", "file": "al-maun.json", "name": { "ms": "Al-Ma'un", "en": "Al-Ma'un" }, "name_ar": "الماعون", "meaning": { "ms": "Barangan Berguna", "en": "Small Kindnesses" }, "ayah_count": 7 },
+    { "number": 106, "slug": "quraysh", "file": "quraysh.json", "name": { "ms": "Quraysh", "en": "Quraysh" }, "name_ar": "قريش", "meaning": { "ms": "Kaum Quraisy", "en": "The Quraysh" }, "ayah_count": 4 },
+    { "number": 105, "slug": "al-fil", "file": "al-fil.json", "name": { "ms": "Al-Fil", "en": "Al-Fil" }, "name_ar": "الفيل", "meaning": { "ms": "Gajah", "en": "The Elephant" }, "ayah_count": 5 },
+    { "number": 111, "slug": "al-masad", "file": null, "name": { "ms": "Al-Masad", "en": "Al-Masad" }, "name_ar": "المسد", "meaning": { "ms": "Tali Sabut", "en": "The Palm Fibre" }, "ayah_count": 5 },
+    { "number": 97, "slug": "al-qadr", "file": null, "name": { "ms": "Al-Qadr", "en": "Al-Qadr" }, "name_ar": "القدر", "meaning": { "ms": "Kemuliaan", "en": "The Night of Decree" }, "ayah_count": 5 },
+    { "number": 95, "slug": "at-tin", "file": null, "name": { "ms": "At-Tin", "en": "At-Tin" }, "name_ar": "التين", "meaning": { "ms": "Buah Tin", "en": "The Fig" }, "ayah_count": 8 },
+    { "number": 94, "slug": "ash-sharh", "file": null, "name": { "ms": "Ash-Sharh", "en": "Ash-Sharh" }, "name_ar": "الشرح", "meaning": { "ms": "Kelapangan", "en": "The Relief" }, "ayah_count": 8 },
+    { "number": 93, "slug": "ad-duha", "file": null, "name": { "ms": "Ad-Duha", "en": "Ad-Duha" }, "name_ar": "الضحى", "meaning": { "ms": "Waktu Dhuha", "en": "The Morning Hours" }, "ayah_count": 11 },
+    { "number": 87, "slug": "al-ala", "file": null, "name": { "ms": "Al-A'la", "en": "Al-A'la" }, "name_ar": "الأعلى", "meaning": { "ms": "Yang Maha Tinggi", "en": "The Most High" }, "ayah_count": 19 },
+    { "number": 88, "slug": "al-ghashiyah", "file": null, "name": { "ms": "Al-Ghashiyah", "en": "Al-Ghashiyah" }, "name_ar": "الغاشية", "meaning": { "ms": "Hari yang Menyelubungi", "en": "The Overwhelming" }, "ayah_count": 26 },
+    { "number": 98, "slug": "al-bayyinah", "file": null, "name": { "ms": "Al-Bayyinah", "en": "Al-Bayyinah" }, "name_ar": "البينة", "meaning": { "ms": "Bukti yang Nyata", "en": "The Clear Proof" }, "ayah_count": 8 },
+    { "number": 99, "slug": "az-zalzalah", "file": null, "name": { "ms": "Az-Zalzalah", "en": "Az-Zalzalah" }, "name_ar": "الزلزلة", "meaning": { "ms": "Kegoncangan", "en": "The Earthquake" }, "ayah_count": 8 },
+    { "number": 101, "slug": "al-qariah", "file": null, "name": { "ms": "Al-Qari'ah", "en": "Al-Qari'ah" }, "name_ar": "القارعة", "meaning": { "ms": "Hari Kiamat", "en": "The Calamity" }, "ayah_count": 11 },
+    { "number": 102, "slug": "at-takathur", "file": null, "name": { "ms": "At-Takathur", "en": "At-Takathur" }, "name_ar": "التكاثر", "meaning": { "ms": "Bermegah-megah", "en": "Rivalry in Worldly Increase" }, "ayah_count": 8 },
+    { "number": 62, "slug": "al-jumuah", "file": null, "name": { "ms": "Al-Jumu'ah", "en": "Al-Jumu'ah" }, "name_ar": "الجمعة", "meaning": { "ms": "Hari Jumaat", "en": "Friday" }, "ayah_count": 11 },
+    { "number": 63, "slug": "al-munafiqun", "file": null, "name": { "ms": "Al-Munafiqun", "en": "Al-Munafiqun" }, "name_ar": "المنافقون", "meaning": { "ms": "Orang-orang Munafik", "en": "The Hypocrites" }, "ayah_count": 11 },
+    { "number": 77, "slug": "al-mursalat", "file": null, "name": { "ms": "Al-Mursalat", "en": "Al-Mursalat" }, "name_ar": "المرسلات", "meaning": { "ms": "Malaikat yang Diutus", "en": "Those Sent Forth" }, "ayah_count": 50 }
+  ]
+}

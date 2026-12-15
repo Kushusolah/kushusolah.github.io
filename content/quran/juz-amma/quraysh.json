@@ -1,0 +1,143 @@
+{
+  "number": 106,
+  "slug": "quraysh",
+  "verification_status": "pending",
+  "name": {
+    "ms": "Quraysh",
+    "en": "Quraysh"
+  },
+  "name_ar": "قريش",
+  "meaning": {
+    "ms": "Kaum Quraisy",
+    "en": "The Quraysh"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "لِإِيلَافِ قُرَيْشٍ",
+      "words": [
+        {
+          "ar": "لِإِيلَافِ",
+          "ms": "kerana kebiasaan aman (tenteram)",
+          "en": "for the accustomed security of"
+        },
+        {
+          "ar": "قُرَيْشٍ",
+          "ms": "kaum Quraisy",
+          "en": "the Quraysh"
+        }
+      ],
+      "translation": {
+        "ms": "Kerana kebiasaan aman tenteram kaum Quraisy (penduduk Makkah).",
+        "en": "For the accustomed security of the Quraysh —"
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ",
+      "words": [
+        {
+          "ar": "إِيلَافِهِمْ",
+          "ms": "kebiasaan aman mereka",
+          "en": "their accustomed security [in]"
+        },
+        {
+          "ar": "رِحْلَةَ",
+          "ms": "perjalanan dagang",
+          "en": "the caravan"
+        },
+        {
+          "ar": "الشِّتَاءِ",
+          "ms": "musim sejuk",
+          "en": "of winter"
+        },
+        {
+          "ar": "وَالصَّيْفِ",
+          "ms": "dan musim panas",
+          "en": "and summer"
+        }
+      ],
+      "translation": {
+        "ms": "(Iaitu) kebiasaan aman tenteram perjalanan mereka (menjalankan perniagaan) pada musim sejuk dan musim panas.",
+        "en": "Their accustomed security [in] the caravan of winter and summer —"
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ",
+      "words": [
+        {
+          "ar": "فَلْيَعْبُدُوا",
+          "ms": "maka hendaklah mereka menyembah",
+          "en": "let them worship"
+        },
+        {
+          "ar": "رَبَّ",
+          "ms": "Tuhan",
+          "en": "the Lord of"
+        },
+        {
+          "ar": "هَٰذَا الْبَيْتِ",
+          "ms": "Rumah ini (Kaabah)",
+          "en": "this House (the Ka'bah)"
+        }
+      ],
+      "translation": {
+        "ms": "Maka hendaklah mereka menyembah Tuhan yang menguasai rumah (Kaabah) ini.",
+        "en": "Let them worship the Lord of this House,"
+      }
+    },
+    {
+      "n": 4,
+      "arabic": "الَّذِي أَطْعَمَهُمْ مِنْ جُوعٍ وَآمَنَهُمْ مِنْ خَوْفٍ",
+      "words": [
+        {
+          "ar": "الَّذِي أَطْعَمَهُمْ",
+          "ms": "Yang memberi mereka makan",
+          "en": "who has fed them"
+        },
+        {
+          "ar": "مِنْ جُوعٍ",
+          "ms": "daripada kelaparan",
+          "en": "[saving them] from hunger"
+        },
+        {
+          "ar": "وَآمَنَهُمْ",
+          "ms": "dan mengamankan mereka",
+          "en": "and made them safe"
+        },
+        {
+          "ar": "مِنْ خَوْفٍ",
+          "ms": "daripada ketakutan",
+          "en": "from fear"
+        }
+      ],
+      "translation": {
+        "ms": "Tuhan yang telah memberi mereka penghidupan (menyelamatkan mereka) daripada kelaparan, dan mengamankan mereka daripada ketakutan.",
+        "en": "Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Allah mengingatkan penduduk Makkah tentang dua nikmat paling asas dalam kehidupan: rezeki yang mencukupi dan rasa aman. Kerana nikmat itulah mereka diperintahkan menyembah Tuhan Pemilik Kaabah semata-mata.",
+    "en": "Allah reminds the people of Makkah of two foundational blessings of human life: sustenance and security. In gratitude for these blessings, they are called to worship the Lord of the Ka'bah alone."
+  },
+  "themes": {
+    "ms": [
+      "Makanan dan keamanan ialah nikmat besar yang sering dianggap biasa.",
+      "Jawapan kepada nikmat Allah ialah ketaatan dan ibadah yang tulus."
+    ],
+    "en": [
+      "Provision and safety are immense blessings often taken for granted.",
+      "The right response to Allah's blessings is sincere worship."
+    ]
+  },
+  "reflection": {
+    "ms": "Apabila anda membaca ayat terakhir — \"memberi makan daripada kelaparan dan mengamankan daripada ketakutan\" — bersyukurlah jika anda hari ini mempunyai makanan dan tempat yang aman untuk bersolat.",
+    "en": "When you recite the final verse — \"fed them from hunger and made them safe from fear\" — pause in gratitude if you have food today and a safe place to pray."
+  }
+}

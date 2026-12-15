@@ -1,0 +1,161 @@
+{
+  "id": "taawwudh",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Selepas doa iftitah dan sebelum membaca Surah Al-Fatihah, disunatkan membaca ta'awwudh (isti'adzah) secara perlahan, memohon perlindungan Allah daripada syaitan yang direjam.",
+    "en": "After the opening supplication and before reciting Surah Al-Fatihah, it is Sunnah to quietly recite the Ta'awwudh (seeking refuge), asking Allah for protection from the accursed Shaytan."
+  },
+  "recitations": [
+    {
+      "id": "taawwudh-001",
+      "label": {
+        "ms": "A'udhu billahi minash-shaitanir-rajim",
+        "en": "A'udhu billahi minash-shaitanir-rajim"
+      },
+      "short": {
+        "ms": "Lafaz ringkas",
+        "en": "Short wording"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "words": [
+        {
+          "ar": "أَعُوذُ",
+          "ms": "aku berlindung",
+          "en": "I seek refuge"
+        },
+        {
+          "ar": "بِاللَّهِ",
+          "ms": "dengan Allah",
+          "en": "with Allah"
+        },
+        {
+          "ar": "مِنَ",
+          "ms": "daripada",
+          "en": "from"
+        },
+        {
+          "ar": "الشَّيْطَانِ",
+          "ms": "syaitan",
+          "en": "Shaytan"
+        },
+        {
+          "ar": "الرَّجِيمِ",
+          "ms": "yang direjam (terkutuk)",
+          "en": "the accursed (expelled)"
+        }
+      ],
+      "translation": {
+        "ms": "Aku berlindung dengan Allah daripada syaitan yang direjam.",
+        "en": "I seek refuge with Allah from Shaytan, the accursed."
+      },
+      "explanation": {
+        "ms": "Allah memerintahkan kita memohon perlindungan kepada-Nya apabila hendak membaca al-Quran (Surah An-Nahl 16:98). Dalam solat, syaitan berusaha mengganggu tumpuan dan membisikkan urusan dunia agar kita lalai daripada bacaan kita.\n\nLafaz ini adalah bentuk yang paling masyhur dan digunakan dalam mazhab Syafi'i sebelum membaca al-Fatihah pada setiap rakaat (terutama pada rakaat pertama).",
+        "en": "Allah commands us to seek refuge with Him when we are about to recite the Quran (Surah An-Nahl 16:98). During prayer, Shaytan strives to disturb concentration and whisper worldly concerns so that we become heedless of what we recite.\n\nThis is the most widely used wording, recited quietly before Al-Fatihah."
+      },
+      "references": [
+        {
+          "kind": "quran",
+          "surah": 16,
+          "ayah": "98",
+          "source": {
+            "ms": "Surah An-Nahl",
+            "en": "Surah An-Nahl"
+          },
+          "text_ar": "فَإِذَا قَرَأْتَ الْقُرْآنَ فَاسْتَعِذْ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+          "summary": {
+            "ms": "\"Apabila kamu hendak membaca al-Quran, maka mohonlah perlindungan kepada Allah daripada syaitan yang direjam.\"",
+            "en": "\"So when you recite the Quran, seek refuge in Allah from Shaytan, the expelled [from His mercy].\""
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "taawwudh-002",
+      "label": {
+        "ms": "A'udhu billahis-sami'il-'alim",
+        "en": "A'udhu billahis-sami'il-'alim"
+      },
+      "short": {
+        "ms": "Lafaz panjang",
+        "en": "Longer wording"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
+      "words": [
+        {
+          "ar": "أَعُوذُ بِاللَّهِ",
+          "ms": "aku berlindung dengan Allah",
+          "en": "I seek refuge with Allah"
+        },
+        {
+          "ar": "السَّمِيعِ",
+          "ms": "Yang Maha Mendengar",
+          "en": "the All-Hearing"
+        },
+        {
+          "ar": "الْعَلِيمِ",
+          "ms": "Yang Maha Mengetahui",
+          "en": "the All-Knowing"
+        },
+        {
+          "ar": "مِنَ الشَّيْطَانِ الرَّجِيمِ",
+          "ms": "daripada syaitan yang direjam",
+          "en": "from the accursed Shaytan"
+        },
+        {
+          "ar": "مِنْ هَمْزِهِ",
+          "ms": "daripada bisikan/godaannya",
+          "en": "from his madness/prompting"
+        },
+        {
+          "ar": "وَنَفْخِهِ",
+          "ms": "kesombongan yang ditiupkannya",
+          "en": "his arrogance"
+        },
+        {
+          "ar": "وَنَفْثِهِ",
+          "ms": "dan hembusan sihir/syair buruknya",
+          "en": "and his evil whisperings"
+        }
+      ],
+      "translation": {
+        "ms": "Aku berlindung dengan Allah Yang Maha Mendengar lagi Maha Mengetahui daripada syaitan yang direjam: daripada godaannya, tiupan kesombongannya dan hembusan buruknya.",
+        "en": "I seek refuge with Allah, the All-Hearing, the All-Knowing, from the accursed Shaytan: from his prompting, his arrogance and his evil whisperings."
+      },
+      "explanation": {
+        "ms": "Lafaz ini diriwayatkan daripada Abu Sa'id Al-Khudri رضي الله عنه dalam Sunan Abu Dawud dan Jami' At-Tirmizi. Para perawi hadis menafsirkan \"hamz\" sebagai gangguan akal, \"nafkh\" sebagai rasa sombong, dan \"nafth\" sebagai kata-kata atau syair yang tercela.",
+        "en": "This wording is narrated from Abu Sa'id Al-Khudri (may Allah be pleased with him) in Sunan Abu Dawud and Jami' At-Tirmidhi. Narrators explained \"hamz\" as madness or agitation, \"nafkh\" as pride, and \"nafth\" as blameworthy speech or poetry."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sunan Abu Dawud",
+            "en": "Sunan Abu Dawud"
+          },
+          "narrator": {
+            "ms": "Abu Sa'id Al-Khudri رضي الله عنه",
+            "en": "Abu Sa'id Al-Khudri (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Perlu semakan penggredan",
+            "en": "Grading needs verification"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh At-Tirmizi dan Ibn Majah. Sebahagian ulama hadis membincangkan kesahihan sanadnya; rujuk Al-Adhkar dan semakan muhaqqiq.",
+            "en": "Also narrated by At-Tirmidhi and Ibn Majah. Some hadith scholars discussed its chain; check Al-Adhkar and scholarly verification."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Kita tidak mampu menjaga hati sendiri tanpa pertolongan Allah. Dengan ta'awwudh, anda mengakui kelemahan diri dan meminta Allah melindungi hati anda daripada gangguan sebelum memulakan bacaan al-Quran.",
+    "en": "We cannot guard our own hearts without Allah's help. With the Ta'awwudh, you acknowledge your own weakness and ask Allah to shelter your heart from distraction before beginning the Quran."
+  }
+}

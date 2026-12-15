@@ -1,0 +1,216 @@
+{
+  "number": 109,
+  "slug": "al-kafirun",
+  "verification_status": "pending",
+  "name": {
+    "ms": "Al-Kafirun",
+    "en": "Al-Kafirun"
+  },
+  "name_ar": "الكافرون",
+  "meaning": {
+    "ms": "Orang-orang Kafir",
+    "en": "The Disbelievers"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "قُلْ يَا أَيُّهَا الْكَافِرُونَ",
+      "words": [
+        {
+          "ar": "قُلْ",
+          "ms": "Katakanlah",
+          "en": "Say"
+        },
+        {
+          "ar": "يَا أَيُّهَا",
+          "ms": "wahai",
+          "en": "O"
+        },
+        {
+          "ar": "الْكَافِرُونَ",
+          "ms": "orang-orang kafir",
+          "en": "disbelievers"
+        }
+      ],
+      "translation": {
+        "ms": "Katakanlah (wahai Muhammad): Wahai orang-orang kafir!",
+        "en": "Say: O disbelievers,"
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "لَا أَعْبُدُ مَا تَعْبُدُونَ",
+      "words": [
+        {
+          "ar": "لَا أَعْبُدُ",
+          "ms": "aku tidak akan menyembah",
+          "en": "I do not worship"
+        },
+        {
+          "ar": "مَا",
+          "ms": "apa yang",
+          "en": "what"
+        },
+        {
+          "ar": "تَعْبُدُونَ",
+          "ms": "kamu sembah",
+          "en": "you worship"
+        }
+      ],
+      "translation": {
+        "ms": "Aku tidak akan menyembah apa yang kamu sembah.",
+        "en": "I do not worship what you worship."
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ",
+      "words": [
+        {
+          "ar": "وَلَا أَنْتُمْ",
+          "ms": "dan kamu tidak",
+          "en": "nor are you"
+        },
+        {
+          "ar": "عَابِدُونَ",
+          "ms": "menyembah",
+          "en": "worshippers of"
+        },
+        {
+          "ar": "مَا أَعْبُدُ",
+          "ms": "apa yang aku sembah",
+          "en": "what I worship"
+        }
+      ],
+      "translation": {
+        "ms": "Dan kamu tidak mahu menyembah (Allah) yang aku sembah.",
+        "en": "Nor are you worshippers of what I worship."
+      }
+    },
+    {
+      "n": 4,
+      "arabic": "وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ",
+      "words": [
+        {
+          "ar": "وَلَا أَنَا",
+          "ms": "dan aku tidak akan",
+          "en": "nor will I be"
+        },
+        {
+          "ar": "عَابِدٌ",
+          "ms": "menjadi penyembah",
+          "en": "a worshipper of"
+        },
+        {
+          "ar": "مَا عَبَدْتُمْ",
+          "ms": "apa yang kamu sembah",
+          "en": "what you worship"
+        }
+      ],
+      "translation": {
+        "ms": "Dan aku tidak akan beribadat secara kamu beribadat.",
+        "en": "Nor will I be a worshipper of what you worship."
+      }
+    },
+    {
+      "n": 5,
+      "arabic": "وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ",
+      "words": [
+        {
+          "ar": "وَلَا أَنْتُمْ",
+          "ms": "dan kamu pula tidak",
+          "en": "nor will you be"
+        },
+        {
+          "ar": "عَابِدُونَ",
+          "ms": "menyembah",
+          "en": "worshippers of"
+        },
+        {
+          "ar": "مَا أَعْبُدُ",
+          "ms": "apa yang aku sembah",
+          "en": "what I worship"
+        }
+      ],
+      "translation": {
+        "ms": "Dan kamu pula tidak mahu beribadat secara aku beribadat.",
+        "en": "Nor will you be worshippers of what I worship."
+      }
+    },
+    {
+      "n": 6,
+      "arabic": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+      "words": [
+        {
+          "ar": "لَكُمْ",
+          "ms": "bagi kamu",
+          "en": "for you is"
+        },
+        {
+          "ar": "دِينُكُمْ",
+          "ms": "agama kamu",
+          "en": "your religion"
+        },
+        {
+          "ar": "وَلِيَ",
+          "ms": "dan bagiku",
+          "en": "and for me is"
+        },
+        {
+          "ar": "دِينِ",
+          "ms": "agamaku",
+          "en": "my religion"
+        }
+      ],
+      "translation": {
+        "ms": "Bagi kamu agama kamu, dan bagiku agamaku.",
+        "en": "For you is your religion, and for me is my religion."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Surah Al-Kafirun ialah pengisytiharan tegas tentang keikhlasan beribadah hanya kepada Allah dan berlepas diri daripada syirik. Tidak ada kompromi dalam akidah dan penyembahan.",
+    "en": "Surah Al-Kafirun is a clear declaration of exclusive devotion to Allah and dissociation from associating partners with Him. There is no compromise in worship."
+  },
+  "themes": {
+    "ms": [
+      "Berlepas diri daripada syirik dan penyembahan selain Allah.",
+      "Ketegasan prinsip akidah bersama kejelasan batas."
+    ],
+    "en": [
+      "Freeing oneself from shirk and worship of anything besides Allah.",
+      "Steadfastness in faith with clarity of boundaries."
+    ]
+  },
+  "hadith": [
+    {
+      "kind": "hadith",
+      "source": {
+        "ms": "Sahih Muslim",
+        "en": "Sahih Muslim"
+      },
+      "number": "726",
+      "summary": {
+        "ms": "Nabi ﷺ membaca Surah Al-Kafirun dan Surah Al-Ikhlas dalam dua rakaat sunat sebelum Subuh.",
+        "en": "The Prophet ﷺ recited Surah Al-Kafirun and Surah Al-Ikhlas in the two Sunnah rak'ahs before Fajr."
+      },
+      "narrator": {
+        "ms": "Abu Hurairah رضي الله عنه",
+        "en": "Abu Hurairah (may Allah be pleased with him)"
+      },
+      "grading": {
+        "ms": "Sahih",
+        "en": "Sahih"
+      },
+      "status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Ketika membaca surah ini, perbaharuilah janji di dalam hati: ibadah, ketaatan dan pergantungan anda hanya untuk Allah semata-mata.",
+    "en": "As you recite this Surah, renew the promise in your heart: your worship, obedience and devotion belong to Allah alone."
+  }
+}

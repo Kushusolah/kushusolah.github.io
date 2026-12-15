@@ -1,0 +1,164 @@
+{
+  "id": "doa-sebelum-salam",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Selepas selesai Selawat Ibrahimiyyah dan sebelum memberi salam, disunatkan berdoa kepada Allah. Nabi ﷺ mengajar beberapa doa yang sangat agung untuk dibaca pada waktu ini, khususnya memohon perlindungan daripada empat perkara.",
+    "en": "After finishing Salawat Ibrahimiyyah and before giving the Salam, it is Sunnah to supplicate to Allah. The Prophet ﷺ taught several profound supplications for this moment, especially seeking refuge from four things."
+  },
+  "recitations": [
+    {
+      "id": "sebelumsalam-001",
+      "label": {
+        "ms": "Berlindung daripada empat perkara",
+        "en": "Seeking refuge from four things"
+      },
+      "short": {
+        "ms": "4 perlindungan",
+        "en": "4 protections"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+      "words": [
+        {
+          "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ",
+          "ms": "Ya Allah, sesungguhnya aku berlindung dengan-Mu",
+          "en": "O Allah, indeed I seek refuge with You"
+        },
+        {
+          "ar": "مِنْ عَذَابِ جَهَنَّمَ",
+          "ms": "daripada azab neraka Jahanam",
+          "en": "from the punishment of Hellfire"
+        },
+        {
+          "ar": "وَمِنْ عَذَابِ الْقَبْرِ",
+          "ms": "daripada azab kubur",
+          "en": "from the punishment of the grave"
+        },
+        {
+          "ar": "وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ",
+          "ms": "daripada fitnah kehidupan dan kematian",
+          "en": "from the trials of life and death"
+        },
+        {
+          "ar": "وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+          "ms": "dan daripada kejahatan fitnah Al-Masih Dajjal",
+          "en": "and from the evil of the trial of the False Messiah (Dajjal)"
+        }
+      ],
+      "translation": {
+        "ms": "Ya Allah, sesungguhnya aku berlindung dengan-Mu daripada azab neraka Jahanam, daripada azab kubur, daripada fitnah kehidupan dan kematian, serta daripada kejahatan fitnah Al-Masih Dajjal.",
+        "en": "O Allah, indeed I seek refuge with You from the punishment of Hellfire, from the punishment of the grave, from the trials of life and death, and from the evil of the trial of the False Messiah (Dajjal)."
+      },
+      "explanation": {
+        "ms": "Nabi ﷺ secara khusus menyuruh umatnya memohon perlindungan daripada empat perkara ini setelah selesai tasyahhud akhir. Fitnah kehidupan ialah ujian syubhat, syahwat dan musibah sepanjang hidup, manakala fitnah kematian ialah ujian ketika sakaratulmaut dan soalan di alam kubur.",
+        "en": "The Prophet ﷺ specifically instructed us to seek refuge from these four things after the final Tashahhud. The trials of life include doubts, desires and hardships throughout life, while the trials of death include the moment of dying and the questioning in the grave."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "588",
+          "narrator": {
+            "ms": "Abu Hurairah رضي الله عنه",
+            "en": "Abu Hurairah (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "sebelumsalam-002",
+      "label": {
+        "ms": "Doa yang diajarkan kepada Abu Bakar رضي الله عنه",
+        "en": "Supplication taught to Abu Bakr (may Allah be pleased with him)"
+      },
+      "short": {
+        "ms": "Doa Abu Bakar",
+        "en": "Abu Bakr's dua"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+      "words": [
+        {
+          "ar": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي",
+          "ms": "Ya Allah, sesungguhnya aku telah menzalimi diriku",
+          "en": "O Allah, indeed I have wronged myself"
+        },
+        {
+          "ar": "ظُلْمًا كَثِيرًا",
+          "ms": "dengan kezaliman yang banyak",
+          "en": "with much wrongdoing"
+        },
+        {
+          "ar": "وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+          "ms": "dan tiada siapa yang mengampunkan dosa melainkan Engkau",
+          "en": "and none forgives sins except You"
+        },
+        {
+          "ar": "فَاغْفِرْ لِي",
+          "ms": "maka ampunilah aku",
+          "en": "so forgive me"
+        },
+        {
+          "ar": "مَغْفِرَةً مِنْ عِنْدِكَ",
+          "ms": "dengan keampunan daripada sisi-Mu",
+          "en": "with a forgiveness from You"
+        },
+        {
+          "ar": "وَارْحَمْنِي",
+          "ms": "dan rahmatilah aku",
+          "en": "and have mercy on me"
+        },
+        {
+          "ar": "إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+          "ms": "sesungguhnya Engkaulah Yang Maha Pengampun lagi Maha Penyayang",
+          "en": "indeed You are the Most Forgiving, the Most Merciful"
+        }
+      ],
+      "translation": {
+        "ms": "Ya Allah, sesungguhnya aku telah banyak menzalimi diriku sendiri, dan tiada sesiapa yang dapat mengampunkan dosa melainkan Engkau. Maka ampunilah aku dengan keampunan daripada sisi-Mu dan rahmatilah aku; sesungguhnya Engkaulah Yang Maha Pengampun lagi Maha Penyayang.",
+        "en": "O Allah, indeed I have greatly wronged myself, and none forgives sins except You. So grant me forgiveness from Yourself and have mercy on me; indeed You are the Most Forgiving, the Most Merciful."
+      },
+      "explanation": {
+        "ms": "Abu Bakar As-Siddiq رضي الله عنه meminta Nabi ﷺ mengajarnya satu doa untuk dibaca dalam solat, lalu baginda mengajarkan doa ini. Jika sahabat yang paling mulia pun diajarkan mengakui kekurangannya di hadapan Allah, maka kita lebih lagi memerlukan doa ini.",
+        "en": "Abu Bakr As-Siddiq (may Allah be pleased with him) asked the Prophet ﷺ to teach him a supplication to recite in his prayer, and he taught him this. If the greatest of Companions was taught to confess his shortcomings before Allah, how much more do we need it."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "834",
+          "narrator": {
+            "ms": "Abu Bakar As-Siddiq رضي الله عنه",
+            "en": "Abu Bakr As-Siddiq (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh Muslim (no. 2705).",
+            "en": "Also narrated by Muslim (no. 2705)."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Sebelum menutup pertemuan ini dengan salam, anda masih berada di hadapan Allah dalam keadaan yang paling dekat. Jangan tergesa-gesa menamatkan solat; panjatkan doa dengan rendah hati.",
+    "en": "Before closing this meeting with the Salam, you are still sitting directly before Allah. Do not hurry out of prayer; ask Him with a humble heart."
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "number": 110,
+  "slug": "an-nasr",
+  "verification_status": "pending",
+  "name": {
+    "ms": "An-Nasr",
+    "en": "An-Nasr"
+  },
+  "name_ar": "النصر",
+  "meaning": {
+    "ms": "Pertolongan",
+    "en": "The Help"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ",
+      "words": [
+        {
+          "ar": "إِذَا جَاءَ",
+          "ms": "apabila datang",
+          "en": "when comes"
+        },
+        {
+          "ar": "نَصْرُ اللَّهِ",
+          "ms": "pertolongan Allah",
+          "en": "the help of Allah"
+        },
+        {
+          "ar": "وَالْفَتْحُ",
+          "ms": "dan kemenangan (pembukaan Makkah)",
+          "en": "and the victory"
+        }
+      ],
+      "translation": {
+        "ms": "Apabila datang pertolongan Allah dan kemenangan (semasa engkau wahai Muhammad berjaya menguasai negeri Makkah).",
+        "en": "When the victory of Allah has come and the conquest,"
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا",
+      "words": [
+        {
+          "ar": "وَرَأَيْتَ",
+          "ms": "dan engkau melihat",
+          "en": "and you see"
+        },
+        {
+          "ar": "النَّاسَ",
+          "ms": "manusia",
+          "en": "the people"
+        },
+        {
+          "ar": "يَدْخُلُونَ",
+          "ms": "masuk",
+          "en": "entering"
+        },
+        {
+          "ar": "فِي دِينِ اللَّهِ",
+          "ms": "ke dalam agama Allah",
+          "en": "into the religion of Allah"
+        },
+        {
+          "ar": "أَفْوَاجًا",
+          "ms": "beramai-ramai (berbondong-bondong)",
+          "en": "in multitudes"
+        }
+      ],
+      "translation": {
+        "ms": "Dan engkau melihat manusia masuk dalam agama Allah beramai-ramai.",
+        "en": "And you see the people entering into the religion of Allah in multitudes,"
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ إِنَّهُ كَانَ تَوَّابًا",
+      "words": [
+        {
+          "ar": "فَسَبِّحْ",
+          "ms": "maka ucapkanlah tasbih",
+          "en": "then exalt"
+        },
+        {
+          "ar": "بِحَمْدِ رَبِّكَ",
+          "ms": "dengan memuji Tuhanmu",
+          "en": "with praise of your Lord"
+        },
+        {
+          "ar": "وَاسْتَغْفِرْهُ",
+          "ms": "dan mintalah ampun kepada-Nya",
+          "en": "and ask forgiveness of Him"
+        },
+        {
+          "ar": "إِنَّهُ",
+          "ms": "sesungguhnya Dia",
+          "en": "indeed, He"
+        },
+        {
+          "ar": "كَانَ تَوَّابًا",
+          "ms": "Maha Menerima taubat",
+          "en": "is ever Accepting of repentance"
+        }
+      ],
+      "translation": {
+        "ms": "Maka ucapkanlah tasbih dengan memuji Tuhanmu dan mintalah ampun kepada-Nya, sesungguhnya Dia sangat-sangat menerima taubat.",
+        "en": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Surah An-Nasr mengajarkan adab ketika menerima kejayaan: bukannya berbangga diri, tetapi bertasbih, memuji Allah dan beristighfar. Diriwayatkan dalam Sahih Al-Bukhari bahawa Ibn Abbas رضي الله عنهما memahami surah ini sebagai isyarat semakin dekatnya ajal Rasulullah ﷺ, dan selepas turunnya surah ini baginda banyak membaca \"Subhanakallahumma rabbana wa bihamdika, Allahummaghfir li\" dalam rukuk dan sujud.",
+    "en": "Surah An-Nasr teaches humility in moments of success: rather than pride, respond with glorification, praise and seeking forgiveness. In Sahih Al-Bukhari, Ibn 'Abbas understood this Surah as a sign that the Prophet's ﷺ mission was nearing completion, and after its revelation he frequently said \"Subhanakallahumma rabbana wa bihamdika, Allahummaghfir li\" in Ruku' and Sujud."
+  },
+  "themes": {
+    "ms": [
+      "Kejayaan dan pertolongan datang daripada Allah semata-mata.",
+      "Kerendahan hati, syukur dan istighfar sebagai penutup amal."
+    ],
+    "en": [
+      "Victory and help come from Allah alone.",
+      "Humility, gratitude and seeking forgiveness as the proper closing to effort."
+    ]
+  },
+  "reflection": {
+    "ms": "Apabila Allah memberi kejayaan atau kemudahan dalam hidup anda, sambutlah dengan memuji-Nya dan beristighfar — bukan dengan rasa bangga diri.",
+    "en": "Whenever Allah grants you ease or success in life, meet it with praise and seeking forgiveness — never with self-admiration."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "takbiratul-ihram",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Berdiri tegak menghadap kiblat, angkat kedua-dua tangan dan ucapkan \"Allahu akbar\". Dengan takbir ini, anda memasuki solat: perkara yang dibolehkan di luar solat — bercakap, makan, berpaling — kini menjadi terlarang sehingga salam.",
+    "en": "Stand upright facing the Qiblah, raise both hands and say \"Allahu akbar\". With this takbir you enter the prayer: things permitted outside prayer — speaking, eating, turning away — now become forbidden until the Salam."
+  },
+  "recitations": [
+    {
+      "id": "takbir-001",
+      "label": {
+        "ms": "Takbiratul Ihram",
+        "en": "The opening takbir"
+      },
+      "arabic": "اللَّهُ أَكْبَرُ",
+      "words": [
+        {
+          "ar": "اللَّهُ",
+          "ms": "Allah",
+          "en": "Allah"
+        },
+        {
+          "ar": "أَكْبَرُ",
+          "ms": "Maha Besar",
+          "en": "is the Greatest"
+        }
+      ],
+      "translation": {
+        "ms": "Allah Maha Besar.",
+        "en": "Allah is the Greatest."
+      },
+      "explanation": {
+        "ms": "Perkataan أَكْبَرُ (akbar) dari segi bahasa bermaksud \"lebih besar\". Ia membawa makna bahawa Allah lebih besar daripada segala sesuatu — lebih besar daripada urusan, kebimbangan dan keinginan yang mungkin mengganggu fikiran kita.\n\nTakbir ini dinamakan \"takbiratul ihram\" kerana ia menjadikan perkara-perkara yang biasa dibolehkan di luar solat sebagai haram dilakukan semasa solat.",
+        "en": "The word أَكْبَرُ (akbar) linguistically means \"greater\". It conveys that Allah is greater than everything — greater than the matters, worries and desires that may distract our minds.\n\nThis takbir is called \"takbiratul ihram\" (the takbir of entering sanctity) because it makes things normally permitted outside prayer forbidden during the prayer."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sunan Abu Dawud",
+            "en": "Sunan Abu Dawud"
+          },
+          "number": "61",
+          "text_ar": "مِفْتَاحُ الصَّلَاةِ الطُّهُورُ، وَتَحْرِيمُهَا التَّكْبِيرُ، وَتَحْلِيلُهَا التَّسْلِيمُ",
+          "summary": {
+            "ms": "\"Kunci solat ialah bersuci, permulaannya (yang mengharamkan) ialah takbir, dan penutupnya (yang menghalalkan) ialah salam.\"",
+            "en": "\"The key to prayer is purification; its beginning (that makes things forbidden) is the takbir, and its ending (that makes them permitted) is the Salam.\""
+          },
+          "narrator": {
+            "ms": "Ali bin Abi Talib رضي الله عنه",
+            "en": "'Ali ibn Abi Talib (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Hasan sahih (perlu disahkan)",
+            "en": "Hasan sahih (to be confirmed)"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh At-Tirmizi (no. 3) dan Ibn Majah. Penggredan dan nombor perlu disahkan.",
+            "en": "Also narrated by At-Tirmidhi (no. 3) and Ibn Majah. Grading and numbers need confirmation."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Anda sedang memulakan pertemuan dengan Allah. Ketika menyebut \"Allahu akbar\", ingatlah bahawa apa sahaja yang memenuhi fikiran anda saat ini — kerja, kebimbangan, telefon — semuanya kecil di sisi Allah. Tinggalkan semuanya, dan hadirkan hati di hadapan Pencipta anda.",
+    "en": "You are beginning your audience with Allah. As you say \"Allahu akbar\", remember that whatever fills your mind right now — work, worries, your phone — is small before Allah. Leave it all behind and bring your heart before your Creator."
+  }
+}

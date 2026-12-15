@@ -1,0 +1,216 @@
+{
+  "id": "zikir-rukuk",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Ketika berada dalam keadaan rukuk, bacalah zikir yang mengagungkan Allah. Nabi ﷺ melarang membaca al-Quran ketika rukuk dan sujud, sebaliknya baginda memerintahkan agar kita mengagungkan Tuhan ketika rukuk.\n\nTerdapat beberapa lafaz zikir rukuk yang sahih; anda boleh membaca salah satu atau menggabungkannya dalam doa yang panjang.",
+    "en": "While bowing in Ruku', recite words that magnify Allah. The Prophet ﷺ forbade reciting the Quran in Ruku' and Sujud, and instead instructed us to glorify the Lord in Ruku'.\n\nSeveral authentic wordings are narrated; you may recite any one of them."
+  },
+  "recitations": [
+    {
+      "id": "zruku-001",
+      "label": {
+        "ms": "Subhana rabbiyal-'azim",
+        "en": "Subhana rabbiyal-'azim"
+      },
+      "short": {
+        "ms": "Subhana rabbiyal-'azim",
+        "en": "Subhana rabbiyal-'azim"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+      "repeat": {
+        "ms": "Dibaca 3 kali (atau lebih)",
+        "en": "Recited 3 times (or more)"
+      },
+      "words": [
+        {
+          "ar": "سُبْحَانَ",
+          "ms": "Maha Suci",
+          "en": "Glory be to"
+        },
+        {
+          "ar": "رَبِّيَ",
+          "ms": "Tuhanku",
+          "en": "my Lord"
+        },
+        {
+          "ar": "الْعَظِيمِ",
+          "ms": "Yang Maha Agung",
+          "en": "the Most Great"
+        }
+      ],
+      "translation": {
+        "ms": "Maha Suci Tuhanku Yang Maha Agung.",
+        "en": "Glory be to my Lord, the Most Great."
+      },
+      "explanation": {
+        "ms": "سُبْحَانَ bermaksud menyucikan Allah daripada segala kekurangan dan sifat yang tidak layak bagi-Nya. الْعَظِيمِ pula bermaksud Yang Maha Agung dari segi zat, sifat dan kekuasaan-Nya.\n\nSebahagian riwayat dalam Sunan Abu Dawud menambah \"وَبِحَمْدِهِ\" (dan dengan memuji-Nya); riwayat tanpa tambahan ini terdapat dalam Sahih Muslim.",
+        "en": "سُبْحَانَ means declaring Allah completely free of any imperfection or anything unworthy of Him. الْعَظِيمِ means the Most Great in His essence, attributes and sovereignty.\n\nA narration in Sunan Abu Dawud adds \"وَبِحَمْدِهِ\" (and with His praise); the wording without this addition is in Sahih Muslim."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "772",
+          "narrator": {
+            "ms": "Huzaifah bin Al-Yaman رضي الله عنه",
+            "en": "Hudhaifah ibn Al-Yaman (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "zruku-002",
+      "label": {
+        "ms": "Subhanakallahumma rabbana wa bihamdik",
+        "en": "Subhanakallahumma rabbana wa bihamdik"
+      },
+      "short": {
+        "ms": "Subhanakallahumma",
+        "en": "Subhanakallahumma"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+      "words": [
+        {
+          "ar": "سُبْحَانَكَ",
+          "ms": "Maha Suci Engkau",
+          "en": "Glory be to You"
+        },
+        {
+          "ar": "اللَّهُمَّ",
+          "ms": "ya Allah",
+          "en": "O Allah"
+        },
+        {
+          "ar": "رَبَّنَا",
+          "ms": "Tuhan kami",
+          "en": "our Lord"
+        },
+        {
+          "ar": "وَبِحَمْدِكَ",
+          "ms": "dan dengan memuji-Mu",
+          "en": "and with Your praise"
+        },
+        {
+          "ar": "اللَّهُمَّ اغْفِرْ لِي",
+          "ms": "ya Allah, ampunilah aku",
+          "en": "O Allah, forgive me"
+        }
+      ],
+      "translation": {
+        "ms": "Maha Suci Engkau ya Allah, Tuhan kami, dan dengan memuji-Mu. Ya Allah, ampunilah aku.",
+        "en": "Glory be to You, O Allah, our Lord, and with Your praise. O Allah, forgive me."
+      },
+      "explanation": {
+        "ms": "Aisyah رضي الله عنها menceritakan bahawa Nabi ﷺ banyak membaca zikir ini dalam rukuk dan sujud baginda, sebagai mengamalkan perintah al-Quran dalam Surah An-Nasr (110:3): \"Maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya.\"",
+        "en": "'A'ishah (may Allah be pleased with her) reported that the Prophet ﷺ frequently said this in his Ruku' and Sujud, acting upon the Quranic command in Surah An-Nasr (110:3): \"Exalt Him with praise of your Lord and ask forgiveness of Him.\""
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "794",
+          "narrator": {
+            "ms": "Aisyah رضي الله عنها",
+            "en": "'A'ishah (may Allah be pleased with her)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh Muslim (no. 484).",
+            "en": "Also narrated by Muslim (no. 484)."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "zruku-003",
+      "label": {
+        "ms": "Subbuhun Quddus",
+        "en": "Subbuhun Quddus"
+      },
+      "short": {
+        "ms": "Subbuhun Quddus",
+        "en": "Subbuhun Quddus"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "سُبُّوحٌ قُدُّوسٌ، رَبُّ الْمَلَائِكَةِ وَالرُّوحِ",
+      "words": [
+        {
+          "ar": "سُبُّوحٌ",
+          "ms": "Maha Suci (daripada segala kekurangan)",
+          "en": "Perfectly Glorified"
+        },
+        {
+          "ar": "قُدُّوسٌ",
+          "ms": "Maha Kudus (Maha Bersih)",
+          "en": "Most Holy"
+        },
+        {
+          "ar": "رَبُّ",
+          "ms": "Tuhan",
+          "en": "Lord of"
+        },
+        {
+          "ar": "الْمَلَائِكَةِ",
+          "ms": "para malaikat",
+          "en": "the angels"
+        },
+        {
+          "ar": "وَالرُّوحِ",
+          "ms": "dan Ruh (Jibril)",
+          "en": "and the Spirit (Jibril)"
+        }
+      ],
+      "translation": {
+        "ms": "Maha Suci lagi Maha Kudus, Tuhan sekalian malaikat dan Ruh (Jibril).",
+        "en": "Perfectly Glorified and Most Holy, Lord of the angels and the Spirit."
+      },
+      "explanation": {
+        "ms": "Zikir ini juga diriwayatkan dibaca oleh Nabi ﷺ ketika rukuk dan sujud. \"Ar-Ruh\" menurut ramai ulama tafsir dan hadis merujuk kepada Malaikat Jibril عليه السلام, disebut secara khusus kerana kemuliaannya.",
+        "en": "This remembrance is also narrated to have been recited by the Prophet ﷺ in both Ruku' and Sujud. \"Ar-Ruh\" (the Spirit) is understood by many scholars to refer to Angel Jibril (peace be upon him), mentioned specifically in honour of his rank."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "487",
+          "narrator": {
+            "ms": "Aisyah رضي الله عنها",
+            "en": "'A'ishah (may Allah be pleased with her)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Ketika anda mengucapkan \"Maha Suci Tuhanku Yang Maha Agung\", rasakan betapa kecilnya diri kita di hadapan Pencipta langit dan bumi. Rukuk melatih hati untuk membuang sifat sombong.",
+    "en": "As you say \"Glory be to my Lord, the Most Great\", feel how small we are before the Creator of the heavens and the earth. Ruku' trains the heart to let go of pride."
+  }
+}

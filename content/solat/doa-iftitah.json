@@ -1,0 +1,413 @@
+{
+  "id": "doa-iftitah",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Selepas takbiratul ihram, letakkan tangan kanan di atas tangan kiri dan bacalah doa iftitah secara perlahan sebelum al-Fatihah. Doa iftitah adalah sunat; solat tetap sah jika ia tidak dibaca.\n\nNabi ﷺ diriwayatkan membaca beberapa lafaz iftitah yang berbeza. Memadai membaca salah satu daripadanya.",
+    "en": "After the opening takbir, place the right hand over the left and quietly recite an opening supplication before Al-Fatihah. The opening supplication is Sunnah; the prayer remains valid if it is not recited.\n\nThe Prophet ﷺ is reported to have recited several different opening supplications. Reciting any one of them is sufficient."
+  },
+  "recitations": [
+    {
+      "id": "iftitah-001",
+      "label": {
+        "ms": "Allahu akbar kabira",
+        "en": "Allahu akbar kabira"
+      },
+      "short": {
+        "ms": "Allahu akbar kabira",
+        "en": "Allahu akbar kabira"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "اللَّهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا",
+      "words": [
+        {
+          "ar": "اللَّهُ أَكْبَرُ",
+          "ms": "Allah Maha Besar",
+          "en": "Allah is the Greatest"
+        },
+        {
+          "ar": "كَبِيرًا",
+          "ms": "dengan sebesar-besarnya",
+          "en": "in utmost greatness"
+        },
+        {
+          "ar": "وَالْحَمْدُ لِلَّهِ",
+          "ms": "dan segala puji bagi Allah",
+          "en": "and all praise is for Allah"
+        },
+        {
+          "ar": "كَثِيرًا",
+          "ms": "dengan sebanyak-banyaknya",
+          "en": "abundantly"
+        },
+        {
+          "ar": "وَسُبْحَانَ اللَّهِ",
+          "ms": "dan Maha Suci Allah",
+          "en": "and glory be to Allah"
+        },
+        {
+          "ar": "بُكْرَةً",
+          "ms": "pada waktu pagi",
+          "en": "in the morning"
+        },
+        {
+          "ar": "وَأَصِيلًا",
+          "ms": "dan petang",
+          "en": "and the evening"
+        }
+      ],
+      "translation": {
+        "ms": "Allah Maha Besar dengan sebesar-besarnya, segala puji bagi Allah dengan sebanyak-banyaknya, dan Maha Suci Allah pada waktu pagi dan petang.",
+        "en": "Allah is the Greatest, in utmost greatness; abundant praise is for Allah; and glory be to Allah morning and evening."
+      },
+      "explanation": {
+        "ms": "Lafaz ini menghimpunkan takbir (membesarkan Allah), tahmid (memuji Allah) dan tasbih (menyucikan Allah). Dalam riwayat ini, seorang sahabat mengucapkannya dalam solat, lalu Nabi ﷺ menyatakan rasa kagum terhadapnya dan bersabda bahawa pintu-pintu langit dibukakan untuknya.",
+        "en": "This wording gathers takbir (magnifying Allah), tahmid (praising Allah) and tasbih (declaring Allah free of imperfection). In this narration, a Companion said it in prayer, and the Prophet ﷺ expressed his wonder at it and said that the gates of heaven were opened for it."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "601",
+          "text_ar": "عَجِبْتُ لَهَا، فُتِحَتْ لَهَا أَبْوَابُ السَّمَاءِ",
+          "summary": {
+            "ms": "\"Aku kagum dengannya; pintu-pintu langit dibukakan untuknya.\"",
+            "en": "\"I marvelled at it; the gates of heaven were opened for it.\""
+          },
+          "narrator": {
+            "ms": "Abdullah bin Umar رضي الله عنهما",
+            "en": "'Abdullah ibn 'Umar (may Allah be pleased with them)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "iftitah-002",
+      "label": {
+        "ms": "Wajjahtu wajhiya",
+        "en": "Wajjahtu wajhiya"
+      },
+      "short": {
+        "ms": "Wajjahtu",
+        "en": "Wajjahtu"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لَا شَرِيكَ لَهُ، وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ",
+      "words": [
+        {
+          "ar": "وَجَّهْتُ وَجْهِيَ",
+          "ms": "aku hadapkan wajahku",
+          "en": "I have turned my face"
+        },
+        {
+          "ar": "لِلَّذِي فَطَرَ",
+          "ms": "kepada (Allah) yang mencipta",
+          "en": "to the One who originated"
+        },
+        {
+          "ar": "السَّمَاوَاتِ وَالْأَرْضَ",
+          "ms": "langit dan bumi",
+          "en": "the heavens and the earth"
+        },
+        {
+          "ar": "حَنِيفًا",
+          "ms": "dengan lurus (bertauhid)",
+          "en": "in pure devotion"
+        },
+        {
+          "ar": "وَمَا أَنَا مِنَ الْمُشْرِكِينَ",
+          "ms": "dan aku bukan daripada golongan musyrik",
+          "en": "and I am not of those who associate partners"
+        },
+        {
+          "ar": "إِنَّ صَلَاتِي",
+          "ms": "sesungguhnya solatku",
+          "en": "indeed my prayer"
+        },
+        {
+          "ar": "وَنُسُكِي",
+          "ms": "ibadahku",
+          "en": "my worship"
+        },
+        {
+          "ar": "وَمَحْيَايَ",
+          "ms": "hidupku",
+          "en": "my living"
+        },
+        {
+          "ar": "وَمَمَاتِي",
+          "ms": "dan matiku",
+          "en": "and my dying"
+        },
+        {
+          "ar": "لِلَّهِ رَبِّ الْعَالَمِينَ",
+          "ms": "bagi Allah, Tuhan sekalian alam",
+          "en": "are for Allah, Lord of all the worlds"
+        },
+        {
+          "ar": "لَا شَرِيكَ لَهُ",
+          "ms": "tiada sekutu bagi-Nya",
+          "en": "He has no partner"
+        },
+        {
+          "ar": "وَبِذَلِكَ أُمِرْتُ",
+          "ms": "dan dengan itu aku diperintahkan",
+          "en": "and this I have been commanded"
+        },
+        {
+          "ar": "وَأَنَا مِنَ الْمُسْلِمِينَ",
+          "ms": "dan aku daripada golongan Muslim",
+          "en": "and I am of the Muslims"
+        }
+      ],
+      "translation": {
+        "ms": "Aku hadapkan wajahku kepada Tuhan yang mencipta langit dan bumi, dengan lurus (berpegang pada tauhid), dan aku bukanlah daripada golongan yang menyekutukan Allah. Sesungguhnya solatku, ibadahku, hidupku dan matiku hanyalah untuk Allah, Tuhan sekalian alam. Tiada sekutu bagi-Nya; dengan itulah aku diperintahkan, dan aku daripada golongan Muslim.",
+        "en": "I have turned my face to the One who originated the heavens and the earth, in pure devotion, and I am not of those who associate partners with Him. Indeed, my prayer, my worship, my living and my dying are for Allah, Lord of all the worlds. He has no partner; this I have been commanded, and I am of the Muslims."
+      },
+      "explanation": {
+        "ms": "Doa ini mengandungi lafaz yang dekat dengan ayat-ayat al-Quran tentang Nabi Ibrahim عليه السلام (Al-An'am 6:79) dan perintah kepada Nabi Muhammad ﷺ (Al-An'am 6:162–163). Ia adalah ikrar bahawa seluruh kehidupan — bukan solat sahaja — diserahkan kepada Allah.\n\nYang dipaparkan di sini ialah bahagian awal riwayat. Riwayat penuh dalam Sahih Muslim lebih panjang dan diteruskan dengan doa-doa lain.",
+        "en": "This supplication contains wording close to the Quranic verses about Prophet Ibrahim, peace be upon him (Al-An'am 6:79), and the command to Prophet Muhammad ﷺ (Al-An'am 6:162–163). It is a pledge that one's whole life — not only the prayer — is surrendered to Allah.\n\nShown here is the opening portion of the narration. The full narration in Sahih Muslim is longer and continues with further supplications."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "771",
+          "narrator": {
+            "ms": "Ali bin Abi Talib رضي الله عنه",
+            "en": "'Ali ibn Abi Talib (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Sesetengah riwayat menyebut \"وَأَنَا أَوَّلُ الْمُسْلِمِينَ\" (dan aku orang Muslim yang pertama). Lafaz tepat perlu disemak dengan edisi rujukan.",
+            "en": "Some narrations read \"وَأَنَا أَوَّلُ الْمُسْلِمِينَ\" (and I am the first of the Muslims). The exact wording must be checked against the reference edition."
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "quran",
+          "surah": 6,
+          "ayah": "79, 162–163",
+          "source": {
+            "ms": "Surah Al-An'am",
+            "en": "Surah Al-An'am"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "iftitah-003",
+      "label": {
+        "ms": "Allahumma ba'id baini",
+        "en": "Allahumma ba'id baini"
+      },
+      "short": {
+        "ms": "Allahumma ba'id",
+        "en": "Allahumma ba'id"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ",
+      "words": [
+        {
+          "ar": "اللَّهُمَّ",
+          "ms": "Ya Allah",
+          "en": "O Allah"
+        },
+        {
+          "ar": "بَاعِدْ بَيْنِي",
+          "ms": "jauhkanlah aku",
+          "en": "put distance between me"
+        },
+        {
+          "ar": "وَبَيْنَ خَطَايَايَ",
+          "ms": "daripada dosa-dosaku",
+          "en": "and my sins"
+        },
+        {
+          "ar": "كَمَا بَاعَدْتَ",
+          "ms": "sebagaimana Engkau jauhkan",
+          "en": "as You have put distance"
+        },
+        {
+          "ar": "بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ",
+          "ms": "antara timur dan barat",
+          "en": "between the east and the west"
+        },
+        {
+          "ar": "نَقِّنِي",
+          "ms": "bersihkanlah aku",
+          "en": "purify me"
+        },
+        {
+          "ar": "مِنَ الْخَطَايَا",
+          "ms": "daripada dosa-dosa",
+          "en": "of sins"
+        },
+        {
+          "ar": "كَمَا يُنَقَّى",
+          "ms": "sebagaimana dibersihkan",
+          "en": "as is cleansed"
+        },
+        {
+          "ar": "الثَّوْبُ الْأَبْيَضُ",
+          "ms": "kain yang putih",
+          "en": "a white garment"
+        },
+        {
+          "ar": "مِنَ الدَّنَسِ",
+          "ms": "daripada kotoran",
+          "en": "of dirt"
+        },
+        {
+          "ar": "اغْسِلْ خَطَايَايَ",
+          "ms": "basuhlah dosa-dosaku",
+          "en": "wash away my sins"
+        },
+        {
+          "ar": "بِالْمَاءِ",
+          "ms": "dengan air",
+          "en": "with water"
+        },
+        {
+          "ar": "وَالثَّلْجِ",
+          "ms": "salji",
+          "en": "snow"
+        },
+        {
+          "ar": "وَالْبَرَدِ",
+          "ms": "dan air batu (hujan batu)",
+          "en": "and hail"
+        }
+      ],
+      "translation": {
+        "ms": "Ya Allah, jauhkanlah antara aku dan dosa-dosaku sebagaimana Engkau menjauhkan antara timur dan barat. Ya Allah, bersihkanlah aku daripada dosa-dosa sebagaimana kain putih dibersihkan daripada kotoran. Ya Allah, basuhlah dosa-dosaku dengan air, salji dan air batu.",
+        "en": "O Allah, put distance between me and my sins as You have put distance between the east and the west. O Allah, purify me of sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow and hail."
+      },
+      "explanation": {
+        "ms": "Abu Hurairah رضي الله عنه bertanya kepada Nabi ﷺ tentang diamnya baginda antara takbir dan bacaan al-Fatihah, lalu baginda mengajarkan doa ini.\n\nDoa ini memohon tiga perkara: dijauhkan daripada dosa (sebelum ia berlaku), dibersihkan daripada dosa (yang telah berlaku), dan dibasuh daripada kesannya. Timur dan barat ialah dua arah yang tidak akan bertemu.",
+        "en": "Abu Hurairah (may Allah be pleased with him) asked the Prophet ﷺ about his silence between the takbir and the recitation, and he taught this supplication.\n\nIt asks for three things: to be kept far from sin (before it happens), to be purified of sin (that has happened), and to have its traces washed away. East and west are two directions that never meet."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "744",
+          "narrator": {
+            "ms": "Abu Hurairah رضي الله عنه",
+            "en": "Abu Hurairah (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh Muslim (no. 598).",
+            "en": "Also narrated by Muslim (no. 598)."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "iftitah-004",
+      "label": {
+        "ms": "Subhanakallahumma",
+        "en": "Subhanakallahumma"
+      },
+      "short": {
+        "ms": "Subhanaka",
+        "en": "Subhanaka"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ",
+      "words": [
+        {
+          "ar": "سُبْحَانَكَ",
+          "ms": "Maha Suci Engkau",
+          "en": "Glory be to You"
+        },
+        {
+          "ar": "اللَّهُمَّ",
+          "ms": "ya Allah",
+          "en": "O Allah"
+        },
+        {
+          "ar": "وَبِحَمْدِكَ",
+          "ms": "dan dengan memuji-Mu",
+          "en": "and with Your praise"
+        },
+        {
+          "ar": "وَتَبَارَكَ اسْمُكَ",
+          "ms": "Maha Berkat nama-Mu",
+          "en": "blessed is Your Name"
+        },
+        {
+          "ar": "وَتَعَالَى جَدُّكَ",
+          "ms": "Maha Tinggi keagungan-Mu",
+          "en": "exalted is Your majesty"
+        },
+        {
+          "ar": "وَلَا إِلَهَ غَيْرُكَ",
+          "ms": "tiada tuhan selain-Mu",
+          "en": "there is no god besides You"
+        }
+      ],
+      "translation": {
+        "ms": "Maha Suci Engkau ya Allah, dan dengan memuji-Mu. Maha Berkat nama-Mu, Maha Tinggi keagungan-Mu, dan tiada tuhan selain-Mu.",
+        "en": "Glory be to You, O Allah, and with Your praise. Blessed is Your Name, exalted is Your majesty, and there is no god besides You."
+      },
+      "explanation": {
+        "ms": "Doa iftitah yang ringkas ini memuji dan menyucikan Allah serta menegaskan tauhid. Diriwayatkan juga bahawa Umar bin Al-Khattab رضي الله عنه pernah membacanya dengan kuat untuk mengajar orang ramai.",
+        "en": "This short opening supplication praises and glorifies Allah and affirms His Oneness. It is also reported that 'Umar ibn Al-Khattab (may Allah be pleased with him) once recited it aloud to teach the people."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sunan Abu Dawud",
+            "en": "Sunan Abu Dawud"
+          },
+          "number": "775",
+          "narrator": {
+            "ms": "Abu Sa'id Al-Khudri رضي الله عنه",
+            "en": "Abu Sa'id Al-Khudri (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih menurut Al-Albani; sanadnya dibincangkan oleh sebahagian ulama terdahulu",
+            "en": "Sahih according to Al-Albani; its chain was discussed by some earlier scholars"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh At-Tirmizi daripada Abu Sa'id dan Aisyah. Riwayat Umar رضي الله عنه membacanya dengan kuat terdapat dalam Sahih Muslim (no. 399). Semua nombor dan penggredan perlu disahkan.",
+            "en": "Also narrated by At-Tirmidhi from Abu Sa'id and 'A'ishah. The report of 'Umar reciting it aloud is in Sahih Muslim (no. 399). All numbers and gradings need confirmation."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Doa iftitah ialah pembuka bicara anda dengan Allah. Sama ada anda memuji-Nya, memohon dibersihkan daripada dosa, atau mengikrarkan bahawa seluruh hidup anda untuk-Nya — bacalah dengan perlahan dan maksudkan setiap perkataan.",
+    "en": "The opening supplication is how you begin speaking to Allah. Whether you praise Him, ask to be cleansed of sins, or pledge that your whole life is for Him — recite it slowly and mean every word."
+  }
+}

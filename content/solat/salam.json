@@ -1,0 +1,72 @@
+{
+  "id": "salam",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Tutup solat dengan memberi salam: menoleh ke kanan sambil mengucapkan \"Assalamu 'alaikum wa rahmatullah\", kemudian menoleh ke kiri sambil mengucapkan lafaz yang sama.\n\nDalam mazhab Syafi'i, salam yang pertama ialah rukun solat, manakala salam yang kedua dan menoleh ke kanan dan ke kiri ialah sunat hai'ah.",
+    "en": "Conclude the prayer with the Salam: turn the head to the right while saying \"Assalamu 'alaikum wa rahmatullah\", then turn to the left saying the same.\n\nIn the Shafi'i school, the first Salam is a pillar of Solat, while the second Salam and turning to the right and left are Sunnah Hai'ah."
+  },
+  "recitations": [
+    {
+      "id": "salam-001",
+      "label": {
+        "ms": "Salam penutup solat",
+        "en": "Closing Salam"
+      },
+      "practice": "rukun",
+      "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+      "words": [
+        {
+          "ar": "السَّلَامُ",
+          "ms": "sejahtera / keamanan",
+          "en": "peace"
+        },
+        {
+          "ar": "عَلَيْكُمْ",
+          "ms": "ke atas kamu semua",
+          "en": "be upon you"
+        },
+        {
+          "ar": "وَرَحْمَةُ اللَّهِ",
+          "ms": "dan rahmat Allah",
+          "en": "and the mercy of Allah"
+        }
+      ],
+      "translation": {
+        "ms": "Sejahtera ke atas kamu semua dan rahmat Allah.",
+        "en": "Peace be upon you and the mercy of Allah."
+      },
+      "explanation": {
+        "ms": "Solat dibuka dengan mengagungkan Allah (takbir) dan ditutup dengan mendoakan kesejahteraan dan rahmat kepada para malaikat dan orang-orang beriman di sekeliling kita (salam). Dalam sebahagian riwayat Sunan Abu Dawud, terdapat juga tambahan \"وَبَرَكَاتُهُ\" pada salam pertama.",
+        "en": "Prayer opens by magnifying Allah (takbir) and closes by wishing peace and mercy upon the angels and the believers around us (Salam). A narration in Sunan Abu Dawud also mentions adding \"وَبَرَكَاتُهُ\" (and His blessings) on the first Salam."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "582",
+          "summary": {
+            "ms": "Nabi ﷺ memberi salam ke kanan dan ke kiri sehingga kelihatan putih pipi baginda, sambil mengucapkan \"Assalamu 'alaikum wa rahmatullah\".",
+            "en": "The Prophet ﷺ would give Salam to his right and to his left until the whiteness of his cheek was visible, saying \"As-salamu 'alaikum wa rahmatullah\"."
+          },
+          "narrator": {
+            "ms": "Sa'd bin Abi Waqqas رضي الله عنه",
+            "en": "Sa'd ibn Abi Waqqas (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Anda keluar daripada solat dengan membawa ucapan keamanan dan rahmat kepada makhluk di sekeliling anda. Semoga ketenangan yang anda rasai dalam solat terus mengiringi tutur kata dan tindakan anda selepas ini.",
+    "en": "You leave the prayer carrying words of peace and mercy to those around you. May the calm you felt in Solat stay with your words and actions after you stand up."
+  }
+}

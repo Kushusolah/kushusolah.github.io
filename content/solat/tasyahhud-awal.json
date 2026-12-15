@@ -1,0 +1,19 @@
+{
+  "id": "tasyahhud-awal",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Dalam solat yang mempunyai tiga atau empat rakaat (Zohor, Asar, Maghrib, Isyak), duduklah selepas sujud kedua pada rakaat kedua (duduk iftirasy) untuk membaca tasyahhud awal.\n\nDalam mazhab Syafi'i, tasyahhud awal adalah sunat ab'ad — jika terlupa meninggalkannya, solat tetap sah dan disunatkan sujud sahwi sebelum salam. Dalam solat dua rakaat seperti Subuh, tidak ada tasyahhud awal; anda terus duduk untuk tasyahhud akhir.",
+    "en": "In prayers of three or four rak'ahs (Zuhr, Asr, Maghrib, Isha), sit after the second prostration of the second rak'ah (in the iftirash posture) to recite the first Tashahhud.\n\nIn the Shafi'i school, the first Tashahhud is a Sunnah Ab'ad — if forgotten, the prayer remains valid and the prostration of forgetfulness (sujud sahwi) is recommended before the Salam. In two-rak'ah prayers such as Fajr, there is no first Tashahhud; you sit directly for the final Tashahhud."
+  },
+  "explanation": {
+    "ms": "Bacaan tasyahhud awal adalah sama dengan lafaz tasyahhud akhir (sehingga syahadah). Dalam mazhab Syafi'i, disunatkan menambah selawat ringkas ke atas Nabi ﷺ (\"اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ\") pada tasyahhud awal sebelum bangkit ke rakaat ketiga; manakala sebahagian mazhab lain hanya membaca sehingga syahadah lalu terus bangkit.\n\nLihat halaman Tasyahhud Akhir untuk teks penuh, terjemahan perkataan demi perkataan dan variasi riwayat sahih.",
+    "en": "The wording of the first Tashahhud is the same as the final Tashahhud (up to the testimony of faith). In the Shafi'i school, it is Sunnah to add a brief blessing upon the Prophet ﷺ (\"اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ\") before rising for the third rak'ah; other schools stop at the testimony of faith and rise.\n\nSee the Final Tashahhud stage for the full text, word-by-word translation and authentic variations."
+  },
+  "reflection": {
+    "ms": "Di pertengahan solat, anda berhenti sejenak untuk mengulang salam, puji-pujian dan kesaksian iman sebelum menyambung baki rakaat. Gunakan hentian ini untuk memperbaharui tumpuan hati.",
+    "en": "Halfway through the prayer, you pause to renew your greetings, praise and testimony of faith before continuing the remaining rak'ahs. Use this pause to renew your focus."
+  },
+  "see_also": [
+    { "route": "#/solat/tasyahhud-akhir", "label": { "ms": "Tasyahhud akhir (teks penuh & variasi)", "en": "Final Tashahhud (full text & variations)" } }
+  ]
+}

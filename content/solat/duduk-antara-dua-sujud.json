@@ -1,0 +1,152 @@
+{
+  "id": "duduk-antara-dua-sujud",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Bangkit daripada sujud pertama sambil bertakbir \"Allahu akbar\", lalu duduk dengan tenang (tuma'ninah) di atas kaki kiri sambil menegakkan kaki kanan (duduk iftirasy), meletakkan kedua-dua tangan di atas paha. Duduk ini ialah rukun solat; doa yang dibaca di dalamnya adalah sunat hai'ah.",
+    "en": "Rise from the first prostration saying \"Allahu akbar\", and sit calmly (tuma'ninah) on the left foot with the right foot upright (iftirash), placing both hands on the thighs. This sitting is a pillar of Solat; the supplication recited during it is Sunnah Hai'ah."
+  },
+  "recitations": [
+    {
+      "id": "duduk-001",
+      "label": {
+        "ms": "Rabbighfir li, rabbighfir li",
+        "en": "Rabbighfir li, rabbighfir li"
+      },
+      "short": {
+        "ms": "Rabbighfir li",
+        "en": "Rabbighfir li"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+      "words": [
+        {
+          "ar": "رَبِّ",
+          "ms": "Wahai Tuhanku",
+          "en": "My Lord"
+        },
+        {
+          "ar": "اغْفِرْ لِي",
+          "ms": "ampunilah aku",
+          "en": "forgive me"
+        }
+      ],
+      "translation": {
+        "ms": "Wahai Tuhanku, ampunilah aku. Wahai Tuhanku, ampunilah aku.",
+        "en": "My Lord, forgive me. My Lord, forgive me."
+      },
+      "explanation": {
+        "ms": "Lafaz yang sangat ringkas dan tulus ini diriwayatkan daripada Huzaifah رضي الله عنه ketika beliau solat bersama Nabi ﷺ pada waktu malam.",
+        "en": "This brief, heartfelt wording is narrated from Hudhaifah (may Allah be pleased with him) when he prayed with the Prophet ﷺ at night."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sunan Abu Dawud",
+            "en": "Sunan Abu Dawud"
+          },
+          "number": "874",
+          "narrator": {
+            "ms": "Huzaifah bin Al-Yaman رضي الله عنه",
+            "en": "Hudhaifah ibn Al-Yaman (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih (perlu disahkan)",
+            "en": "Sahih (to be confirmed)"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh An-Nasa'i dan Ibn Majah. Nombor dan penggredan perlu disahkan.",
+            "en": "Also narrated by An-Nasa'i and Ibn Majah. Numbers and grading need confirmation."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "duduk-002",
+      "label": {
+        "ms": "Allahummaghfir li warhamni...",
+        "en": "Allahummaghfir li warhamni..."
+      },
+      "short": {
+        "ms": "Doa lengkap (7–8 permintaan)",
+        "en": "Complete dua"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَاجْبُرْنِي، وَعَافِنِي، وَارْزُقْنِي، وَارْفَعْنِي",
+      "words": [
+        {
+          "ar": "اللَّهُمَّ اغْفِرْ لِي",
+          "ms": "Ya Allah, ampunilah aku",
+          "en": "O Allah, forgive me"
+        },
+        {
+          "ar": "وَارْحَمْنِي",
+          "ms": "rahmatilah aku",
+          "en": "have mercy on me"
+        },
+        {
+          "ar": "وَاهْدِنِي",
+          "ms": "berilah aku petunjuk",
+          "en": "guide me"
+        },
+        {
+          "ar": "وَاجْبُرْنِي",
+          "ms": "tutuplah kekuranganku",
+          "en": "mend my shortcomings"
+        },
+        {
+          "ar": "وَعَافِنِي",
+          "ms": "berilah aku kesejahteraan",
+          "en": "grant me well-being"
+        },
+        {
+          "ar": "وَارْزُقْنِي",
+          "ms": "kurniakanlah aku rezeki",
+          "en": "provide for me"
+        },
+        {
+          "ar": "وَارْفَعْنِي",
+          "ms": "dan angkatlah darjatku",
+          "en": "and elevate my rank"
+        }
+      ],
+      "translation": {
+        "ms": "Ya Allah, ampunilah aku, rahmatilah aku, berilah aku petunjuk, tutuplah kekuranganku, berilah aku kesejahteraan, kurniakanlah aku rezeki, dan angkatlah darjatku.",
+        "en": "O Allah, forgive me, have mercy on me, guide me, mend my shortcomings, grant me well-being, provide for me, and elevate my rank."
+      },
+      "explanation": {
+        "ms": "Doa yang menghimpunkan keperluan dunia dan akhirat seorang mukmin. Riwayat-riwayat Sunan daripada Ibn Abbas رضي الله عنهما mempunyai sedikit perbezaan bilangan perkataan (contohnya sebahagian menyebut 5 permintaan, sebahagian menyebut 7 permintaan termasuk \"warfa'ni\" dalam riwayat Ibn Majah). Dalam amalan di Malaysia, lafaz \"Rabbighfir li...\" yang memulakan dengan \"Rabb\" juga sangat masyhur.",
+        "en": "This supplication gathers a believer's needs for both this life and the next. The Sunan narrations from Ibn 'Abbas (may Allah be pleased with them) vary slightly in the exact list of requests (some list five, and Ibn Majah includes \"warfa'ni\")."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sunan Abu Dawud / Jami' At-Tirmizi / Sunan Ibn Majah",
+            "en": "Sunan Abu Dawud / Jami' At-Tirmidhi / Sunan Ibn Majah"
+          },
+          "narrator": {
+            "ms": "Ibn Abbas رضي الله عنهما",
+            "en": "Ibn 'Abbas (may Allah be pleased with them)"
+          },
+          "grading": {
+            "ms": "Hasan (perlu disahkan mengikut setiap riwayat)",
+            "en": "Hasan (to be confirmed per narration)"
+          },
+          "note": {
+            "ms": "Setiap kitab Sunan meriwayatkan susunan yang sedikit berbeza. Nombor hadis dan lafaz tepat setiap riwayat perlu disahkan.",
+            "en": "Each Sunan collection narrates a slightly different wording. Exact numbers and wordings per narration need verification."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Ramai antara kita melintas duduk antara dua sujud ini dengan tergesa-gesa, padahal di sinilah kita meminta hampir segala yang diperlukan dalam hidup: ampunan, rahmat, petunjuk, rezeki dan kesejahteraan. Duduklah dengan tenang dan mintalah dengan penuh harap.",
+    "en": "Many of us rush past this sitting, yet here we ask for almost everything we need in life: forgiveness, mercy, guidance, sustenance and well-being. Sit calmly and ask with sincere hope."
+  }
+}

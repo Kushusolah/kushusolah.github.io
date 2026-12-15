@@ -1,0 +1,231 @@
+{
+  "id": "zikir-sujud",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Ketika sujud, bacalah tasbih menyucikan Allah Yang Maha Tinggi. Selain itu, Nabi ﷺ menggalakkan kita memperbanyakkan doa ketika sujud kerana itulah saat seorang hamba paling dekat dengan Tuhannya.",
+    "en": "While in Sujud, recite words glorifying Allah, the Most High. In addition, the Prophet ﷺ encouraged increasing supplication during Sujud, as it is when a servant is closest to his Lord."
+  },
+  "recitations": [
+    {
+      "id": "zsujud-001",
+      "label": {
+        "ms": "Subhana rabbiyal-a'la",
+        "en": "Subhana rabbiyal-a'la"
+      },
+      "short": {
+        "ms": "Subhana rabbiyal-a'la",
+        "en": "Subhana rabbiyal-a'la"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+      "repeat": {
+        "ms": "Dibaca 3 kali (atau lebih)",
+        "en": "Recited 3 times (or more)"
+      },
+      "words": [
+        {
+          "ar": "سُبْحَانَ",
+          "ms": "Maha Suci",
+          "en": "Glory be to"
+        },
+        {
+          "ar": "رَبِّيَ",
+          "ms": "Tuhanku",
+          "en": "my Lord"
+        },
+        {
+          "ar": "الْأَعْلَى",
+          "ms": "Yang Maha Tinggi",
+          "en": "the Most High"
+        }
+      ],
+      "translation": {
+        "ms": "Maha Suci Tuhanku Yang Maha Tinggi.",
+        "en": "Glory be to my Lord, the Most High."
+      },
+      "explanation": {
+        "ms": "Perhatikan keseimbangan yang indah: ketika kita berada di kedudukan paling rendah (dahi di bumi), kita menyebut sifat Allah الْأَعْلَى — Yang Maha Tinggi.\n\nSebagaimana zikir rukuk, sebahagian riwayat dalam Sunan Abu Dawud menambah \"وَبِحَمْدِهِ\" (dan dengan memuji-Nya), manakala riwayat Sahih Muslim datang tanpa tambahan itu.",
+        "en": "Notice the striking contrast: when we are in our lowest physical posture (forehead on the ground), we declare Allah's attribute الْأَعْلَى — the Most High.\n\nAs with Ruku', a narration in Sunan Abu Dawud adds \"وَبِحَمْدِهِ\" (and with His praise), while the narration in Sahih Muslim is without this addition."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "772",
+          "narrator": {
+            "ms": "Huzaifah bin Al-Yaman رضي الله عنه",
+            "en": "Hudhaifah ibn Al-Yaman (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "zsujud-002",
+      "label": {
+        "ms": "Subhanakallahumma rabbana wa bihamdik",
+        "en": "Subhanakallahumma rabbana wa bihamdik"
+      },
+      "short": {
+        "ms": "Subhanakallahumma",
+        "en": "Subhanakallahumma"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+      "words": [
+        {
+          "ar": "سُبْحَانَكَ",
+          "ms": "Maha Suci Engkau",
+          "en": "Glory be to You"
+        },
+        {
+          "ar": "اللَّهُمَّ",
+          "ms": "ya Allah",
+          "en": "O Allah"
+        },
+        {
+          "ar": "رَبَّنَا",
+          "ms": "Tuhan kami",
+          "en": "our Lord"
+        },
+        {
+          "ar": "وَبِحَمْدِكَ",
+          "ms": "dan dengan memuji-Mu",
+          "en": "and with Your praise"
+        },
+        {
+          "ar": "اللَّهُمَّ اغْفِرْ لِي",
+          "ms": "ya Allah, ampunilah aku",
+          "en": "O Allah, forgive me"
+        }
+      ],
+      "translation": {
+        "ms": "Maha Suci Engkau ya Allah, Tuhan kami, dan dengan memuji-Mu. Ya Allah, ampunilah aku.",
+        "en": "Glory be to You, O Allah, our Lord, and with Your praise. O Allah, forgive me."
+      },
+      "explanation": {
+        "ms": "Zikir dan istighfar yang banyak diamalkan oleh Nabi ﷺ dalam rukuk dan sujud baginda, seperti yang diriwayatkan oleh Aisyah رضي الله عنها.",
+        "en": "A remembrance and plea for forgiveness that the Prophet ﷺ frequently recited in both Ruku' and Sujud, as narrated by 'A'ishah (may Allah be pleased with her)."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "794",
+          "narrator": {
+            "ms": "Aisyah رضي الله عنها",
+            "en": "'A'ishah (may Allah be pleased with her)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh Muslim (no. 484).",
+            "en": "Also narrated by Muslim (no. 484)."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "zsujud-003",
+      "label": {
+        "ms": "Allahummaghfir li dhanbi kullahu",
+        "en": "Allahummaghfir li dhanbi kullahu"
+      },
+      "short": {
+        "ms": "Doa keampunan",
+        "en": "Forgiveness dua"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
+      "words": [
+        {
+          "ar": "اللَّهُمَّ اغْفِرْ لِي",
+          "ms": "Ya Allah, ampunilah aku",
+          "en": "O Allah, forgive me"
+        },
+        {
+          "ar": "ذَنْبِي كُلَّهُ",
+          "ms": "segala dosaku",
+          "en": "all of my sins"
+        },
+        {
+          "ar": "دِقَّهُ",
+          "ms": "yang kecil",
+          "en": "the small"
+        },
+        {
+          "ar": "وَجِلَّهُ",
+          "ms": "dan yang besar",
+          "en": "and the great"
+        },
+        {
+          "ar": "وَأَوَّلَهُ",
+          "ms": "yang awal",
+          "en": "the first"
+        },
+        {
+          "ar": "وَآخِرَهُ",
+          "ms": "dan yang akhir",
+          "en": "and the last"
+        },
+        {
+          "ar": "وَعَلَانِيَتَهُ",
+          "ms": "yang terang-terangan",
+          "en": "the open"
+        },
+        {
+          "ar": "وَسِرَّهُ",
+          "ms": "dan yang tersembunyi",
+          "en": "and the hidden"
+        }
+      ],
+      "translation": {
+        "ms": "Ya Allah, ampunilah segala dosaku: yang kecil dan yang besar, yang awal dan yang akhir, yang terang-terangan dan yang tersembunyi.",
+        "en": "O Allah, forgive me all of my sins: the small and the great, the first and the last, the open and the hidden."
+      },
+      "explanation": {
+        "ms": "Doa yang menyeluruh ini merangkumi setiap jenis kesilapan yang kita sedari mahupun yang telah kita lupakan, yang diketahui orang mahupun yang hanya diketahui Allah.",
+        "en": "This comprehensive supplication covers every kind of sin — those we remember and those we have forgotten, those known to others and those known only to Allah."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "483",
+          "narrator": {
+            "ms": "Abu Hurairah رضي الله عنه",
+            "en": "Abu Hurairah (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Ketika dahi anda menyentuh bumi, luahkanlah isi hati kepada Allah Yang Maha Tinggi. Sujud ialah ruang paling dekat untuk memohon keampunan, ketenangan dan hidayah.",
+    "en": "With your forehead resting on the ground, speak from your heart to Allah, the Most High. Sujud is the closest place to ask for forgiveness, peace and guidance."
+  }
+}

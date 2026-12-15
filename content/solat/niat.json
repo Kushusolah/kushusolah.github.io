@@ -1,0 +1,28 @@
+{
+  "id": "niat",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Sebelum solat, pastikan anda dalam keadaan suci (berwuduk), aurat ditutup, berada di tempat yang bersih, menghadap kiblat dan telah masuk waktu solat.\n\nNiat ialah tujuan di dalam hati untuk menunaikan solat tertentu kerana Allah — contohnya solat fardu Zohor. Tempat niat ialah hati. Dalam mazhab Syafi'i, niat dihadirkan bersama takbiratul ihram.\n\nKushū' sengaja tidak menetapkan satu lafaz niat yang khusus. Ada ulama yang menganjurkan melafazkan niat sebelum takbir untuk membantu hati, dan ada yang tidak menganjurkannya; yang wajib ialah niat di dalam hati.",
+    "en": "Before praying, make sure you are in a state of purity (with wudu'), properly covered, in a clean place, facing the Qiblah, and that the prayer time has begun.\n\nThe intention (niyyah) is the purpose in the heart to perform a specific prayer for the sake of Allah — for example the obligatory Zuhr prayer. Its place is the heart. In the Shafi'i school, the intention is made together with the opening takbir.\n\nKushū' deliberately does not prescribe one particular verbal formula. Some scholars recommend voicing the intention before the takbir to help the heart, and others do not; what is obligatory is the intention in the heart."
+  },
+  "references": [
+    {
+      "kind": "hadith",
+      "source": { "ms": "Sahih Al-Bukhari", "en": "Sahih Al-Bukhari" },
+      "number": "1",
+      "text_ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+      "summary": {
+        "ms": "\"Sesungguhnya setiap amalan bergantung pada niat, dan setiap orang akan mendapat apa yang dia niatkan.\"",
+        "en": "\"Actions are only by intentions, and every person will have only what they intended.\""
+      },
+      "narrator": { "ms": "Umar bin Al-Khattab رضي الله عنه", "en": "'Umar ibn Al-Khattab (may Allah be pleased with him)" },
+      "grading": { "ms": "Sahih", "en": "Sahih" },
+      "note": { "ms": "Juga diriwayatkan oleh Muslim (no. 1907).", "en": "Also narrated by Muslim (no. 1907)." },
+      "status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Sebelum mengangkat tangan, berhenti seketika. Tanyakan pada diri: untuk siapa aku solat? Biarkan urusan dunia ditinggalkan di belakang, kerana sebentar lagi anda akan berdiri di hadapan Allah.",
+    "en": "Before raising your hands, pause for a moment. Ask yourself: for whom am I praying? Let the affairs of the world stay behind you, for in a moment you will stand before Allah."
+  }
+}

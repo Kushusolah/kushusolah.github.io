@@ -1,0 +1,118 @@
+{
+  "number": 108,
+  "slug": "al-kawthar",
+  "verification_status": "pending",
+  "name": {
+    "ms": "Al-Kawthar",
+    "en": "Al-Kawthar"
+  },
+  "name_ar": "الكوثر",
+  "meaning": {
+    "ms": "Nikmat yang Banyak",
+    "en": "Abundance"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
+      "words": [
+        {
+          "ar": "إِنَّا",
+          "ms": "sesungguhnya Kami",
+          "en": "indeed We"
+        },
+        {
+          "ar": "أَعْطَيْنَاكَ",
+          "ms": "telah mengurniakan kepadamu",
+          "en": "have granted you"
+        },
+        {
+          "ar": "الْكَوْثَرَ",
+          "ms": "Al-Kawthar (kebaikan yang melimpah / telaga di syurga)",
+          "en": "Al-Kawthar (abundance / a river in Paradise)"
+        }
+      ],
+      "translation": {
+        "ms": "Sesungguhnya Kami telah mengurniakan kepadamu (wahai Muhammad) kebaikan yang banyak (dan sungai Al-Kawthar di syurga).",
+        "en": "Indeed, We have granted you Al-Kawthar (abundance)."
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
+      "words": [
+        {
+          "ar": "فَصَلِّ",
+          "ms": "maka dirikanlah solat",
+          "en": "so pray"
+        },
+        {
+          "ar": "لِرَبِّكَ",
+          "ms": "kerana Tuhanmu",
+          "en": "to your Lord"
+        },
+        {
+          "ar": "وَانْحَرْ",
+          "ms": "dan berkorbanlah",
+          "en": "and sacrifice"
+        }
+      ],
+      "translation": {
+        "ms": "Oleh itu, kerjakanlah sembahyang kerana Tuhanmu semata-mata, dan sembelihlah korban (sebagai bersyukur).",
+        "en": "So pray to your Lord and sacrifice [to Him alone]."
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
+      "words": [
+        {
+          "ar": "إِنَّ",
+          "ms": "sesungguhnya",
+          "en": "indeed"
+        },
+        {
+          "ar": "شَانِئَكَ",
+          "ms": "orang yang membencimu",
+          "en": "your enemy (who hates you)"
+        },
+        {
+          "ar": "هُوَ",
+          "ms": "dialah",
+          "en": "he is"
+        },
+        {
+          "ar": "الْأَبْتَرُ",
+          "ms": "yang terputus (daripada kebaikan)",
+          "en": "the one cut off"
+        }
+      ],
+      "translation": {
+        "ms": "Sesungguhnya orang yang bencikan engkau, dialah yang terputus (daripada mendapat sebarang perkara yang diingininya).",
+        "en": "Indeed, your enemy is the one cut off."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Surah terpendek dalam al-Quran ini memujuk hati Nabi ﷺ ketika musuh-musuh baginda mengejek baginda sebagai \"abtar\" (terputus keturunan). Allah mengurniakan kepada baginda Al-Kawthar — kebaikan yang melimpah dan sungai di syurga — lalu memerintahkan agar rasa syukur itu dizahirkan melalui solat dan korban yang ikhlas kerana Allah.",
+    "en": "The shortest Surah in the Quran consoles the Prophet ﷺ when his opponents mocked him as \"abtar\" (cut off). Allah granted him Al-Kawthar — abundant good and a river in Paradise — and instructed that gratitude be shown through prayer and sacrifice devoted solely to Allah."
+  },
+  "themes": {
+    "ms": [
+      "Kurniaan Allah kepada Rasulullah ﷺ tidak terhingga.",
+      "Syukur atas nikmat dizahirkan dengan solat dan pengorbanan yang ikhlas."
+    ],
+    "en": [
+      "Allah's bounty upon the Messenger ﷺ is immense.",
+      "Gratitude is expressed through sincere prayer and sacrifice."
+    ]
+  },
+  "reflection": {
+    "ms": "Solat yang sedang anda dirikan ini sendiri adalah jawapan kepada perintah \"فَصَلِّ لِرَبِّكَ\" — bersyukurlah atas nikmat Allah dengan menjaga solat anda.",
+    "en": "The very prayer you are standing in is an answer to \"فَصَلِّ لِرَبِّكَ\" — thank Allah for His countless blessings by caring for your Solat."
+  }
+}

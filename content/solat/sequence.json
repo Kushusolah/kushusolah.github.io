@@ -1,0 +1,103 @@
+{
+  "verification_status": "pending",
+  "madhhab_note": {
+    "ms": "Pengelasan rukun dan sunat di sini mengikut mazhab Syafi'i yang diamalkan secara meluas di Malaysia. Mazhab Ahlus Sunnah yang lain (Hanafi, Maliki, Hanbali) mempunyai pengelasan yang sedikit berbeza, dan perbezaan itu adalah perbezaan ijtihad yang muktabar.\n\nTertib (mengikut urutan) dan tuma'ninah (berhenti seketika dengan tenang) dalam rukuk, iktidal, sujud dan duduk antara dua sujud juga termasuk rukun dalam mazhab Syafi'i. Pengelasan ini masih menunggu semakan penyemak yang bertauliah.",
+    "en": "The classification of pillars and Sunnah here follows the Shafi'i school, widely practised in Malaysia. The other Ahlus Sunnah schools (Hanafi, Maliki, Hanbali) classify some elements differently, and these are recognised differences of scholarly reasoning (ijtihad).\n\nObserving the correct order (tertib) and tranquillity (tuma'ninah) in Ruku', Iktidal, Sujud and the sitting between the two prostrations are also pillars in the Shafi'i school. This classification is pending review by a qualified reviewer."
+  },
+  "stages": [
+    { "order": 1, "slug": "niat", "file": "niat.json",
+      "title": { "ms": "Niat dan persediaan", "en": "Intention and preparation" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Niat di dalam hati ketika takbiratul ihram.", "en": "The intention in the heart at the opening takbir." } }
+      ] },
+    { "order": 2, "slug": "takbiratul-ihram", "file": "takbiratul-ihram.json",
+      "title": { "ms": "Takbiratul Ihram", "en": "Takbiratul Ihram (opening takbir)" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Lafaz \"Allahu akbar\" untuk memulakan solat.", "en": "Saying \"Allahu akbar\" to begin the prayer." } },
+        { "key": "sunnah_haiah", "what": { "ms": "Mengangkat kedua-dua tangan ketika bertakbir.", "en": "Raising both hands with the takbir." } }
+      ] },
+    { "order": 3, "slug": "doa-iftitah", "file": "doa-iftitah.json",
+      "title": { "ms": "Doa Iftitah", "en": "Opening supplication (Doa Iftitah)" },
+      "classification": [ { "key": "sunnah_haiah" } ] },
+    { "order": 4, "slug": "taawwudh", "file": "taawwudh.json",
+      "title": { "ms": "Ta'awwudh", "en": "Seeking refuge (Ta'awwudh)" },
+      "classification": [ { "key": "sunnah_haiah" } ] },
+    { "order": 5, "slug": "basmalah", "file": "basmalah.json",
+      "title": { "ms": "Basmalah", "en": "Basmalah" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Dalam mazhab Syafi'i, basmalah ialah ayat pertama al-Fatihah, maka ia sebahagian daripada rukun membaca al-Fatihah.", "en": "In the Shafi'i school the Basmalah is the first verse of Al-Fatihah, so it is part of the pillar of reciting Al-Fatihah." } }
+      ] },
+    { "order": 6, "slug": "al-fatihah", "file": "al-fatihah.json",
+      "title": { "ms": "Surah Al-Fatihah", "en": "Surah Al-Fatihah" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Membaca al-Fatihah dalam setiap rakaat, dan berdiri bagi yang mampu (solat fardu).", "en": "Reciting Al-Fatihah in every rak'ah, and standing for those able to (obligatory prayers)." } }
+      ] },
+    { "order": 7, "slug": "bacaan-surah", "file": "bacaan-surah.json",
+      "title": { "ms": "Bacaan surah atau ayat", "en": "Additional Quranic recitation" },
+      "classification": [ { "key": "sunnah_haiah", "what": { "ms": "Selepas al-Fatihah, pada dua rakaat pertama.", "en": "After Al-Fatihah, in the first two rak'ahs." } } ] },
+    { "order": 8, "slug": "rukuk", "file": "rukuk.json",
+      "title": { "ms": "Takbir dan rukuk", "en": "Takbir and Ruku' (bowing)" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Rukuk dengan tuma'ninah.", "en": "Bowing with tranquillity (tuma'ninah)." } },
+        { "key": "sunnah_haiah", "what": { "ms": "Takbir perpindahan (takbir intiqal) dan mengangkat tangan.", "en": "The transitional takbir and raising the hands." } }
+      ] },
+    { "order": 9, "slug": "zikir-rukuk", "file": "zikir-rukuk.json",
+      "title": { "ms": "Zikir ketika rukuk", "en": "Remembrance in Ruku'" },
+      "classification": [ { "key": "sunnah_haiah" } ] },
+    { "order": 10, "slug": "iktidal", "file": "iktidal.json",
+      "title": { "ms": "Iktidal", "en": "Iktidal (rising from bowing)" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Bangkit dan berdiri tegak dengan tuma'ninah.", "en": "Rising and standing upright with tranquillity." } },
+        { "key": "sunnah_haiah", "what": { "ms": "Bacaan \"Sami'allahu liman hamidah\" dan mengangkat tangan.", "en": "Saying \"Sami'allahu liman hamidah\" and raising the hands." } }
+      ] },
+    { "order": 11, "slug": "zikir-iktidal", "file": "zikir-iktidal.json",
+      "title": { "ms": "Zikir ketika iktidal", "en": "Remembrance in Iktidal" },
+      "classification": [ { "key": "sunnah_haiah" } ] },
+    { "order": 12, "slug": "sujud", "file": "sujud.json",
+      "title": { "ms": "Takbir dan sujud", "en": "Takbir and Sujud (prostration)" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Sujud di atas tujuh anggota dengan tuma'ninah.", "en": "Prostrating on the seven body parts with tranquillity." } },
+        { "key": "sunnah_haiah", "what": { "ms": "Takbir perpindahan.", "en": "The transitional takbir." } }
+      ] },
+    { "order": 13, "slug": "zikir-sujud", "file": "zikir-sujud.json",
+      "title": { "ms": "Zikir ketika sujud", "en": "Remembrance in Sujud" },
+      "classification": [ { "key": "sunnah_haiah" } ] },
+    { "order": 14, "slug": "duduk-antara-dua-sujud", "file": "duduk-antara-dua-sujud.json",
+      "title": { "ms": "Duduk antara dua sujud", "en": "Sitting between the two prostrations" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Duduk dengan tuma'ninah.", "en": "Sitting with tranquillity." } },
+        { "key": "sunnah_haiah", "what": { "ms": "Doa ketika duduk.", "en": "The supplication while sitting." } }
+      ] },
+    { "order": 15, "slug": "sujud-kedua", "file": "sujud-kedua.json",
+      "title": { "ms": "Sujud kedua", "en": "Second prostration" },
+      "classification": [ { "key": "rukun" } ] },
+    { "order": 16, "slug": "tasyahhud-awal", "file": "tasyahhud-awal.json",
+      "title": { "ms": "Tasyahhud awal", "en": "First Tashahhud" },
+      "classification": [
+        { "key": "sunnah_abad", "what": { "ms": "Duduk dan bacaan tasyahhud awal, dalam solat tiga atau empat rakaat.", "en": "The sitting and recitation of the first Tashahhud, in three- or four-rak'ah prayers." } }
+      ] },
+    { "order": 17, "slug": "tasyahhud-akhir", "file": "tasyahhud-akhir.json",
+      "title": { "ms": "Tasyahhud akhir", "en": "Final Tashahhud" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Duduk dan bacaan tasyahhud akhir.", "en": "The final sitting and the recitation of the Tashahhud." } }
+      ] },
+    { "order": 18, "slug": "selawat-ibrahimiyyah", "file": "selawat-ibrahimiyyah.json",
+      "title": { "ms": "Selawat Ibrahimiyyah", "en": "Salawat Ibrahimiyyah" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Selawat ke atas Nabi ﷺ dalam tasyahhud akhir (sekurang-kurangnya \"Allahumma salli 'ala Muhammad\").", "en": "Sending blessings upon the Prophet ﷺ in the final Tashahhud (at minimum \"Allahumma salli 'ala Muhammad\")." } },
+        { "key": "sunnah_haiah", "what": { "ms": "Lafaz yang lengkap, termasuk selawat ke atas keluarga Nabi ﷺ dan Nabi Ibrahim عليه السلام.", "en": "The complete wording, including blessings upon the family of the Prophet ﷺ and upon Ibrahim (peace be upon him)." } }
+      ] },
+    { "order": 19, "slug": "doa-sebelum-salam", "file": "doa-sebelum-salam.json",
+      "title": { "ms": "Doa sebelum salam", "en": "Supplications before Salam" },
+      "classification": [ { "key": "sunnah_haiah" } ] },
+    { "order": 20, "slug": "salam", "file": "salam.json",
+      "title": { "ms": "Salam", "en": "Salam (closing greeting)" },
+      "classification": [
+        { "key": "rukun", "what": { "ms": "Salam yang pertama.", "en": "The first Salam." } },
+        { "key": "sunnah_haiah", "what": { "ms": "Salam yang kedua, dan menoleh ke kanan dan ke kiri.", "en": "The second Salam, and turning to the right and left." } }
+      ] },
+    { "order": 21, "slug": "zikir-selepas-solat", "file": "zikir-selepas-solat.json",
+      "title": { "ms": "Zikir dan doa selepas solat", "en": "Adhkar and supplications after Solat" },
+      "classification": [ { "key": "outside" } ] }
+  ]
+}

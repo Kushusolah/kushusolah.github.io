@@ -1,0 +1,209 @@
+{
+  "id": "tasyahhud-akhir",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Pada rakaat terakhir solat, duduklah dengan tenang (duduk tawarruk menurut mazhab Syafi'i) dan bacalah tasyahhud akhir. Mengangkat jari telunjuk kanan ketika menyebut syahadah adalah sunat.\n\nDuduk tasyahhud akhir dan bacaan tasyahhud akhir adalah rukun solat dalam mazhab Syafi'i. Terdapat beberapa lafaz tasyahhud yang sahih diriwayatkan daripada para sahabat.",
+    "en": "In the final rak'ah of the prayer, sit calmly (the tawarruk posture in the Shafi'i school) and recite the final Tashahhud. Raising the right index finger at the testimony of faith is Sunnah.\n\nThe final sitting and the recitation of the final Tashahhud are pillars of Solat in the Shafi'i school. Several authentic wordings are narrated from the Companions."
+  },
+  "recitations": [
+    {
+      "id": "tashahhud-001",
+      "label": {
+        "ms": "Riwayat Ibn Abbas (masyhur dalam mazhab Syafi'i)",
+        "en": "Narration of Ibn 'Abbas (common in the Shafi'i school)"
+      },
+      "short": {
+        "ms": "Riwayat Ibn Abbas",
+        "en": "Ibn 'Abbas narration"
+      },
+      "practice": "rukun",
+      "arabic": "التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلَّهِ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+      "words": [
+        {
+          "ar": "التَّحِيَّاتُ",
+          "ms": "segala penghormatan",
+          "en": "all greetings (and sovereignty)"
+        },
+        {
+          "ar": "الْمُبَارَكَاتُ",
+          "ms": "yang penuh keberkatan",
+          "en": "the blessed ones"
+        },
+        {
+          "ar": "الصَّلَوَاتُ",
+          "ms": "segala solat (doa)",
+          "en": "all prayers"
+        },
+        {
+          "ar": "الطَّيِّبَاتُ",
+          "ms": "dan segala ucapan/amalan yang baik",
+          "en": "and all pure/good words"
+        },
+        {
+          "ar": "لِلَّهِ",
+          "ms": "hanya bagi Allah",
+          "en": "are for Allah"
+        },
+        {
+          "ar": "السَّلَامُ عَلَيْكَ",
+          "ms": "sejahtera ke atasmu",
+          "en": "peace be upon you"
+        },
+        {
+          "ar": "أَيُّهَا النَّبِيُّ",
+          "ms": "wahai Nabi",
+          "en": "O Prophet"
+        },
+        {
+          "ar": "وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+          "ms": "serta rahmat Allah dan keberkatan-Nya",
+          "en": "and the mercy of Allah and His blessings"
+        },
+        {
+          "ar": "السَّلَامُ عَلَيْنَا",
+          "ms": "sejahtera ke atas kami",
+          "en": "peace be upon us"
+        },
+        {
+          "ar": "وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
+          "ms": "dan ke atas hamba-hamba Allah yang soleh",
+          "en": "and upon the righteous servants of Allah"
+        },
+        {
+          "ar": "أَشْهَدُ",
+          "ms": "aku bersaksi",
+          "en": "I bear witness"
+        },
+        {
+          "ar": "أَنْ لَا إِلَهَ إِلَّا اللَّهُ",
+          "ms": "bahawa tiada tuhan selain Allah",
+          "en": "that there is no god except Allah"
+        },
+        {
+          "ar": "وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+          "ms": "dan aku bersaksi bahawa Muhammad ialah utusan Allah",
+          "en": "and I bear witness that Muhammad is the Messenger of Allah"
+        }
+      ],
+      "translation": {
+        "ms": "Segala penghormatan yang penuh keberkatan, segala solat dan segala kebaikan hanya bagi Allah. Sejahtera ke atasmu wahai Nabi, serta rahmat Allah dan keberkatan-Nya. Sejahtera ke atas kami dan ke atas hamba-hamba Allah yang soleh. Aku bersaksi bahawa tiada tuhan melainkan Allah, dan aku bersaksi bahawa Muhammad ialah utusan Allah.",
+        "en": "All blessed greetings, prayers and pure words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god except Allah, and I bear witness that Muhammad is the Messenger of Allah."
+      },
+      "explanation": {
+        "ms": "Lafaz ini dipilih oleh Imam Asy-Syafi'i kerana riwayat Ibn Abbas رضي الله عنهما dalam Sahih Muslim mengandungi perkataan \"الْمُبَارَكَاتُ\". Ia menghimpunkan tiga perkara utama: mengagungkan Allah, mendoakan kesejahteraan untuk Nabi ﷺ dan sekalian hamba yang soleh, serta memperbaharui dua kalimah syahadah.",
+        "en": "This wording was preferred by Imam Ash-Shafi'i because the narration of Ibn 'Abbas in Sahih Muslim includes \"الْمُبَارَكَاتُ\" (the blessed ones). It brings together three core elements: honouring Allah, sending peace upon the Prophet ﷺ and all righteous servants, and renewing the two testimonies of faith."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "403",
+          "narrator": {
+            "ms": "Ibn Abbas رضي الله عنهما",
+            "en": "Ibn 'Abbas (may Allah be pleased with them)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "tashahhud-002",
+      "label": {
+        "ms": "Riwayat Ibn Mas'ud",
+        "en": "Narration of Ibn Mas'ud"
+      },
+      "short": {
+        "ms": "Riwayat Ibn Mas'ud",
+        "en": "Ibn Mas'ud narration"
+      },
+      "practice": "rukun",
+      "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+      "words": [
+        {
+          "ar": "التَّحِيَّاتُ لِلَّهِ",
+          "ms": "segala penghormatan bagi Allah",
+          "en": "all greetings are for Allah"
+        },
+        {
+          "ar": "وَالصَّلَوَاتُ",
+          "ms": "segala solat",
+          "en": "and prayers"
+        },
+        {
+          "ar": "وَالطَّيِّبَاتُ",
+          "ms": "dan segala kebaikan",
+          "en": "and pure words"
+        },
+        {
+          "ar": "السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ",
+          "ms": "sejahtera ke atasmu wahai Nabi",
+          "en": "peace be upon you, O Prophet"
+        },
+        {
+          "ar": "وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+          "ms": "serta rahmat Allah dan keberkatan-Nya",
+          "en": "and the mercy of Allah and His blessings"
+        },
+        {
+          "ar": "السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
+          "ms": "sejahtera ke atas kami dan hamba-hamba Allah yang soleh",
+          "en": "peace be upon us and upon the righteous servants of Allah"
+        },
+        {
+          "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ",
+          "ms": "aku bersaksi tiada tuhan selain Allah",
+          "en": "I bear witness there is no god except Allah"
+        },
+        {
+          "ar": "وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+          "ms": "dan aku bersaksi bahawa Muhammad ialah hamba-Nya dan utusan-Nya",
+          "en": "and I bear witness that Muhammad is His servant and Messenger"
+        }
+      ],
+      "translation": {
+        "ms": "Segala penghormatan, segala solat dan segala kebaikan hanya bagi Allah. Sejahtera ke atasmu wahai Nabi, serta rahmat Allah dan keberkatan-Nya. Sejahtera ke atas kami dan ke atas hamba-hamba Allah yang soleh. Aku bersaksi bahawa tiada tuhan melainkan Allah, dan aku bersaksi bahawa Muhammad ialah hamba-Nya dan utusan-Nya.",
+        "en": "All greetings, prayers and pure words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god except Allah, and I bear witness that Muhammad is His servant and Messenger."
+      },
+      "explanation": {
+        "ms": "Lafaz ini diriwayatkan dalam kedua-dua Sahih Al-Bukhari dan Sahih Muslim daripada Abdullah bin Mas'ud رضي الله عنه. Nabi ﷺ bersabda bahawa apabila kamu mengucapkan \"السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ\", maka salam itu akan sampai kepada setiap hamba Allah yang soleh di langit dan di bumi.",
+        "en": "This wording is narrated in both Sahih Al-Bukhari and Sahih Muslim from 'Abdullah ibn Mas'ud (may Allah be pleased with him). The Prophet ﷺ said that when you say \"As-salamu 'alaina wa 'ala 'ibadillahis-salihin\", it reaches every righteous servant of Allah in the heavens and on the earth."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "831",
+          "narrator": {
+            "ms": "Abdullah bin Mas'ud رضي الله عنه",
+            "en": "'Abdullah ibn Mas'ud (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh Muslim (no. 402).",
+            "en": "Also narrated by Muslim (no. 402)."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Anda sedang mengikrarkan kesaksian iman dan mengirim salam kepada Nabi Muhammad ﷺ serta sekalian hamba Allah yang soleh di seluruh alam. Setiap kali anda bertasyahhud, jutaan orang beriman di seluruh dunia turut mendoakan kesejahteraan untuk anda.",
+    "en": "You are affirming the testimony of faith and sending peace upon Prophet Muhammad ﷺ and upon all righteous servants of Allah. Each time you recite the Tashahhud, millions of believers across the world are also praying for peace upon you."
+  }
+}

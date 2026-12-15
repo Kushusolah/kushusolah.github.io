@@ -1,0 +1,208 @@
+{
+  "id": "zikir-iktidal",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Setelah berdiri tegak dalam iktidal, pujilah Allah dengan lafaz tahmid yang diajarkan oleh Nabi ﷺ. Terdapat beberapa variasi yang sahih daripada hadis.",
+    "en": "Once standing upright in Iktidal, praise Allah with the words of tahmid taught by the Prophet ﷺ. Several authentic variations are narrated."
+  },
+  "recitations": [
+    {
+      "id": "ziktidal-001",
+      "label": {
+        "ms": "Rabbana wa lakal-hamd",
+        "en": "Rabbana wa lakal-hamd"
+      },
+      "short": {
+        "ms": "Rabbana wa lakal-hamd",
+        "en": "Rabbana wa lakal-hamd"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "رَبَّنَا وَلَكَ الْحَمْدُ",
+      "words": [
+        {
+          "ar": "رَبَّنَا",
+          "ms": "Wahai Tuhan kami",
+          "en": "Our Lord"
+        },
+        {
+          "ar": "وَلَكَ",
+          "ms": "dan hanya bagi-Mu",
+          "en": "and to You belongs"
+        },
+        {
+          "ar": "الْحَمْدُ",
+          "ms": "segala pujian",
+          "en": "all praise"
+        }
+      ],
+      "translation": {
+        "ms": "Wahai Tuhan kami, dan hanya bagi-Mu segala pujian.",
+        "en": "Our Lord, and to You belongs all praise."
+      },
+      "explanation": {
+        "ms": "Terdapat empat lafaz ringkas yang kesemuanya sahih dalam Sahih Al-Bukhari dan Sahih Muslim: \"رَبَّنَا وَلَكَ الْحَمْدُ\", \"رَبَّنَا لَكَ الْحَمْدُ\", \"اللَّهُمَّ رَبَّنَا وَلَكَ الْحَمْدُ\", dan \"اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ\". Dalam hadis, Nabi ﷺ menyebut bahawa sesiapa yang ucapannya bertepatan dengan ucapan para malaikat akan diampunkan dosanya yang terdahulu.",
+        "en": "Four short wordings are all authentic in Sahih Al-Bukhari and Sahih Muslim: \"رَبَّنَا وَلَكَ الْحَمْدُ\", \"رَبَّنَا لَكَ الْحَمْدُ\", \"اللَّهُمَّ رَبَّنَا وَلَكَ الْحَمْدُ\", and \"اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ\". The Prophet ﷺ stated that whoever's words coincide with the words of the angels will have his previous sins forgiven."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "796",
+          "narrator": {
+            "ms": "Abu Hurairah رضي الله عنه",
+            "en": "Abu Hurairah (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "ziktidal-002",
+      "label": {
+        "ms": "Hamdan kathiran tayyiban mubarakan fih",
+        "en": "Hamdan kathiran tayyiban mubarakan fih"
+      },
+      "short": {
+        "ms": "Hamdan kathiran",
+        "en": "Hamdan kathiran"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "رَبَّنَا وَلَكَ الْحَمْدُ، حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+      "words": [
+        {
+          "ar": "رَبَّنَا وَلَكَ الْحَمْدُ",
+          "ms": "Wahai Tuhan kami, bagi-Mu segala pujian",
+          "en": "Our Lord, to You belongs all praise"
+        },
+        {
+          "ar": "حَمْدًا",
+          "ms": "pujian",
+          "en": "praise"
+        },
+        {
+          "ar": "كَثِيرًا",
+          "ms": "yang banyak",
+          "en": "abundant"
+        },
+        {
+          "ar": "طَيِّبًا",
+          "ms": "yang baik lagi ikhlas",
+          "en": "good and pure"
+        },
+        {
+          "ar": "مُبَارَكًا فِيهِ",
+          "ms": "yang penuh keberkatan padanya",
+          "en": "blessed in it"
+        }
+      ],
+      "translation": {
+        "ms": "Wahai Tuhan kami, bagi-Mu segala pujian; pujian yang banyak, baik lagi penuh keberkatan padanya.",
+        "en": "Our Lord, to You belongs all praise: abundant, pure and blessed praise."
+      },
+      "explanation": {
+        "ms": "Seorang sahabat mengucapkan pujian ini di belakang Nabi ﷺ ketika iktidal. Setelah selesai solat, Nabi ﷺ bersabda bahawa baginda melihat lebih tiga puluh malaikat berlumba-lumba untuk menjadi yang pertama menulis pahalanya.",
+        "en": "A Companion said this praise behind the Prophet ﷺ upon rising from Ruku'. After the prayer, the Prophet ﷺ said he saw over thirty angels racing to be the first to record it."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "799",
+          "narrator": {
+            "ms": "Rifa'ah bin Rafi' Az-Zuraqi رضي الله عنه",
+            "en": "Rifa'ah ibn Rafi' Az-Zuraqi (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "ziktidal-003",
+      "label": {
+        "ms": "Mil'as-samawati wa mil'al-ard",
+        "en": "Mil'as-samawati wa mil'al-ard"
+      },
+      "short": {
+        "ms": "Mil'as-samawat",
+        "en": "Mil'as-samawat"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "رَبَّنَا لَكَ الْحَمْدُ، مِلْءُ السَّمَاوَاتِ وَمِلْءُ الْأَرْضِ، وَمِلْءُ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
+      "words": [
+        {
+          "ar": "رَبَّنَا لَكَ الْحَمْدُ",
+          "ms": "Wahai Tuhan kami, bagi-Mu segala pujian",
+          "en": "Our Lord, to You belongs all praise"
+        },
+        {
+          "ar": "مِلْءُ السَّمَاوَاتِ",
+          "ms": "sepenuh langit",
+          "en": "filling the heavens"
+        },
+        {
+          "ar": "وَمِلْءُ الْأَرْضِ",
+          "ms": "dan sepenuh bumi",
+          "en": "and filling the earth"
+        },
+        {
+          "ar": "وَمِلْءُ مَا شِئْتَ",
+          "ms": "dan sepenuh apa yang Engkau kehendaki",
+          "en": "and filling whatever else You will"
+        },
+        {
+          "ar": "مِنْ شَيْءٍ بَعْدُ",
+          "ms": "daripada sesuatu selepas itu",
+          "en": "after that"
+        }
+      ],
+      "translation": {
+        "ms": "Wahai Tuhan kami, bagi-Mu segala pujian sepenuh langit, sepenuh bumi, dan sepenuh apa sahaja yang Engkau kehendaki selepas itu.",
+        "en": "Our Lord, to You belongs all praise, filling the heavens, filling the earth, and filling whatever else You will beyond that."
+      },
+      "explanation": {
+        "ms": "Lafaz ini menggambarkan betapa luasnya pujian yang layak bagi Allah — tidak terbatas pada ucapan lisan kita yang sedikit, bahkan memenuhi seluruh langit, bumi dan alam yang hanya Allah ketahui.",
+        "en": "This wording expresses how vast the praise due to Allah is — not limited to our few words, but filling the heavens, the earth, and all creation beyond them that only Allah knows."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "476",
+          "narrator": {
+            "ms": "Abdullah bin Abi Aufa رضي الله عنه",
+            "en": "'Abdullah ibn Abi Awfa (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Iktidal sering dilakukan terlalu pantas. Berilah masa beberapa saat untuk berdiri tegak dan benar-benar memuji Allah atas nikmat iman, kesihatan dan peluang untuk solat pada saat ini.",
+    "en": "Iktidal is often rushed. Give yourself a few calm seconds standing upright to genuinely praise Allah for the blessings of faith, health and the chance to pray right now."
+  }
+}

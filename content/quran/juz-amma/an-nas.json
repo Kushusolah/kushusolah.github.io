@@ -1,0 +1,188 @@
+{
+  "number": 114,
+  "slug": "an-nas",
+  "verification_status": "pending",
+  "name": {
+    "ms": "An-Nas",
+    "en": "An-Nas"
+  },
+  "name_ar": "الناس",
+  "meaning": {
+    "ms": "Manusia",
+    "en": "Mankind"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+      "words": [
+        {
+          "ar": "قُلْ",
+          "ms": "Katakanlah",
+          "en": "Say"
+        },
+        {
+          "ar": "أَعُوذُ",
+          "ms": "aku berlindung",
+          "en": "I seek refuge"
+        },
+        {
+          "ar": "بِرَبِّ",
+          "ms": "dengan Tuhan (Pemelihara)",
+          "en": "in the Lord of"
+        },
+        {
+          "ar": "النَّاسِ",
+          "ms": "manusia",
+          "en": "mankind"
+        }
+      ],
+      "translation": {
+        "ms": "Katakanlah: Aku berlindung kepada Tuhan (yang memelihara) sekalian manusia.",
+        "en": "Say: I seek refuge in the Lord of mankind."
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "مَلِكِ النَّاسِ",
+      "words": [
+        {
+          "ar": "مَلِكِ",
+          "ms": "Raja / Yang Menguasai",
+          "en": "The Sovereign of"
+        },
+        {
+          "ar": "النَّاسِ",
+          "ms": "manusia",
+          "en": "mankind"
+        }
+      ],
+      "translation": {
+        "ms": "Yang Menguasai sekalian manusia.",
+        "en": "The Sovereign of mankind."
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "إِلَٰهِ النَّاسِ",
+      "words": [
+        {
+          "ar": "إِلَٰهِ",
+          "ms": "Tuhan yang disembah",
+          "en": "The God of"
+        },
+        {
+          "ar": "النَّاسِ",
+          "ms": "manusia",
+          "en": "mankind"
+        }
+      ],
+      "translation": {
+        "ms": "Tuhan yang berhak disembah oleh sekalian manusia.",
+        "en": "The God of mankind."
+      }
+    },
+    {
+      "n": 4,
+      "arabic": "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ",
+      "words": [
+        {
+          "ar": "مِنْ شَرِّ",
+          "ms": "daripada kejahatan",
+          "en": "from the evil of"
+        },
+        {
+          "ar": "الْوَسْوَاسِ",
+          "ms": "pembisik (syaitan)",
+          "en": "the whisperer"
+        },
+        {
+          "ar": "الْخَنَّاسِ",
+          "ms": "yang berundur (apabila Allah diingati)",
+          "en": "who retreats (when Allah is remembered)"
+        }
+      ],
+      "translation": {
+        "ms": "Daripada kejahatan pembisik penghasut yang timbul tenggelam.",
+        "en": "From the evil of the retreating whisperer."
+      }
+    },
+    {
+      "n": 5,
+      "arabic": "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ",
+      "words": [
+        {
+          "ar": "الَّذِي",
+          "ms": "yang",
+          "en": "who"
+        },
+        {
+          "ar": "يُوَسْوِسُ",
+          "ms": "membisikkan (hasutan)",
+          "en": "whispers"
+        },
+        {
+          "ar": "فِي صُدُورِ",
+          "ms": "ke dalam dada (hati)",
+          "en": "into the breasts (hearts)"
+        },
+        {
+          "ar": "النَّاسِ",
+          "ms": "manusia",
+          "en": "of mankind"
+        }
+      ],
+      "translation": {
+        "ms": "Yang membisikkan (kejahatan) ke dalam dada manusia.",
+        "en": "Who whispers [evil] into the breasts of mankind."
+      }
+    },
+    {
+      "n": 6,
+      "arabic": "مِنَ الْجِنَّةِ وَالنَّاسِ",
+      "words": [
+        {
+          "ar": "مِنَ",
+          "ms": "daripada",
+          "en": "from among"
+        },
+        {
+          "ar": "الْجِنَّةِ",
+          "ms": "golongan jin",
+          "en": "the jinn"
+        },
+        {
+          "ar": "وَالنَّاسِ",
+          "ms": "dan manusia",
+          "en": "and mankind"
+        }
+      ],
+      "translation": {
+        "ms": "Daripada kalangan jin dan manusia.",
+        "en": "From among the jinn and mankind."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Jika Surah Al-Falaq memohon perlindungan daripada bahaya luaran, Surah An-Nas memohon perlindungan daripada bahaya dalaman yang paling halus: bisikan jahat yang menyelinap ke dalam hati manusia, sama ada daripada jin mahupun manusia. Ia menyebut tiga sifat Allah — Rabb (Pemelihara), Malik (Raja) dan Ilah (Sembahan) — untuk melindungi satu perkara: hati kita.",
+    "en": "While Surah Al-Falaq seeks refuge from external harms, Surah An-Nas seeks refuge from the subtlest internal harm: evil whispers into the human heart, whether from jinn or people. It invokes three attributes of Allah — Lord, Sovereign and God — to protect one thing: our hearts."
+  },
+  "themes": {
+    "ms": [
+      "Melindungi hati daripada bisikan waswas dan ajakan kepada keburukan.",
+      "Sifat Al-Khannas: syaitan berundur apabila seorang hamba mengingati Allah."
+    ],
+    "en": [
+      "Guarding the heart against whispering doubts and temptations.",
+      "The meaning of Al-Khannas: the whisperer retreats when a servant remembers Allah."
+    ]
+  },
+  "reflection": {
+    "ms": "Fikiran yang melayang dan waswas dalam solat datang daripada bisikan ini. Ingatlah makna \"Al-Khannas\": setiap kali anda kembali mengingati Allah, bisikan itu akan berundur.",
+    "en": "Wandering thoughts and doubts during prayer come from this whispering. Remember the meaning of \"Al-Khannas\": each time you turn your heart back to Allah, the whisperer retreats."
+  }
+}

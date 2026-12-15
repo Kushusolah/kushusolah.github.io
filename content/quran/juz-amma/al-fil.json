@@ -1,0 +1,168 @@
+{
+  "number": 105,
+  "slug": "al-fil",
+  "verification_status": "pending",
+  "name": {
+    "ms": "Al-Fil",
+    "en": "Al-Fil"
+  },
+  "name_ar": "الفيل",
+  "meaning": {
+    "ms": "Gajah",
+    "en": "The Elephant"
+  },
+  "translation_source": {
+    "ms": "Draf terjemahan (rujukan: Tafsir Pimpinan Ar-Rahman / Quran.com). Teks Arab Uthmani dan terjemahan menunggu pengesahan rasmi.",
+    "en": "Draft translation (reference: Sahih International / Quran.com). Uthmani Arabic text and translations pending formal verification."
+  },
+  "ayahs": [
+    {
+      "n": 1,
+      "arabic": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
+      "words": [
+        {
+          "ar": "أَلَمْ تَرَ",
+          "ms": "tidakkah engkau mengetahui",
+          "en": "have you not considered"
+        },
+        {
+          "ar": "كَيْفَ فَعَلَ",
+          "ms": "bagaimana tindakan",
+          "en": "how dealt"
+        },
+        {
+          "ar": "رَبُّكَ",
+          "ms": "Tuhanmu",
+          "en": "your Lord"
+        },
+        {
+          "ar": "بِأَصْحَابِ الْفِيلِ",
+          "ms": "terhadap tentera bergajah",
+          "en": "with the companions of the elephant"
+        }
+      ],
+      "translation": {
+        "ms": "Tidakkah engkau mengetahui bagaimana Tuhanmu telah melakukan kepada angkatan tentera (yang dipimpin oleh pembawa) Gajah?",
+        "en": "Have you not considered, [O Muhammad], how your Lord dealt with the companions of the elephant?"
+      }
+    },
+    {
+      "n": 2,
+      "arabic": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ",
+      "words": [
+        {
+          "ar": "أَلَمْ يَجْعَلْ",
+          "ms": "bukankah Dia menjadikan",
+          "en": "did He not make"
+        },
+        {
+          "ar": "كَيْدَهُمْ",
+          "ms": "tipu daya / rancangan mereka",
+          "en": "their plan"
+        },
+        {
+          "ar": "فِي تَضْلِيلٍ",
+          "ms": "sia-sia (gagal)",
+          "en": "into misguidance (ruin)"
+        }
+      ],
+      "translation": {
+        "ms": "Bukankah Tuhanmu telah menjadikan rancangan jahat mereka dalam keadaan yang rugi dan memusnahkan mereka?",
+        "en": "Did He not make their plan into misguidance?"
+      }
+    },
+    {
+      "n": 3,
+      "arabic": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+      "words": [
+        {
+          "ar": "وَأَرْسَلَ عَلَيْهِمْ",
+          "ms": "dan Dia menghantarkan kepada mereka",
+          "en": "and He sent against them"
+        },
+        {
+          "ar": "طَيْرًا",
+          "ms": "burung-burung",
+          "en": "birds"
+        },
+        {
+          "ar": "أَبَابِيلَ",
+          "ms": "berkumpulan-kumpulan (berbondong-bondong)",
+          "en": "in flocks"
+        }
+      ],
+      "translation": {
+        "ms": "Dan Dia telah menghantarkan kepada mereka (rombongan) burung berpasuk-pasukan.",
+        "en": "And He sent against them birds in flocks,"
+      }
+    },
+    {
+      "n": 4,
+      "arabic": "تَرْمِيهِمْ بِحِجَارَةٍ مِنْ سِجِّيلٍ",
+      "words": [
+        {
+          "ar": "تَرْمِيهِمْ",
+          "ms": "yang melontar mereka",
+          "en": "striking them"
+        },
+        {
+          "ar": "بِحِجَارَةٍ",
+          "ms": "dengan batu-batu",
+          "en": "with stones"
+        },
+        {
+          "ar": "مِنْ سِجِّيلٍ",
+          "ms": "daripada tanah yang dibakar",
+          "en": "of hard clay"
+        }
+      ],
+      "translation": {
+        "ms": "Yang melontar mereka dengan batu-batu dari sejenis tanah yang dibakar keras.",
+        "en": "Striking them with stones of hard clay,"
+      }
+    },
+    {
+      "n": 5,
+      "arabic": "فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ",
+      "words": [
+        {
+          "ar": "فَجَعَلَهُمْ",
+          "ms": "lalu Dia menjadikan mereka",
+          "en": "and He made them"
+        },
+        {
+          "ar": "كَعَصْفٍ",
+          "ms": "seperti daun-daun kayu",
+          "en": "like eaten straw"
+        },
+        {
+          "ar": "مَأْكُولٍ",
+          "ms": "yang dimakan ulat",
+          "en": "eaten up"
+        }
+      ],
+      "translation": {
+        "ms": "Lalu Dia menjadikan mereka hancur berkecai seperti daun-daun kayu yang dimakan ulat.",
+        "en": "And He made them like eaten straw."
+      }
+    }
+  ],
+  "summary": {
+    "ms": "Surah Al-Fil mengingatkan peristiwa Tahun Gajah — tahun kelahiran Nabi Muhammad ﷺ — apabila Abrahah membawa tentera bergajah untuk meruntuhkan Kaabah. Tanpa kekuatan tentera manusia yang setanding, Allah memelihara Rumah-Nya dengan sekumpulan burung kecil. Tiada kuasa di bumi yang mampu menandingi kekuasaan Allah.",
+    "en": "Surah Al-Fil recalls the Year of the Elephant — the year Prophet Muhammad ﷺ was born — when Abrahah marched with an army and elephants to destroy the Ka'bah. Allah protected His House with flocks of small birds. No earthly power can stand against the will of Allah."
+  },
+  "themes": {
+    "ms": [
+      "Kekuasaan Allah mengatasi segala kekuatan dan tipu daya manusia.",
+      "Pemeliharaan Allah terhadap Kaabah dan tanda-tanda kebesaran-Nya."
+    ],
+    "en": [
+      "Allah's power overcomes all human strength and scheming.",
+      "Allah's protection of the Ka'bah and signs of His sovereignty."
+    ]
+  },
+  "reflection": {
+    "ms": "Tuhan yang memelihara Kaabah daripada tentera yang besar dengan burung-burung kecil ialah Tuhan yang sama sedang anda sembah sekarang. Serahkanlah urusan yang terasa berat kepada kekuasaan-Nya.",
+    "en": "The Lord who protected the Ka'bah from a mighty army with small birds is the same Lord you are worshipping right now. Entrust what feels overwhelming to His power."
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "id": "zikir-selepas-solat",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Selepas memberi salam, jangan terus bangun tergesa-gesa jika tidak ada keperluan. Duduklah sejenak untuk beristighfar dan berzikir mengikut amalan Nabi ﷺ. Semua zikir selepas solat ini adalah sunat yang sangat dianjurkan, bukan rukun solat.",
+    "en": "After giving the Salam, do not rush up immediately if there is no urgent need. Sit for a few moments to seek forgiveness and remember Allah following the practice of the Prophet ﷺ. All of these post-prayer remembrances are recommended Sunnah, not pillars of the prayer."
+  },
+  "recitations": [
+    {
+      "id": "after-001",
+      "label": {
+        "ms": "Istighfar & Allahumma antas-salam",
+        "en": "Istighfar & Allahumma antas-salam"
+      },
+      "short": {
+        "ms": "Istighfar & Salam",
+        "en": "Istighfar & Salam"
+      },
+      "practice": "outside",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ (ثَلَاثًا)، اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "repeat": {
+        "ms": "\"Astaghfirullah\" dibaca 3 kali, diikuti doa berikut",
+        "en": "\"Astaghfirullah\" 3 times, followed by the supplication"
+      },
+      "words": [
+        {
+          "ar": "أَسْتَغْفِرُ اللَّهَ",
+          "ms": "aku memohon keampunan kepada Allah",
+          "en": "I ask Allah for forgiveness"
+        },
+        {
+          "ar": "اللَّهُمَّ أَنْتَ السَّلَامُ",
+          "ms": "Ya Allah, Engkaulah Yang Maha Sejahtera",
+          "en": "O Allah, You are Peace (free of all imperfection)"
+        },
+        {
+          "ar": "وَمِنْكَ السَّلَامُ",
+          "ms": "dan daripada-Mu datangnya kesejahteraan",
+          "en": "and from You comes peace"
+        },
+        {
+          "ar": "تَبَارَكْتَ",
+          "ms": "Maha Berkat Engkau",
+          "en": "Blessed are You"
+        },
+        {
+          "ar": "يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+          "ms": "wahai Pemilik keagungan dan kemuliaan",
+          "en": "O Possessor of Majesty and Honour"
+        }
+      ],
+      "translation": {
+        "ms": "Aku memohon keampunan kepada Allah (3 kali). Ya Allah, Engkaulah Yang Maha Sejahtera, dan daripada-Mu datangnya kesejahteraan. Maha Berkat Engkau, wahai Pemilik keagungan dan kemuliaan.",
+        "en": "I ask Allah for forgiveness (3 times). O Allah, You are Peace and from You comes peace. Blessed are You, O Possessor of Majesty and Honour."
+      },
+      "explanation": {
+        "ms": "Menarik sekali bahawa sebaik selesai ibadah yang paling agung (solat), kita diajarkan beristighfar — mengakui bahawa solat kita masih ada kekurangan dan kelalaian, bukan merasa bangga dengan amal sendiri.",
+        "en": "Notice that right after finishing the greatest act of worship (Solat), we are taught to seek forgiveness — acknowledging the shortcomings and distractions in our prayer rather than feeling self-satisfied."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "591",
+          "narrator": {
+            "ms": "Thauban رضي الله عنه",
+            "en": "Thawban (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "after-002",
+      "label": {
+        "ms": "Tahlil & pujian tauhid",
+        "en": "Declaration of Tawhid"
+      },
+      "short": {
+        "ms": "La ilaha illallah",
+        "en": "La ilaha illallah"
+      },
+      "practice": "outside",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+      "words": [
+        {
+          "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ",
+          "ms": "tiada tuhan selain Allah Yang Maha Esa",
+          "en": "there is no god except Allah alone"
+        },
+        {
+          "ar": "لَا شَرِيكَ لَهُ",
+          "ms": "tiada sekutu bagi-Nya",
+          "en": "with no partner"
+        },
+        {
+          "ar": "لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ",
+          "ms": "bagi-Nya kerajaan dan segala pujian",
+          "en": "to Him belongs sovereignty and all praise"
+        },
+        {
+          "ar": "وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "ms": "dan Dia Maha Berkuasa atas segala sesuatu",
+          "en": "and He is over all things capable"
+        },
+        {
+          "ar": "لَا مَانِعَ لِمَا أَعْطَيْتَ",
+          "ms": "tiada yang dapat menghalang apa yang Engkau beri",
+          "en": "none can withhold what You give"
+        },
+        {
+          "ar": "وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
+          "ms": "dan tiada yang dapat memberi apa yang Engkau halang",
+          "en": "and none can give what You withhold"
+        },
+        {
+          "ar": "وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+          "ms": "dan kekayaan/kedudukan orang yang memilikinya tidak dapat memberi manfaat di sisi-Mu",
+          "en": "and the wealth/status of the fortunate does not avail him against You"
+        }
+      ],
+      "translation": {
+        "ms": "Tiada tuhan selain Allah Yang Maha Esa, tiada sekutu bagi-Nya. Bagi-Nya kerajaan dan segala pujian, dan Dia Maha Berkuasa atas segala sesuatu. Ya Allah, tiada sesiapa yang dapat menghalang apa yang Engkau berikan, tiada sesiapa yang dapat memberi apa yang Engkau halang, dan kekayaan serta kedudukan seseorang tidak dapat melindunginya di sisi-Mu.",
+        "en": "There is no god except Allah alone, with no partner. To Him belongs sovereignty and all praise, and He is capable of all things. O Allah, none can withhold what You give, none can give what You withhold, and no wealth or status can avail its owner against You."
+      },
+      "explanation": {
+        "ms": "Zikir ini mengembalikan tawakal kita kepada Allah sebelum kita kembali kepada urusan harian: segala pemberian dan halangan berada di tangan-Nya.",
+        "en": "This remembrance anchors our reliance in Allah before we return to daily life: every gift and every withholding is in His hands."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "844",
+          "narrator": {
+            "ms": "Al-Mughirah bin Syu'bah رضي الله عنه",
+            "en": "Al-Mughirah ibn Shu'bah (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh Muslim (no. 593).",
+            "en": "Also narrated by Muslim (no. 593)."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "after-003",
+      "label": {
+        "ms": "Tasbih, Tahmid dan Takbir (33× setiap satu)",
+        "en": "Tasbih, Tahmid and Takbir (33× each)"
+      },
+      "short": {
+        "ms": "Tasbih 33×",
+        "en": "Tasbih 33×"
+      },
+      "practice": "outside",
+      "arabic": "سُبْحَانَ اللَّهِ (٣٣) · الْحَمْدُ لِلَّهِ (٣٣) · اللَّهُ أَكْبَرُ (٣٣) · لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "repeat": {
+        "ms": "33× setiap satu, digenapkan ke-100 dengan tahlil",
+        "en": "33× each, completed to 100 with the tahlil"
+      },
+      "words": [
+        {
+          "ar": "سُبْحَانَ اللَّهِ",
+          "ms": "Maha Suci Allah",
+          "en": "Glory be to Allah"
+        },
+        {
+          "ar": "الْحَمْدُ لِلَّهِ",
+          "ms": "segala puji bagi Allah",
+          "en": "all praise is for Allah"
+        },
+        {
+          "ar": "اللَّهُ أَكْبَرُ",
+          "ms": "Allah Maha Besar",
+          "en": "Allah is the Greatest"
+        }
+      ],
+      "translation": {
+        "ms": "Maha Suci Allah (33 kali), segala puji bagi Allah (33 kali), Allah Maha Besar (33 kali), dan disempurnakan yang ke-100 dengan: Tiada tuhan selain Allah Yang Maha Esa, tiada sekutu bagi-Nya; bagi-Nya kerajaan dan segala pujian, dan Dia Maha Berkuasa atas segala sesuatu.",
+        "en": "Glory be to Allah (33 times), all praise is for Allah (33 times), Allah is the Greatest (33 times), and completing the hundredth with: There is no god except Allah alone, with no partner; to Him belongs sovereignty and all praise, and He is capable of all things."
+      },
+      "explanation": {
+        "ms": "Terdapat beberapa susunan sahih untuk tasbih selepas solat: 33/33/33 + tahlil (genap 100, dalam Sahih Muslim), atau 33/33/34 (dalam Sahih Muslim daripada Ka'b bin 'Ujrah). Semuanya sahih dan boleh diamalkan.",
+        "en": "Several authentic counts are narrated: 33/33/33 + tahlil (completing 100, in Sahih Muslim), or 33/33/34 (in Sahih Muslim from Ka'b ibn 'Ujrah). All are authentic."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Muslim",
+            "en": "Sahih Muslim"
+          },
+          "number": "597",
+          "narrator": {
+            "ms": "Abu Hurairah رضي الله عنه",
+            "en": "Abu Hurairah (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "after-004",
+      "label": {
+        "ms": "Doa memohon bantuan untuk zikir, syukur dan ibadah",
+        "en": "Supplication for help in remembrance, gratitude and worship"
+      },
+      "short": {
+        "ms": "Allahumma a'inni",
+        "en": "Allahumma a'inni"
+      },
+      "practice": "outside",
+      "arabic": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ",
+      "words": [
+        {
+          "ar": "اللَّهُمَّ أَعِنِّي",
+          "ms": "Ya Allah, bantulah aku",
+          "en": "O Allah, help me"
+        },
+        {
+          "ar": "عَلَى ذِكْرِكَ",
+          "ms": "untuk mengingati-Mu",
+          "en": "in remembering You"
+        },
+        {
+          "ar": "وَشُكْرِكَ",
+          "ms": "bersyukur kepada-Mu",
+          "en": "in thanking You"
+        },
+        {
+          "ar": "وَحُسْنِ عِبَادَتِكَ",
+          "ms": "dan beribadah kepada-Mu dengan sebaik-baiknya",
+          "en": "and in worshipping You well"
+        }
+      ],
+      "translation": {
+        "ms": "Ya Allah, bantulah aku untuk sentiasa mengingati-Mu, bersyukur kepada-Mu, dan beribadah kepada-Mu dengan sebaik-baiknya.",
+        "en": "O Allah, help me to remember You, to thank You, and to worship You in the best of ways."
+      },
+      "explanation": {
+        "ms": "Nabi ﷺ memegang tangan Mu'az bin Jabal رضي الله عنه dan bersabda: \"Demi Allah, aku mencintaimu, wahai Mu'az. Aku berpesan kepadamu agar jangan meninggalkan bacaan ini pada setiap penghujung solat.\" Sebahagian ulama memahaminya sebagai sebelum salam, dan sebahagian selepas salam — kedua-duanya baik.",
+        "en": "The Prophet ﷺ took the hand of Mu'adh ibn Jabal (may Allah be pleased with him) and said: \"By Allah, I love you, O Mu'adh. I advise you never to leave saying this at the end of every prayer.\" Some scholars understand it as just before the Salam, others right after — both are sound."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sunan Abu Dawud",
+            "en": "Sunan Abu Dawud"
+          },
+          "number": "1522",
+          "narrator": {
+            "ms": "Mu'az bin Jabal رضي الله عنه",
+            "en": "Mu'adh ibn Jabal (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih (perlu disahkan)",
+            "en": "Sahih (to be confirmed)"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh An-Nasa'i. Nombor dan penggredan perlu disahkan.",
+            "en": "Also narrated by An-Nasa'i. Numbers and grading need confirmation."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "notes": {
+    "ms": "Amalan sunat lain yang juga diriwayatkan selepas solat fardu termasuk membaca Ayat Al-Kursi (Al-Baqarah 2:255) serta Surah Al-Ikhlas, Al-Falaq dan An-Nas.",
+    "en": "Other recommended practices reported after obligatory prayers include reciting Ayat Al-Kursi (Al-Baqarah 2:255) and Surahs Al-Ikhlas, Al-Falaq and An-Nas."
+  },
+  "reflection": {
+    "ms": "Beberapa minit zikir selepas solat ialah jambatan yang membawa ketenangan solat ke dalam kehidupan harian anda. Ucapkan setiap tasbih dengan perlahan dan sedar.",
+    "en": "A few quiet minutes of remembrance after prayer bridge the calm of Solat into the rest of your day. Say each word slowly and with presence."
+  },
+  "see_also": [
+    {
+      "route": "#/juz-amma/al-ikhlas",
+      "label": {
+        "ms": "Surah Al-Ikhlas",
+        "en": "Surah Al-Ikhlas"
+      }
+    },
+    {
+      "route": "#/juz-amma/al-falaq",
+      "label": {
+        "ms": "Surah Al-Falaq",
+        "en": "Surah Al-Falaq"
+      }
+    },
+    {
+      "route": "#/juz-amma/an-nas",
+      "label": {
+        "ms": "Surah An-Nas",
+        "en": "Surah An-Nas"
+      }
+    }
+  ]
+}

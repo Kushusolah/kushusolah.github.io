@@ -1,0 +1,77 @@
+{
+  "id": "iktidal",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Bangkit daripada rukuk sehingga berdiri tegak semula dengan tenang (tuma'ninah), sambil mengangkat kedua-dua tangan (sunat) dan mengucapkan \"Sami'allahu liman hamidah\".\n\nDalam mazhab Syafi'i, iktidal dengan tuma'ninah ialah rukun solat.",
+    "en": "Rise from Ruku' until standing upright again in stillness (tuma'ninah), while raising both hands (Sunnah) and saying \"Sami'allahu liman hamidah\".\n\nIn the Shafi'i school, rising upright with stillness is a pillar of Solat."
+  },
+  "recitations": [
+    {
+      "id": "iktidal-001",
+      "label": {
+        "ms": "Sami'allahu liman hamidah",
+        "en": "Sami'allahu liman hamidah"
+      },
+      "practice": "sunnah_haiah",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "words": [
+        {
+          "ar": "سَمِعَ",
+          "ms": "mendengar (memperkenankan)",
+          "en": "hears (responds to)"
+        },
+        {
+          "ar": "اللَّهُ",
+          "ms": "Allah",
+          "en": "Allah"
+        },
+        {
+          "ar": "لِمَنْ",
+          "ms": "bagi sesiapa yang",
+          "en": "whoever"
+        },
+        {
+          "ar": "حَمِدَهُ",
+          "ms": "memuji-Nya",
+          "en": "praises Him"
+        }
+      ],
+      "translation": {
+        "ms": "Allah mendengar (dan memperkenankan) sesiapa yang memuji-Nya.",
+        "en": "Allah hears (and responds to) whoever praises Him."
+      },
+      "explanation": {
+        "ms": "Perkataan سَمِعَ (sami'a) di sini bukan sekadar mendengar bunyi, tetapi membawa maksud Allah menerima, memperkenankan dan memberi ganjaran kepada pujian hamba-Nya. Lafaz ini juga menjadi ajakan agar hati bersedia memuji Allah sebaik sahaja berdiri tegak.",
+        "en": "The word سَمِعَ (sami'a) here does not merely mean hearing sound; it carries the meaning that Allah accepts, responds to, and rewards the praise of His servant. It also prepares the heart to praise Allah upon standing upright."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": {
+            "ms": "Sahih Al-Bukhari",
+            "en": "Sahih Al-Bukhari"
+          },
+          "number": "789",
+          "narrator": {
+            "ms": "Abu Hurairah رضي الله عنه",
+            "en": "Abu Hurairah (may Allah be pleased with him)"
+          },
+          "grading": {
+            "ms": "Sahih",
+            "en": "Sahih"
+          },
+          "note": {
+            "ms": "Juga diriwayatkan oleh Muslim (no. 392).",
+            "en": "Also narrated by Muslim (no. 392)."
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Ketika anda bangkit dan menyebut bahawa Allah mendengar orang yang memuji-Nya, sedarilah bahawa pujian anda tidak berlalu sia-sia — Tuhan sekalian alam benar-benar mendengarnya.",
+    "en": "As you rise and say that Allah hears whoever praises Him, realise that your praise does not go unheard — the Lord of all the worlds truly hears it."
+  }
+}

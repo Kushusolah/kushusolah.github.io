@@ -1,0 +1,32 @@
+{
+  "name": "Kushū' — Fahami Apa Yang Anda Baca Dalam Solat",
+  "short_name": "Kushū'",
+  "description": "Aplikasi pendidikan Islam untuk memahami bacaan solat dan Juz Amma (Bahasa Melayu & English).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f0e2",
+  "theme_color": "#1f4d3a",
+  "lang": "ms",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

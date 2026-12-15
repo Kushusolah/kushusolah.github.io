@@ -1,0 +1,34 @@
+{
+  "id": "bacaan-surah",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Selepas selesai membaca Surah Al-Fatihah pada rakaat pertama dan kedua, disunatkan membaca satu surah atau beberapa ayat al-Quran. Amalan ini adalah sunat hai'ah; jika ditinggalkan, solat tetap sah.\n\nMembaca mana-mana surah atau ayat yang mudah bagi anda adalah dibolehkan. Tidak ada kewajipan membaca surah tertentu sahaja.",
+    "en": "After completing Surah Al-Fatihah in the first and second rak'ahs, it is Sunnah to recite another Surah or some verses from the Quran. This is a Sunnah Hai'ah; if omitted, the prayer remains valid.\n\nReciting any Surah or verses that are easy for you is permitted. There is no obligation to recite only specific Surahs."
+  },
+  "explanation": {
+    "ms": "Solat bukan sekadar mengulang hafalan yang sama tanpa merenungi maknanya. Memahami surah-surah pendek daripada Juz Amma membantu kita memilih bacaan yang berbeza dan menghayati mesej al-Quran di dalam solat.\n\nDalam riwayat yang sahih, Nabi ﷺ pernah membaca surah-surah tertentu pada solat-solat tertentu (seperti Al-Kafirun dan Al-Ikhlas dalam solat sunat Subuh dan Witir, serta Al-A'la dan Al-Ghashiyah dalam solat Jumaat dan Hari Raya), namun baginda juga membaca pelbagai surah lain.",
+    "en": "Solat is not meant to be merely repeating the same memorised passages without thinking about their meaning. Understanding the short Surahs of Juz Amma helps us vary our recitation and reflect on the message of the Quran during prayer.\n\nIn authentic narrations, the Prophet ﷺ is reported to have recited particular Surahs in certain prayers (such as Al-Kafirun and Al-Ikhlas in the Sunnah before Fajr and in Witr, and Al-A'la and Al-Ghashiyah in Friday and Eid prayers), while also reciting many other Surahs."
+  },
+  "references": [
+    {
+      "kind": "quran",
+      "surah": 73,
+      "ayah": "20",
+      "source": { "ms": "Surah Al-Muzzammil", "en": "Surah Al-Muzzammil" },
+      "text_ar": "فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ",
+      "summary": {
+        "ms": "\"Maka bacalah mana-mana yang mudah (bagi kamu) daripada al-Quran.\"",
+        "en": "\"So recite what is easy [for you] of the Quran.\""
+      },
+      "status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Setiap ayat yang anda baca ialah kalam Allah. Cubalah memahami sekurang-kurangnya satu surah pendek dengan mendalam minggu ini, dan bacalah surah itu dalam solat anda sambil merenungi maknanya.",
+    "en": "Every verse you recite is the speech of Allah. Try to understand at least one short Surah deeply this week, and recite it in your prayers while reflecting on its meaning."
+  },
+  "see_also": [
+    { "route": "#/juz-amma", "label": { "ms": "Pusat Pembelajaran Juz Amma", "en": "Juz Amma Learning Centre" } },
+    { "route": "#/juz-amma/occasions", "label": { "ms": "Surah yang diriwayatkan dibaca oleh Nabi ﷺ dalam solat", "en": "Surahs reported in the Prophet's ﷺ prayers" } }
+  ]
+}

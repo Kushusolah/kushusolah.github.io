@@ -1,0 +1,66 @@
+{
+  "id": "basmalah",
+  "verification_status": "pending",
+  "movement": {
+    "ms": "Bacalah Basmalah sebelum memulakan ayat-ayat Surah Al-Fatihah. Dalam mazhab Syafi'i, Basmalah ialah ayat pertama Surah Al-Fatihah, maka ia wajib dibaca bersama al-Fatihah (secara nyaring dalam solat jahriyyah menurut mazhab Syafi'i, atau perlahan menurut sebahagian mazhab lain).",
+    "en": "Recite the Basmalah at the opening of Surah Al-Fatihah. In the Shafi'i school, the Basmalah is the first verse of Surah Al-Fatihah, so it is required as part of reciting Al-Fatihah (recited aloud in audible prayers in the Shafi'i school, or quietly in some other schools)."
+  },
+  "recitations": [
+    {
+      "id": "basmalah-001",
+      "label": {
+        "ms": "Basmalah",
+        "en": "Basmalah"
+      },
+      "practice": "rukun",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "words": [
+        {
+          "ar": "بِسْمِ",
+          "ms": "dengan nama",
+          "en": "in the name of"
+        },
+        {
+          "ar": "اللَّهِ",
+          "ms": "Allah",
+          "en": "Allah"
+        },
+        {
+          "ar": "الرَّحْمَٰنِ",
+          "ms": "Yang Maha Pemurah",
+          "en": "the Most Compassionate"
+        },
+        {
+          "ar": "الرَّحِيمِ",
+          "ms": "Yang Maha Penyayang",
+          "en": "the Most Merciful"
+        }
+      ],
+      "translation": {
+        "ms": "Dengan nama Allah Yang Maha Pemurah lagi Maha Penyayang.",
+        "en": "In the name of Allah, the Most Compassionate, the Most Merciful."
+      },
+      "explanation": {
+        "ms": "Kedua-dua nama الرَّحْمَٰنِ (Ar-Rahman) dan الرَّحِيمِ (Ar-Rahim) berasal daripada kata dasar rahmat. Para ulama tafsir menerangkan bahawa Ar-Rahman merujuk kepada rahmat Allah yang luas meliputi seluruh makhluk, manakala Ar-Rahim merujuk kepada rahmat-Nya yang khusus dan berterusan bagi orang-orang yang beriman.\n\nPara ulama berbeza pandangan sama ada Basmalah adalah ayat pertama al-Fatihah dan sama ada ia dibaca kuat atau perlahan dalam solat. Dalam mazhab Syafi'i, ia adalah ayat pertama al-Fatihah.",
+        "en": "Both names الرَّحْمَٰنِ (Ar-Rahman) and الرَّحِيمِ (Ar-Rahim) come from the root for mercy (rahmah). Scholars of Tafsir explain that Ar-Rahman refers to Allah's vast mercy encompassing all creation, while Ar-Rahim refers to His special, enduring mercy for the believers.\n\nScholars differ on whether the Basmalah is the first verse of Al-Fatihah and whether it is recited aloud or quietly in prayer. In the Shafi'i school, it is counted as the first verse of Al-Fatihah."
+      },
+      "references": [
+        {
+          "kind": "quran",
+          "surah": 1,
+          "ayah": "1",
+          "source": {
+            "ms": "Surah Al-Fatihah",
+            "en": "Surah Al-Fatihah"
+          },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ],
+  "reflection": {
+    "ms": "Anda memulakan bacaan al-Quran dengan nama Allah — bukan dengan kekuatan sendiri — sambil mengingatkan diri bahawa Tuhan yang sedang anda hadapi ialah Tuhan yang penuh rahmat.",
+    "en": "You begin reciting the Quran in Allah's name — not by your own strength — while reminding yourself that the Lord before whom you stand is full of mercy."
+  }
+}

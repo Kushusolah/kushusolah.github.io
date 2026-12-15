@@ -1,0 +1,119 @@
+{
+  "verification_status": "pending",
+  "notice": {
+    "ms": "Riwayat-riwayat di bawah menunjukkan bahawa Nabi ﷺ membaca surah-surah ini pada solat dan keadaan tertentu. Ini tidak bermakna baginda sentiasa membaca surah tersebut sahaja, dan tidak pula bermakna membaca surah lain itu tidak digalakkan.",
+    "en": "The narrations below show that the Prophet ﷺ recited these Surahs in particular prayers and occasions. This does not mean he always recited only these Surahs, nor does it imply that reciting other Surahs is discouraged."
+  },
+  "entries": [
+    {
+      "id": "occ-fajr-sunnah",
+      "title": { "ms": "Al-Kafirun & Al-Ikhlas dalam solat sunat sebelum Subuh", "en": "Al-Kafirun & Al-Ikhlas in the Sunnah before Fajr" },
+      "occasion": { "ms": "Dua rakaat sunat sebelum solat Subuh (dan juga sunat selepas Maghrib)", "en": "The two Sunnah rak'ahs before Fajr (and also reported in the Sunnah after Maghrib)" },
+      "pattern": "regular",
+      "surahs": ["al-kafirun", "al-ikhlas"],
+      "establishes": {
+        "ms": "Riwayat sahih melaporkan bahawa Nabi ﷺ membaca Surah Al-Kafirun pada rakaat pertama dan Surah Al-Ikhlas pada rakaat kedua dalam dua rakaat sunat sebelum Subuh. Kedua-dua surah ini menegaskan kemurnian tauhid pada awal hari.",
+        "en": "Authentic narrations report that the Prophet ﷺ recited Surah Al-Kafirun in the first rak'ah and Surah Al-Ikhlas in the second rak'ah of the two Sunnah rak'ahs before Fajr. Together they affirm pure monotheism at the start of the day."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": { "ms": "Sahih Muslim", "en": "Sahih Muslim" },
+          "number": "726",
+          "narrator": { "ms": "Abu Hurairah رضي الله عنه", "en": "Abu Hurairah (may Allah be pleased with him)" },
+          "grading": { "ms": "Sahih", "en": "Sahih" },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "occ-witr",
+      "title": { "ms": "Al-A'la, Al-Kafirun & Al-Ikhlas dalam solat Witir", "en": "Al-A'la, Al-Kafirun & Al-Ikhlas in Witr prayer" },
+      "occasion": { "ms": "Solat Witir tiga rakaat", "en": "Three-rak'ah Witr prayer" },
+      "pattern": "regular",
+      "surahs": ["al-ala", "al-kafirun", "al-ikhlas"],
+      "establishes": {
+        "ms": "Riwayat sahih melaporkan bahawa dalam solat Witir tiga rakaat, Nabi ﷺ membaca Surah Al-A'la pada rakaat pertama, Surah Al-Kafirun pada rakaat kedua, dan Surah Al-Ikhlas pada rakaat ketiga.",
+        "en": "Authentic narrations report that in three-rak'ah Witr prayer, the Prophet ﷺ recited Surah Al-A'la in the first rak'ah, Surah Al-Kafirun in the second, and Surah Al-Ikhlas in the third."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": { "ms": "Sunan An-Nasa'i / Sunan Abu Dawud", "en": "Sunan An-Nasa'i / Sunan Abu Dawud" },
+          "narrator": { "ms": "Ubay bin Ka'b رضي الله عنه", "en": "Ubayy ibn Ka'b (may Allah be pleased with him)" },
+          "grading": { "ms": "Sahih (perlu pengesahan nombor hadis)", "en": "Sahih (hadith numbers to be verified)" },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "occ-eid-jumuah-ala",
+      "title": { "ms": "Al-A'la & Al-Ghashiyah dalam solat Jumaat dan Hari Raya", "en": "Al-A'la & Al-Ghashiyah in Friday and Eid prayers" },
+      "occasion": { "ms": "Solat Jumaat dan solat dua Hari Raya (Aidilfitri & Aidiladha)", "en": "Friday prayer (Jumu'ah) and the two Eid prayers" },
+      "pattern": "regular",
+      "surahs": ["al-ala", "al-ghashiyah"],
+      "establishes": {
+        "ms": "Riwayat sahih melaporkan bahawa Nabi ﷺ membaca Surah Al-A'la dan Surah Al-Ghashiyah dalam solat dua Hari Raya dan solat Jumaat. Kedua-dua surah mengingatkan tentang akhirat dan pilihan manusia.",
+        "en": "Authentic narrations report that the Prophet ﷺ recited Surah Al-A'la and Surah Al-Ghashiyah in the two Eid prayers and in Friday prayer. Both Surahs remind the congregation of the Hereafter and human accountability."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": { "ms": "Sahih Muslim", "en": "Sahih Muslim" },
+          "number": "878",
+          "narrator": { "ms": "An-Nu'man bin Basyir رضي الله عنهما", "en": "An-Nu'man ibn Bashir (may Allah be pleased with them)" },
+          "grading": { "ms": "Sahih", "en": "Sahih" },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "occ-jumuah-munafiqun",
+      "title": { "ms": "Al-Jumu'ah & Al-Munafiqun dalam solat Jumaat", "en": "Al-Jumu'ah & Al-Munafiqun in Friday prayer" },
+      "occasion": { "ms": "Solat Jumaat", "en": "Friday prayer (Jumu'ah)" },
+      "pattern": "regular",
+      "surahs": ["al-jumuah", "al-munafiqun"],
+      "establishes": {
+        "ms": "Walaupun tidak termasuk dalam Juz Amma, riwayat sahih dalam Sahih Muslim melaporkan bahawa Nabi ﷺ juga membaca Surah Al-Jumu'ah pada rakaat pertama dan Surah Al-Munafiqun pada rakaat kedua dalam solat Jumaat.",
+        "en": "Although not in Juz Amma, an authentic narration in Sahih Muslim reports that the Prophet ﷺ also recited Surah Al-Jumu'ah in the first rak'ah and Surah Al-Munafiqun in the second rak'ah of Friday prayer."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": { "ms": "Sahih Muslim", "en": "Sahih Muslim" },
+          "number": "877",
+          "narrator": { "ms": "Ibn Abbas رضي الله عنهما", "en": "Ibn 'Abbas (may Allah be pleased with them)" },
+          "grading": { "ms": "Sahih", "en": "Sahih" },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    },
+    {
+      "id": "occ-maghrib-mursalat",
+      "title": { "ms": "Al-Mursalat dalam solat Maghrib", "en": "Al-Mursalat in Maghrib prayer" },
+      "occasion": { "ms": "Solat Maghrib", "en": "Maghrib prayer" },
+      "pattern": "occasional",
+      "surahs": ["al-mursalat"],
+      "establishes": {
+        "ms": "Ummu Al-Fadl رضي الله عنها mendengar Nabi ﷺ membaca Surah Al-Mursalat dalam solat Maghrib. Ini menunjukkan bahawa baginda kadangkala membaca surah yang agak panjang dalam Maghrib, bukan hanya surah pendek sahaja.",
+        "en": "Umm Al-Fadl (may Allah be pleased with her) heard the Prophet ﷺ recite Surah Al-Mursalat in Maghrib prayer. This shows that he occasionally recited longer Surahs in Maghrib, not exclusively very short ones."
+      },
+      "references": [
+        {
+          "kind": "hadith",
+          "source": { "ms": "Sahih Al-Bukhari", "en": "Sahih Al-Bukhari" },
+          "number": "763",
+          "narrator": { "ms": "Ummu Al-Fadl bint Al-Harith رضي الله عنها", "en": "Umm Al-Fadl bint Al-Harith (may Allah be pleased with her)" },
+          "grading": { "ms": "Sahih", "en": "Sahih" },
+          "note": { "ms": "Juga diriwayatkan oleh Muslim (no. 462).", "en": "Also narrated by Muslim (no. 462)." },
+          "status": "pending"
+        }
+      ],
+      "verification_status": "pending"
+    }
+  ]
+}
