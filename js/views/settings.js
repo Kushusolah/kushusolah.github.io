@@ -1,6 +1,7 @@
 import { t } from '../i18n.js';
 import { esc, setTitle } from '../ui.js';
 import { getPrefs, setPref } from '../store.js';
+import { canPromptInstall, isIOS, isStandalone, promptInstall, onInstallChange } from '../pwa.js';
 
 function seg(name, options, current) {
   return `<div class="seg" role="group" data-pref="${name}">${options
@@ -38,6 +39,12 @@ export async function settingsView(el) {
     </div>
 
     <div class="field">
+      <span class="label">${esc(t('settings.install'))}</span>
+      <p class="muted small" id="install-status"></p>
+      <button type="button" class="btn" id="install-btn" hidden>${esc(t('settings.installBtn'))}</button>
+    </div>
+
+    <div class="field">
       <span class="label">${esc(t('settings.offline'))}</span>
       <p class="muted small" id="offline-status">${esc(t('settings.offlineChecking'))}</p>
       <button type="button" class="btn ghost" id="refresh-cache">${esc(t('settings.offlineRefresh'))}</button>
@@ -59,6 +66,30 @@ export async function settingsView(el) {
   });
 
   el.querySelector('#ar-size').addEventListener('input', (e) => setPref('arabicScale', Number(e.target.value)));
+
+  const installStatus = el.querySelector('#install-status');
+  const installBtn = el.querySelector('#install-btn');
+  const syncInstall = () => {
+    if (isStandalone()) {
+      installStatus.textContent = t('settings.installDone');
+      installBtn.hidden = true;
+    } else if (canPromptInstall()) {
+      installStatus.textContent = t('settings.installReady');
+      installBtn.hidden = false;
+    } else if (isIOS()) {
+      installStatus.textContent = t('settings.installIOS');
+      installBtn.hidden = true;
+    } else {
+      installStatus.textContent = t('settings.installManual');
+      installBtn.hidden = true;
+    }
+  };
+  syncInstall();
+  const offInstall = onInstallChange(() => {
+    if (!el.isConnected) { offInstall(); return; }
+    syncInstall();
+  });
+  installBtn.addEventListener('click', () => { promptInstall(); });
 
   const status = el.querySelector('#offline-status');
   const check = async () => {

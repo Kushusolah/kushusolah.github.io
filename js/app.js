@@ -2,6 +2,7 @@
 import { loadStrings, applyStaticStrings, t } from './i18n.js';
 import { getPrefs, setPref, onPrefChange } from './store.js';
 import { esc } from './ui.js';
+import { initPwa } from './pwa.js';
 
 import { homeView } from './views/home.js';
 import { solatView, variationsView } from './views/solat.js';
@@ -82,6 +83,7 @@ function applyTheme(theme) {
 }
 
 async function boot() {
+  initPwa();
   await loadStrings();
   applyStaticStrings();
   syncLangButtons();

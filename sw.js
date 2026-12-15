@@ -1,5 +1,5 @@
 // Kushū' Service Worker — offline-first caching for GitHub Pages.
-const CACHE = 'kushu-v2';
+const CACHE = 'kushu-v3';
 
 const PRECACHE = [
   './',
@@ -9,6 +9,7 @@ const PRECACHE = [
   './js/app.js',
   './js/content.js',
   './js/i18n.js',
+  './js/pwa.js',
   './js/store.js',
   './js/ui.js',
   './js/views/about.js',

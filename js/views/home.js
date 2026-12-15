@@ -2,6 +2,7 @@ import { t } from '../i18n.js';
 import { esc, setTitle } from '../ui.js';
 import { getProgress } from '../store.js';
 import { loadSequence } from '../content.js';
+import { canPromptInstall, promptInstall, onInstallChange } from '../pwa.js';
 
 export async function homeView(el) {
   setTitle('');
@@ -26,6 +27,10 @@ export async function homeView(el) {
       <span class="go">${esc(seen ? t('home.progress', { seen, total }) : t('home.start'))} →</span>
     </a>
 
+    <div id="home-install" class="btn-row" hidden>
+      <button type="button" class="btn ghost" id="home-install-btn">${esc(t('settings.installBtn'))}</button>
+    </div>
+
     ${last ? `<p><a class="btn ghost" href="${esc(last)}">${esc(t('home.continue'))}</a></p>` : ''}
 
     <ul class="link-list">
@@ -38,4 +43,14 @@ export async function homeView(el) {
 
     <p class="notice">${esc(t('home.notice'))}</p>
   `;
+
+  const wrap = el.querySelector('#home-install');
+  const btn = el.querySelector('#home-install-btn');
+  const syncInstall = () => { wrap.hidden = !canPromptInstall(); };
+  syncInstall();
+  const off = onInstallChange(() => {
+    if (!el.isConnected) { off(); return; }
+    syncInstall();
+  });
+  btn.addEventListener('click', () => { promptInstall(); });
 }
