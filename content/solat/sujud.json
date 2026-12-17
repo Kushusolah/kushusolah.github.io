@@ -36,6 +36,18 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir-Zikir Sujud",
+            "en": "Chapter on Remembrances of Sujud"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Al-Bukhari",

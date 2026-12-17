@@ -59,6 +59,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir Selepas Solat",
+            "en": "Chapter on Remembrances After Prayer"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 25: Zikir Selepas Salam daripada Solat",
+            "en": "Chapter 25: Remembrances After Salam from Prayer"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Muslim",
@@ -137,6 +161,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir Selepas Solat",
+            "en": "Chapter on Remembrances After Prayer"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 25: Zikir Selepas Salam daripada Solat",
+            "en": "Chapter 25: Remembrances After Salam from Prayer"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Al-Bukhari",
@@ -203,6 +251,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir Selepas Solat",
+            "en": "Chapter on Remembrances After Prayer"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 25: Zikir Selepas Salam daripada Solat",
+            "en": "Chapter 25: Remembrances After Salam from Prayer"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Muslim",
@@ -266,6 +338,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir Selepas Solat",
+            "en": "Chapter on Remembrances After Prayer"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 24: Doa Selepas Tasyahhud Akhir Sebelum Salam",
+            "en": "Chapter 24: Supplication After the Last Tashahhud and Before Salam"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sunan Abu Dawud",
@@ -277,12 +373,12 @@
             "en": "Mu'adh ibn Jabal (may Allah be pleased with him)"
           },
           "grading": {
-            "ms": "Sahih (perlu disahkan)",
-            "en": "Sahih (to be confirmed)"
+            "ms": "Sahih (Al-Albani & Syu'aib Al-Arna'ut)",
+            "en": "Sahih (Al-Albani & Shu'ayb Al-Arna'ut)"
           },
           "note": {
-            "ms": "Juga diriwayatkan oleh An-Nasa'i. Nombor dan penggredan perlu disahkan.",
-            "en": "Also narrated by An-Nasa'i. Numbers and grading need confirmation."
+            "ms": "Juga diriwayatkan oleh An-Nasa'i (no. 1303). Kitab Al-Adhkar meletakkannya dalam zikir selepas solat, manakala Hisnul Muslim meletakkannya sebelum salam.",
+            "en": "Also narrated by An-Nasa'i (no. 1303). Kitab Al-Adhkar places it among remembrances after prayer, while Hisnul Muslim places it before the Salam."
           },
           "status": "pending"
         }

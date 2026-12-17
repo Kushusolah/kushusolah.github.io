@@ -80,6 +80,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Selawat ke atas Nabi ﷺ Selepas Tasyahhud",
+            "en": "Chapter on Prayers Upon the Prophet ﷺ After the Tashahhud"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 23: Selawat ke atas Nabi ﷺ Selepas Tasyahhud",
+            "en": "Chapter 23: Prayers Upon the Prophet ﷺ After the Tashahhud"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Al-Bukhari",
@@ -156,6 +180,30 @@
         "en": "This authentic variation explicitly mentions the wives of the Prophet ﷺ (the Mothers of the Believers) and his descendants."
       },
       "references": [
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Selawat ke atas Nabi ﷺ Selepas Tasyahhud",
+            "en": "Chapter on Prayers Upon the Prophet ﷺ After the Tashahhud"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 23: Selawat ke atas Nabi ﷺ Selepas Tasyahhud",
+            "en": "Chapter 23: Prayers Upon the Prophet ﷺ After the Tashahhud"
+          },
+          "status": "pending"
+        },
         {
           "kind": "hadith",
           "source": {

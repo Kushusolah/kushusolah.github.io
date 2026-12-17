@@ -95,6 +95,18 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Tasyahhud (pilihan Imam Asy-Syafi'i)",
+            "en": "Chapter on Tashahhud (preferred by Imam Ash-Shafi'i)"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Muslim",
@@ -177,6 +189,30 @@
         "en": "This wording is narrated in both Sahih Al-Bukhari and Sahih Muslim from 'Abdullah ibn Mas'ud (may Allah be pleased with him). The Prophet ﷺ said that when you say \"As-salamu 'alaina wa 'ala 'ibadillahis-salihin\", it reaches every righteous servant of Allah in the heavens and on the earth."
       },
       "references": [
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Tasyahhud",
+            "en": "Chapter on Tashahhud"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 22: Tasyahhud",
+            "en": "Chapter 22: The Tashahhud"
+          },
+          "status": "pending"
+        },
         {
           "kind": "hadith",
           "source": {

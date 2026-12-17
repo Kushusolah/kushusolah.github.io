@@ -40,6 +40,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Bacaan Duduk Antara Dua Sujud",
+            "en": "Chapter on What to Say Between the Two Prostrations"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 20: Doa Duduk Antara Dua Sujud",
+            "en": "Chapter 20: Supplication Between the Two Prostrations"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sunan Abu Dawud",
@@ -51,12 +75,12 @@
             "en": "Hudhaifah ibn Al-Yaman (may Allah be pleased with him)"
           },
           "grading": {
-            "ms": "Sahih (perlu disahkan)",
-            "en": "Sahih (to be confirmed)"
+            "ms": "Sahih (Al-Albani)",
+            "en": "Sahih (Al-Albani)"
           },
           "note": {
-            "ms": "Juga diriwayatkan oleh An-Nasa'i dan Ibn Majah. Nombor dan penggredan perlu disahkan.",
-            "en": "Also narrated by An-Nasa'i and Ibn Majah. Numbers and grading need confirmation."
+            "ms": "Juga diriwayatkan oleh An-Nasa'i (no. 1145) dan Ibn Majah (no. 897).",
+            "en": "Also narrated by An-Nasa'i (no. 1145) and Ibn Majah (no. 897)."
           },
           "status": "pending"
         }
@@ -122,22 +146,47 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 20: Doa Duduk Antara Dua Sujud",
+            "en": "Chapter 20: Supplication Between the Two Prostrations"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Bacaan Duduk Antara Dua Sujud (memuatkan riwayat Abu Dawud, At-Tirmizi dan Ibn Majah)",
+            "en": "Chapter on What to Say Between the Two Prostrations (citing Abu Dawud, At-Tirmidhi and Ibn Majah)"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
-            "ms": "Sunan Abu Dawud / Jami' At-Tirmizi / Sunan Ibn Majah",
-            "en": "Sunan Abu Dawud / Jami' At-Tirmidhi / Sunan Ibn Majah"
+            "ms": "Sunan Abu Dawud",
+            "en": "Sunan Abu Dawud"
           },
+          "number": "850",
           "narrator": {
             "ms": "Ibn Abbas رضي الله عنهما",
             "en": "Ibn 'Abbas (may Allah be pleased with them)"
           },
           "grading": {
-            "ms": "Hasan (perlu disahkan mengikut setiap riwayat)",
-            "en": "Hasan (to be confirmed per narration)"
+            "ms": "Hasan / Sahih (Al-Albani & Syu'aib Al-Arna'ut)",
+            "en": "Hasan / Sahih (Al-Albani & Shu'ayb Al-Arna'ut)"
           },
           "note": {
-            "ms": "Setiap kitab Sunan meriwayatkan susunan yang sedikit berbeza. Nombor hadis dan lafaz tepat setiap riwayat perlu disahkan.",
-            "en": "Each Sunan collection narrates a slightly different wording. Exact numbers and wordings per narration need verification."
+            "ms": "Juga diriwayatkan oleh At-Tirmizi (no. 284) dan Ibn Majah (no. 898). Lafaz 7 permintaan di atas ialah susunan tepat dalam Hisnul Muslim (Bab 20) yang menghimpunkan riwayat-riwayat Sunan daripada Ibn Abbas رضي الله عنهما; setiap kitab Sunan meriwayatkan 5–6 permintaan dengan susunan yang sedikit berbeza.",
+            "en": "Also narrated by At-Tirmidhi (no. 284) and Ibn Majah (no. 898). The 7-request wording above is the exact wording compiled in Hisnul Muslim (Chapter 20) from the Sunan narrations of Ibn 'Abbas (may Allah be pleased with them); each Sunan collection narrates 5–6 requests in slightly varying order."
           },
           "status": "pending"
         }

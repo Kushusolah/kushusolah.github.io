@@ -45,6 +45,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir Bangkit daripada Rukuk dan Iktidal",
+            "en": "Chapter on Remembrances Upon Rising from Ruku' and Iktidal"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 18: Doa Bangkit daripada Rukuk",
+            "en": "Chapter 18: Supplication Upon Rising from Bowing"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Al-Bukhari",
@@ -113,6 +137,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir Bangkit daripada Rukuk dan Iktidal",
+            "en": "Chapter on Remembrances Upon Rising from Ruku' and Iktidal"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 18: Doa Bangkit daripada Rukuk",
+            "en": "Chapter 18: Supplication Upon Rising from Bowing"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Al-Bukhari",
@@ -143,25 +191,25 @@
         "en": "Mil'as-samawat"
       },
       "practice": "sunnah_haiah",
-      "arabic": "رَبَّنَا لَكَ الْحَمْدُ، مِلْءُ السَّمَاوَاتِ وَمِلْءُ الْأَرْضِ، وَمِلْءُ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
+      "arabic": "اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ، مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
       "words": [
         {
-          "ar": "رَبَّنَا لَكَ الْحَمْدُ",
-          "ms": "Wahai Tuhan kami, bagi-Mu segala pujian",
-          "en": "Our Lord, to You belongs all praise"
+          "ar": "اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ",
+          "ms": "Ya Allah, Tuhan kami, bagi-Mu segala pujian",
+          "en": "O Allah, our Lord, to You belongs all praise"
         },
         {
-          "ar": "مِلْءُ السَّمَاوَاتِ",
+          "ar": "مِلْءَ السَّمَاوَاتِ",
           "ms": "sepenuh langit",
           "en": "filling the heavens"
         },
         {
-          "ar": "وَمِلْءُ الْأَرْضِ",
+          "ar": "وَمِلْءَ الْأَرْضِ",
           "ms": "dan sepenuh bumi",
           "en": "and filling the earth"
         },
         {
-          "ar": "وَمِلْءُ مَا شِئْتَ",
+          "ar": "وَمِلْءَ مَا شِئْتَ",
           "ms": "dan sepenuh apa yang Engkau kehendaki",
           "en": "and filling whatever else You will"
         },
@@ -172,14 +220,38 @@
         }
       ],
       "translation": {
-        "ms": "Wahai Tuhan kami, bagi-Mu segala pujian sepenuh langit, sepenuh bumi, dan sepenuh apa sahaja yang Engkau kehendaki selepas itu.",
-        "en": "Our Lord, to You belongs all praise, filling the heavens, filling the earth, and filling whatever else You will beyond that."
+        "ms": "Ya Allah, Tuhan kami, bagi-Mu segala pujian sepenuh langit, sepenuh bumi, dan sepenuh apa sahaja yang Engkau kehendaki selepas itu.",
+        "en": "O Allah, our Lord, to You belongs all praise, filling the heavens, filling the earth, and filling whatever else You will beyond that."
       },
       "explanation": {
         "ms": "Lafaz ini menggambarkan betapa luasnya pujian yang layak bagi Allah — tidak terbatas pada ucapan lisan kita yang sedikit, bahkan memenuhi seluruh langit, bumi dan alam yang hanya Allah ketahui.",
         "en": "This wording expresses how vast the praise due to Allah is — not limited to our few words, but filling the heavens, the earth, and all creation beyond them that only Allah knows."
       },
       "references": [
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir Bangkit daripada Rukuk dan Iktidal",
+            "en": "Chapter on Remembrances Upon Rising from Ruku' and Iktidal"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 18: Doa Bangkit daripada Rukuk",
+            "en": "Chapter 18: Supplication Upon Rising from Bowing"
+          },
+          "status": "pending"
+        },
         {
           "kind": "hadith",
           "source": {

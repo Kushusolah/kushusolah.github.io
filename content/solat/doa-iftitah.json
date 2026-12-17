@@ -65,6 +65,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Doa Istiftah",
+            "en": "Chapter on the Opening Supplication (Du'a al-Istiftah)"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 16: Doa Istiftah",
+            "en": "Chapter 16: Opening Supplication (Du'a al-Istiftah)"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Muslim",
@@ -177,6 +201,30 @@
         "en": "This supplication contains wording close to the Quranic verses about Prophet Ibrahim, peace be upon him (Al-An'am 6:79), and the command to Prophet Muhammad ﷺ (Al-An'am 6:162–163). It is a pledge that one's whole life — not only the prayer — is surrendered to Allah.\n\nShown here is the opening portion of the narration. The full narration in Sahih Muslim is longer and continues with further supplications."
       },
       "references": [
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Doa Istiftah",
+            "en": "Chapter on the Opening Supplication (Du'a al-Istiftah)"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 16: Doa Istiftah",
+            "en": "Chapter 16: Opening Supplication (Du'a al-Istiftah)"
+          },
+          "status": "pending"
+        },
         {
           "kind": "hadith",
           "source": {
@@ -305,6 +353,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Doa Istiftah",
+            "en": "Chapter on the Opening Supplication (Du'a al-Istiftah)"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 16: Doa Istiftah",
+            "en": "Chapter 16: Opening Supplication (Du'a al-Istiftah)"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Al-Bukhari",
@@ -381,6 +453,30 @@
         "en": "This short opening supplication praises and glorifies Allah and affirms His Oneness. It is also reported that 'Umar ibn Al-Khattab (may Allah be pleased with him) once recited it aloud to teach the people."
       },
       "references": [
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Doa Istiftah",
+            "en": "Chapter on the Opening Supplication (Du'a al-Istiftah)"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 16: Doa Istiftah",
+            "en": "Chapter 16: Opening Supplication (Du'a al-Istiftah)"
+          },
+          "status": "pending"
+        },
         {
           "kind": "hadith",
           "source": {

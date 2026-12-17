@@ -49,6 +49,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir-Zikir Rukuk",
+            "en": "Chapter on Remembrances of Ruku'"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 17: Doa Rukuk",
+            "en": "Chapter 17: Supplication While Bowing (Ruku')"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Muslim",
@@ -116,6 +140,30 @@
         "en": "'A'ishah (may Allah be pleased with her) reported that the Prophet ﷺ frequently said this in his Ruku' and Sujud, acting upon the Quranic command in Surah An-Nasr (110:3): \"Exalt Him with praise of your Lord and ask forgiveness of Him.\""
       },
       "references": [
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir-Zikir Rukuk",
+            "en": "Chapter on Remembrances of Ruku'"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 17: Doa Rukuk",
+            "en": "Chapter 17: Supplication While Bowing (Ruku')"
+          },
+          "status": "pending"
+        },
         {
           "kind": "hadith",
           "source": {
@@ -188,6 +236,30 @@
         "en": "This remembrance is also narrated to have been recited by the Prophet ﷺ in both Ruku' and Sujud. \"Ar-Ruh\" (the Spirit) is understood by many scholars to refer to Angel Jibril (peace be upon him), mentioned specifically in honour of his rank."
       },
       "references": [
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Zikir-Zikir Rukuk",
+            "en": "Chapter on Remembrances of Ruku'"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 17: Doa Rukuk",
+            "en": "Chapter 17: Supplication While Bowing (Ruku')"
+          },
+          "status": "pending"
+        },
         {
           "kind": "hadith",
           "source": {

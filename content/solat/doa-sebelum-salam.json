@@ -55,6 +55,30 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Doa Selepas Tasyahhud Akhir",
+            "en": "Chapter on Supplication After the Final Tashahhud"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 24: Doa Selepas Tasyahhud Akhir Sebelum Salam",
+            "en": "Chapter 24: Supplication After the Last Tashahhud and Before Salam"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sahih Muslim",
@@ -132,6 +156,30 @@
         "en": "Abu Bakr As-Siddiq (may Allah be pleased with him) asked the Prophet ﷺ to teach him a supplication to recite in his prayer, and he taught him this. If the greatest of Companions was taught to confess his shortcomings before Allah, how much more do we need it."
       },
       "references": [
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Doa Selepas Tasyahhud Akhir",
+            "en": "Chapter on Supplication After the Final Tashahhud"
+          },
+          "status": "pending"
+        },
+        {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Hisnul Muslim (Sa'id bin Ali Al-Qahtani)",
+            "en": "Hisnul Muslim (Sa'id ibn 'Ali Al-Qahtani)"
+          },
+          "chapter": {
+            "ms": "Bab 24: Doa Selepas Tasyahhud Akhir Sebelum Salam",
+            "en": "Chapter 24: Supplication After the Last Tashahhud and Before Salam"
+          },
+          "status": "pending"
+        },
         {
           "kind": "hadith",
           "source": {

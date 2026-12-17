@@ -55,6 +55,18 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Ta'awwudh Selepas Doa Istiftah (lafaz terpilih / al-mukhtar)",
+            "en": "Chapter on Ta'awwudh After the Opening Supplication (preferred wording)"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "quran",
           "surah": 16,
           "ayah": "98",
@@ -131,22 +143,35 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Bab Ta'awwudh Selepas Doa Istiftah",
+            "en": "Chapter on Ta'awwudh After the Opening Supplication"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sunan Abu Dawud",
             "en": "Sunan Abu Dawud"
           },
+          "number": "775",
           "narrator": {
             "ms": "Abu Sa'id Al-Khudri رضي الله عنه",
             "en": "Abu Sa'id Al-Khudri (may Allah be pleased with him)"
           },
           "grading": {
-            "ms": "Perlu semakan penggredan",
-            "en": "Grading needs verification"
+            "ms": "Hasan (Ibn Hajar) / Sahih (Al-Albani); sebahagian ulama membincangkan sanadnya",
+            "en": "Hasan (Ibn Hajar) / Sahih (Al-Albani); some earlier scholars discussed its chain"
           },
           "note": {
-            "ms": "Juga diriwayatkan oleh At-Tirmizi dan Ibn Majah. Sebahagian ulama hadis membincangkan kesahihan sanadnya; rujuk Al-Adhkar dan semakan muhaqqiq.",
-            "en": "Also narrated by At-Tirmidhi and Ibn Majah. Some hadith scholars discussed its chain; check Al-Adhkar and scholarly verification."
+            "ms": "Juga diriwayatkan oleh At-Tirmizi (no. 242). Imam An-Nawawi menyebut lafaz ini dalam Kitab Al-Adhkar di samping lafaz pendek sebagai lafaz terpilih.",
+            "en": "Also narrated by At-Tirmidhi (no. 242). Imam An-Nawawi records this wording in Kitab Al-Adhkar alongside the shorter preferred wording."
           },
           "status": "pending"
         }

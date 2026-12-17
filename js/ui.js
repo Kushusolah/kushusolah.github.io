@@ -56,6 +56,9 @@ export function reference(ref) {
   const parts = [];
   if (ref.kind === 'quran') {
     parts.push(`<span class="src">${esc(t('ref.quran'))} — ${esc(L(ref.source))} (${esc(ref.surah)}:${esc(ref.ayah)})</span>`);
+  } else if (ref.kind === 'adhkar') {
+    const ch = ref.chapter ? ` — ${esc(L(ref.chapter))}` : '';
+    parts.push(`<span class="src">${esc(L(ref.source))}</span>${ch}`);
   } else {
     const num = ref.number ? `${t('ref.no')} ${ref.number}` : t('ref.numberPending');
     parts.push(`<span class="src">${esc(L(ref.source))}</span>, ${esc(num)}`);

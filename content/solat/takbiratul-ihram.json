@@ -35,6 +35,18 @@
       },
       "references": [
         {
+          "kind": "adhkar",
+          "source": {
+            "ms": "Kitab Al-Adhkar (Imam An-Nawawi)",
+            "en": "Kitab Al-Adhkar (Imam An-Nawawi)"
+          },
+          "chapter": {
+            "ms": "Kitab Zikir-Zikir Solat — Bab Takbiratul Ihram",
+            "en": "Book of Remembrances in Prayer — Chapter on Takbiratul Ihram"
+          },
+          "status": "pending"
+        },
+        {
           "kind": "hadith",
           "source": {
             "ms": "Sunan Abu Dawud",
@@ -51,12 +63,12 @@
             "en": "'Ali ibn Abi Talib (may Allah be pleased with him)"
           },
           "grading": {
-            "ms": "Hasan sahih (perlu disahkan)",
-            "en": "Hasan sahih (to be confirmed)"
+            "ms": "Hasan sahih (At-Tirmizi); Sahih (Al-Albani)",
+            "en": "Hasan sahih (At-Tirmidhi); Sahih (Al-Albani)"
           },
           "note": {
-            "ms": "Juga diriwayatkan oleh At-Tirmizi (no. 3) dan Ibn Majah. Penggredan dan nombor perlu disahkan.",
-            "en": "Also narrated by At-Tirmidhi (no. 3) and Ibn Majah. Grading and numbers need confirmation."
+            "ms": "Juga diriwayatkan oleh At-Tirmizi (no. 3) dan Ibn Majah (no. 275).",
+            "en": "Also narrated by At-Tirmidhi (no. 3) and Ibn Majah (no. 275)."
           },
           "status": "pending"
         }
