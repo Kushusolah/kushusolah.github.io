@@ -3,7 +3,12 @@
 
 const cache = new Map();
 
+const SAFE_JSON_PATH_RE = /^[a-z0-9/_-]+\.json$/i;
+
 export async function loadJSON(path) {
+  if (typeof path !== 'string' || !SAFE_JSON_PATH_RE.test(path) || path.includes('..') || path.startsWith('/')) {
+    throw new Error('Invalid content path');
+  }
   if (cache.has(path)) return cache.get(path);
   const p = fetch(`content/${path}`)
     .then((r) => {

@@ -11,13 +11,18 @@ export function esc(value) {
     .replace(/'/g, '&#39;');
 }
 
+// Allow only internal hash routes (blocks javascript:, data:, external URLs).
+export function safeRoute(route, fallback = '#/') {
+  return typeof route === 'string' && /^#\/[\w/-]*$/.test(route) ? route : fallback;
+}
+
 // Arabic text is always rendered with lang="ar" dir="rtl" and never translated.
 export function arabic(text, cls = 'arabic') {
-  return `<p class="${cls}" lang="ar" dir="rtl">${esc(text)}</p>`;
+  return `<p class="${esc(cls)}" lang="ar" dir="rtl">${esc(text)}</p>`;
 }
 
 export function arInline(text, cls = 'ar-inline') {
-  return `<span class="${cls}" lang="ar" dir="rtl">${esc(text)}</span>`;
+  return `<span class="${esc(cls)}" lang="ar" dir="rtl">${esc(text)}</span>`;
 }
 
 export function statusBadge(status) {
@@ -39,9 +44,9 @@ export function words(list) {
 // Main translation, optionally with the other language underneath.
 export function translation(obj, cls = 'meaning') {
   const prefs = getPrefs();
-  let out = `<p class="${cls}" lang="${lang()}">${esc(L(obj))}</p>`;
-  if (prefs.showBothLangs && obj && obj[otherLang()]) {
-    out += `<p class="tr-alt muted" lang="${otherLang()}">${esc(obj[otherLang()])}</p>`;
+  let out = `<p class="${esc(cls)}" lang="${esc(lang())}">${esc(L(obj))}</p>`;
+  if (prefs.showBothLangs && obj && Object.hasOwn(obj, otherLang()) && obj[otherLang()]) {
+    out += `<p class="tr-alt muted" lang="${esc(otherLang())}">${esc(obj[otherLang()])}</p>`;
   }
   return out;
 }

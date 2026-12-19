@@ -1,11 +1,12 @@
 // Kushū' Service Worker — offline-first caching for GitHub Pages.
-const CACHE = 'kushu-v3';
+const CACHE = 'kushu-v4';
 
 const PRECACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/styles.css',
+  './js/boot.js',
   './js/app.js',
   './js/content.js',
   './js/i18n.js',
@@ -83,6 +84,7 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('message', (event) => {
+  if (!event.source) return;
   if (event.data && event.data.type === 'refresh-cache') {
     event.waitUntil(precacheAll());
   }
@@ -97,13 +99,24 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     caches.match(event.request).then((cached) => {
       const network = fetch(event.request).then((res) => {
-        if (res && res.ok) {
+        if (res && res.status === 200 && res.type === 'basic') {
           const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(event.request, copy));
+          caches.open(CACHE).then((c) => c.put(event.request, copy)).catch(() => {});
         }
         return res;
-      }).catch(() => cached);
-      return cached || network;
+      }).catch(async () => {
+        if (cached) return cached;
+        if (event.request.mode === 'navigate') {
+          return (await caches.match('./index.html')) || (await caches.match('./')) || new Response('Offline', { status: 503, statusText: 'Offline' });
+        }
+        return new Response('Offline', { status: 503, statusText: 'Offline' });
+      });
+
+      if (cached) {
+        event.waitUntil(network);
+        return cached;
+      }
+      return network;
     })
   );
 });

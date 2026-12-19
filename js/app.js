@@ -32,7 +32,11 @@ const app = document.getElementById('app');
 let renderToken = 0;
 
 function currentPath() {
-  return decodeURIComponent(location.hash.replace(/^#\/?/, '')).replace(/\/+$/, '');
+  try {
+    return decodeURIComponent(location.hash.replace(/^#\/?/, '')).replace(/\/+$/, '');
+  } catch {
+    return '__invalid__';
+  }
 }
 
 async function render({ focus = true } = {}) {
@@ -91,7 +95,9 @@ async function boot() {
 
   document.querySelector('.lang-switch').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-lang]');
-    if (b && b.dataset.lang !== getPrefs().lang) setPref('lang', b.dataset.lang);
+    if (b && (b.dataset.lang === 'ms' || b.dataset.lang === 'en') && b.dataset.lang !== getPrefs().lang) {
+      setPref('lang', b.dataset.lang);
+    }
   });
 
   onPrefChange((name, value) => {

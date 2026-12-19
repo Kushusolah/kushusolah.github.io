@@ -1,6 +1,6 @@
 import { t, L } from '../i18n.js';
 import {
-  esc, setTitle, tag, statusBadge, arabic, words, translation, paragraphs,
+  esc, safeRoute, setTitle, tag, statusBadge, arabic, words, translation, paragraphs,
   references, details, reflectionBlock,
 } from '../ui.js';
 import { markVisited } from '../store.js';
@@ -47,7 +47,7 @@ export async function stageView(el, slug) {
   let current = Math.min(selectedVariant.get(slug) || 0, Math.max(recs.length - 1, 0));
 
   const variantTabs = recs.length > 1 ? `
-    <p class="small muted" style="margin:1.25rem 0 0">${esc(t('stage.variationsHint', { n: recs.length }))}</p>
+    <p class="small muted variants-hint">${esc(t('stage.variationsHint', { n: recs.length }))}</p>
     <div class="variants" role="tablist" aria-label="${esc(t('stage.variations'))}">
       ${recs.map((r, i) => `<button type="button" role="tab" id="tab-${i}" aria-controls="rec-panel" aria-selected="${i === current}" tabindex="${i === current ? 0 : -1}" data-i="${i}">${esc(L(r.short || r.label))}</button>`).join('')}
     </div>` : '';
@@ -68,7 +68,7 @@ export async function stageView(el, slug) {
 
     ${variantTabs}
     <div id="rec-panel" role="${recs.length > 1 ? 'tabpanel' : 'region'}" aria-live="polite">
-      ${recs.length ? recitationCard(recs[current], slug) : ''}
+      ${recs.length ? recitationCard(recs[current]) : ''}
     </div>
 
     ${data && data.ayahs ? `
@@ -86,7 +86,7 @@ export async function stageView(el, slug) {
     ${data && data.notes ? `<div class="notice">${paragraphs(data.notes)}</div>` : ''}
 
     ${data && data.see_also ? `<h2 class="section-title">${esc(t('stage.seeAlso'))}</h2>
-      <ul class="link-list">${data.see_also.map((s) => `<li><a href="${esc(s.route)}"><span class="t">${esc(L(s.label))}</span><span class="meta">→</span></a></li>`).join('')}</ul>` : ''}
+      <ul class="link-list">${data.see_also.map((s) => `<li><a href="${esc(safeRoute(s.route))}"><span class="t">${esc(L(s.label))}</span><span class="meta">→</span></a></li>`).join('')}</ul>` : ''}
 
     <nav class="pager" aria-label="${esc(t('stage.pager'))}">
       ${prev ? `<a class="prev" href="#/solat/${esc(prev.slug)}"><small>← ${esc(t('stage.prev'))}</small><span>${esc(L(prev.title))}</span></a>` : '<span></span>'}
@@ -106,7 +106,7 @@ export async function stageView(el, slug) {
         if (j === i && focus) b.focus();
       });
       panel.setAttribute('aria-labelledby', `tab-${i}`);
-      panel.innerHTML = recitationCard(recs[i], slug);
+      panel.innerHTML = recitationCard(recs[i]);
     };
     panel.setAttribute('aria-labelledby', `tab-${current}`);
     tablist.addEventListener('click', (e) => {

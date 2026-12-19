@@ -30,7 +30,7 @@ export async function surahView(el, slug) {
     <p class="crumb"><a href="#/juz-amma">← ${esc(t('juz.title'))}</a></p>
     <header class="stage-head">
       <p class="eyebrow">${esc(t('surah.eyebrow', { n: s.number, ayahs: s.ayahs.length }))}</p>
-      <h1>${esc(L(s.name))} <span lang="ar" dir="rtl" style="font-family:var(--font-ar);font-weight:400">${esc(s.name_ar)}</span></h1>
+      <h1>${esc(L(s.name))} <span class="surah-ar-head" lang="ar" dir="rtl">${esc(s.name_ar)}</span></h1>
       <p class="muted">${esc(L(s.meaning))}</p>
       <div class="tags">${statusBadge(s.verification_status)}</div>
     </header>

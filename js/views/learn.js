@@ -1,5 +1,5 @@
 import { t, L } from '../i18n.js';
-import { esc, setTitle, arabic, words, shuffle } from '../ui.js';
+import { esc, safeRoute, setTitle, arabic, words, shuffle } from '../ui.js';
 import { getProgress, recordAnswer, resetProgress } from '../store.js';
 import { loadAll } from '../content.js';
 
@@ -50,15 +50,18 @@ export async function learnView(el) {
 
     <h2>${esc(t('learn.progress'))}</h2>
     <div class="stats">
-      <div class="stat"><b>${stagesSeen}/${stagesTotal}</b><span>${esc(t('learn.stagesSeen'))}</span><div class="bar"><i style="width:${pct(stagesSeen, stagesTotal)}%"></i></div></div>
-      <div class="stat"><b>${surahSeen}/${surahTotal}</b><span>${esc(t('learn.surahsSeen'))}</span><div class="bar"><i style="width:${pct(surahSeen, surahTotal)}%"></i></div></div>
-      <div class="stat"><b>${p.quiz.answered}</b><span>${esc(t('learn.answered'))}</span></div>
-      <div class="stat"><b>${acc}%</b><span>${esc(t('learn.accuracy'))}</span></div>
-      <div class="stat"><b>${p.quiz.days[todayKey] || 0}</b><span>${esc(t('learn.today'))}</span></div>
+      <div class="stat"><b>${esc(stagesSeen)}/${esc(stagesTotal)}</b><span>${esc(t('learn.stagesSeen'))}</span><div class="bar"><i data-pct="${esc(pct(stagesSeen, stagesTotal))}"></i></div></div>
+      <div class="stat"><b>${esc(surahSeen)}/${esc(surahTotal)}</b><span>${esc(t('learn.surahsSeen'))}</span><div class="bar"><i data-pct="${esc(pct(surahSeen, surahTotal))}"></i></div></div>
+      <div class="stat"><b>${esc(p.quiz.answered)}</b><span>${esc(t('learn.answered'))}</span></div>
+      <div class="stat"><b>${esc(acc)}%</b><span>${esc(t('learn.accuracy'))}</span></div>
+      <div class="stat"><b>${esc(p.quiz.days[todayKey] || 0)}</b><span>${esc(t('learn.today'))}</span></div>
     </div>
     <p class="muted small">${esc(t('learn.privacy'))}</p>
     <p><button type="button" class="btn ghost" id="reset">${esc(t('learn.reset'))}</button></p>
   `;
+  el.querySelectorAll('.bar > i[data-pct]').forEach((bar) => {
+    bar.style.width = `${Number(bar.dataset.pct) || 0}%`;
+  });
   el.querySelector('#reset').addEventListener('click', () => {
     if (confirm(t('learn.resetConfirm'))) { resetProgress(); learnView(el); }
   });
@@ -71,6 +74,10 @@ export async function quizView(el) {
   let count = 0;
 
   const ask = () => {
+    if (!items.length) {
+      el.innerHTML = `<p class="crumb"><a href="#/learn">← ${esc(t('learn.title'))}</a></p><p class="notice">${esc(t('error.load'))}</p>`;
+      return;
+    }
     const q = items[Math.floor(Math.random() * items.length)];
     const correct = L(q.translation);
     const seen = new Set([correct]);
@@ -115,7 +122,7 @@ export async function quizView(el) {
           <p class="verdict">${esc(ok ? t('learn.correct') : t('learn.incorrect'))}</p>
           <p>${esc(t('learn.explain'))}</p>
           ${words(q.words)}
-          <p class="small" style="margin-top:.75rem">${esc(t('learn.from'))}: <a href="${esc(q.route)}">${esc(L(q.source))}</a></p>
+          <p class="small feedback-src">${esc(t('learn.from'))}: <a href="${esc(safeRoute(q.route))}">${esc(L(q.source))}</a></p>
         </div>
         <div class="btn-row"><button type="button" class="btn" id="next">${esc(t('learn.nextQ'))}</button></div>`;
       el.querySelector('#next').addEventListener('click', ask);
@@ -155,8 +162,8 @@ export async function matchView(el) {
       <h1>${esc(t('learn.match'))}</h1>
       <p class="muted">${esc(t('learn.matchHelp'))}</p>
       <div class="match">
-        <div style="display:grid;gap:.5rem">${left.map((x) => `<button type="button" class="ar" lang="ar" dir="rtl" data-side="l" data-i="${x.i}" aria-pressed="false">${esc(x.text)}</button>`).join('')}</div>
-        <div style="display:grid;gap:.5rem">${right.map((x) => `<button type="button" data-side="r" data-i="${x.i}" aria-pressed="false">${esc(x.text)}</button>`).join('')}</div>
+        <div class="match-col">${left.map((x) => `<button type="button" class="ar" lang="ar" dir="rtl" data-side="l" data-i="${esc(x.i)}" aria-pressed="false">${esc(x.text)}</button>`).join('')}</div>
+        <div class="match-col">${right.map((x) => `<button type="button" data-side="r" data-i="${esc(x.i)}" aria-pressed="false">${esc(x.text)}</button>`).join('')}</div>
       </div>
       <p id="mfb" aria-live="polite" class="muted"></p>
       <div class="btn-row"><button type="button" class="btn ghost" id="again">${esc(t('learn.newRound'))}</button></div>`;

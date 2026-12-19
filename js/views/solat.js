@@ -17,7 +17,7 @@ export async function solatView(el) {
       ${seq.stages.map((s) => `
         <li class="${prog.stages[s.slug] ? 'done' : ''}">
           <a href="#/solat/${esc(s.slug)}">
-            <span class="num" aria-hidden="true">${s.order}</span>
+            <span class="num" aria-hidden="true">${esc(s.order)}</span>
             <span>
               <span class="t">${esc(L(s.title))}</span>
               <span class="tags">${(s.classification || []).map((c) => tag(c.key)).join('')}</span>

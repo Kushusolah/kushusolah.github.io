@@ -4,7 +4,7 @@ import { getPrefs, setPref } from '../store.js';
 import { canPromptInstall, isIOS, isStandalone, promptInstall, onInstallChange } from '../pwa.js';
 
 function seg(name, options, current) {
-  return `<div class="seg" role="group" data-pref="${name}">${options
+  return `<div class="seg" role="group" data-pref="${esc(name)}">${options
     .map(([v, label]) => `<button type="button" data-v="${esc(v)}" aria-pressed="${String(v) === String(current)}">${esc(label)}</button>`)
     .join('')}</div>`;
 }
@@ -23,7 +23,7 @@ export async function settingsView(el) {
 
     <div class="field">
       <label for="ar-size">${esc(t('settings.arabicSize'))}</label>
-      <input id="ar-size" type="range" min="0.8" max="1.8" step="0.1" value="${p.arabicScale}">
+      <input id="ar-size" type="range" min="0.8" max="1.8" step="0.1" value="${esc(p.arabicScale)}">
       <p class="preview-ar" lang="ar" dir="rtl">سُبْحَانَ رَبِّيَ الْعَظِيمِ</p>
     </div>
 
@@ -50,7 +50,7 @@ export async function settingsView(el) {
       <button type="button" class="btn ghost" id="refresh-cache">${esc(t('settings.offlineRefresh'))}</button>
     </div>
 
-    <p style="margin-top:1.5rem"><a href="#/about">${esc(t('home.about'))} →</a></p>
+    <p class="settings-about"><a href="#/about">${esc(t('home.about'))} →</a></p>
   `;
 
   el.querySelectorAll('.seg').forEach((g) => {
@@ -108,6 +108,8 @@ export async function settingsView(el) {
       reg.active.postMessage({ type: 'refresh-cache' });
       status.textContent = t('settings.offlineRefreshing');
       setTimeout(() => check(), 2500);
+    } else {
+      status.textContent = t('settings.offlineNotYet');
     }
   });
 }

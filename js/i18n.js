@@ -17,15 +17,19 @@ export function lang() { return getPrefs().lang === 'en' ? 'en' : 'ms'; }
 export function otherLang() { return lang() === 'en' ? 'ms' : 'en'; }
 
 function lookup(dict, key) {
-  return key.split('.').reduce((o, k) => (o && o[k] !== undefined ? o[k] : undefined), dict);
+  if (!dict || typeof key !== 'string') return undefined;
+  return key.split('.').reduce(
+    (o, k) => (o && typeof o === 'object' && Object.hasOwn(o, k) ? o[k] : undefined),
+    dict
+  );
 }
 
 // t('nav.home') -> string in the current language, with {name} interpolation.
 export function t(key, vars) {
   let s = lookup(dicts[lang()], key);
-  if (s === undefined) s = lookup(dicts.ms, key);
-  if (s === undefined) return key;
-  if (vars) s = s.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? ''));
+  if (typeof s !== 'string') s = lookup(dicts.ms, key);
+  if (typeof s !== 'string') return String(key ?? '');
+  if (vars) s = s.replace(/\{(\w+)\}/g, (_, k) => (Object.hasOwn(vars, k) ? (vars[k] ?? '') : ''));
   return s;
 }
 
@@ -33,8 +37,12 @@ export function t(key, vars) {
 export function L(obj, which) {
   if (obj == null) return '';
   if (typeof obj === 'string') return obj;
+  if (typeof obj !== 'object') return '';
   const l = which || lang();
-  return obj[l] ?? obj.ms ?? obj.en ?? '';
+  if (Object.hasOwn(obj, l) && obj[l] != null) return obj[l];
+  if (Object.hasOwn(obj, 'ms') && obj.ms != null) return obj.ms;
+  if (Object.hasOwn(obj, 'en') && obj.en != null) return obj.en;
+  return '';
 }
 
 export function applyStaticStrings(root = document) {

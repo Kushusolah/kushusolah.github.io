@@ -12,7 +12,7 @@ export async function juzView(el) {
 
   const row = (s) => `
     <li><a href="#/juz-amma/${esc(s.slug)}">
-      <span class="num-badge ayah-no" aria-hidden="true">${s.number}</span>
+      <span class="num-badge ayah-no" aria-hidden="true">${esc(s.number)}</span>
       <span><span class="t">${esc(L(s.name))}${prog.surahs[s.slug] ? ' <span aria-hidden="true">✓</span>' : ''}</span>
       <span class="s">${esc(L(s.meaning))} · ${esc(t('juz.ayahs', { n: s.ayah_count }))}</span></span>
       ${arInline(s.name_ar)}
@@ -28,7 +28,7 @@ export async function juzView(el) {
     ${planned.length ? `
       <h2>${esc(t('juz.planned'))}</h2>
       <p class="muted small">${esc(t('juz.plannedNote'))}</p>
-      <p class="muted">${planned.map((s) => `${esc(L(s.name))} (${s.number})`).join(' · ')}</p>` : ''}
+      <p class="muted">${planned.map((s) => `${esc(L(s.name))} (${esc(s.number)})`).join(' · ')}</p>` : ''}
   `;
 }
 

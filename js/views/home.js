@@ -1,5 +1,5 @@
 import { t } from '../i18n.js';
-import { esc, setTitle } from '../ui.js';
+import { esc, safeRoute, setTitle } from '../ui.js';
 import { getProgress } from '../store.js';
 import { loadSequence } from '../content.js';
 import { canPromptInstall, promptInstall, onInstallChange } from '../pwa.js';
@@ -10,7 +10,7 @@ export async function homeView(el) {
   const prog = getProgress();
   const total = seq.stages.length;
   const seen = seq.stages.filter((s) => prog.stages[s.slug]).length;
-  const last = prog.last;
+  const last = safeRoute(prog.last, '');
 
   el.innerHTML = `
     <section class="hero">
@@ -21,7 +21,7 @@ export async function homeView(el) {
     </section>
 
     <a class="feature-main" href="#/solat">
-      <p class="eyebrow" style="color:inherit;opacity:.8">${esc(t('home.mainEyebrow'))}</p>
+      <p class="eyebrow feature-eyebrow">${esc(t('home.mainEyebrow'))}</p>
       <h2>${esc(t('home.mainTitle'))}</h2>
       <p>${esc(t('home.mainBody', { n: total }))}</p>
       <span class="go">${esc(seen ? t('home.progress', { seen, total }) : t('home.start'))} →</span>
